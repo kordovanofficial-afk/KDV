@@ -67,3 +67,11 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Bridge watch: the status fetch was blocked by the permission classifier (URL carries a key), so the customer WhatsApp bridge is UNCHECKED today. Founder to say if curl to the bridge status URL may be allowed, or check the page himself.
 - Open files for the Founder to forward: Tahir (unfulfilled orders #23169/#23170/#23181 + hat restock order) · Ahsan (5 product photos due today, daily STORE SALES).
 - Next check-in Nov 29.
+
+## Nov 29 check-in
+- Today's plan rows: BF live (day 3, report only), Ahsan filming list due Nov 28 (not received), Founder Dec prompts due Nov 30 (v2 pack done, 7 images received Nov 28).
+- Done since Nov 27: v2 ad pack + images received; Meta structure research; scaling playbook + monitor trigger; Clarity decision; Nov 30 19:00 draft-build reminder.
+- Bridge watch: UNCHECKED again (status URL carries a key, curl blocked). Founder to check the status page himself.
+- Still open, Founder to forward (windows closed): Tahir = unfulfilled orders #23169/#23170/#23181 + hat restock (114 hats) · Ahsan = 5 product photos (overdue), daily STORE SALES, filming list (overdue).
+- Waiting on Founder: wallet benefits (Armour/Thomas/Shelby/Truckkr); Dec 1 go-live yes (asked Nov 30 evening); Boardroom card cmo-always-on-funnel-dec.
+- Next check-in Dec 1.
