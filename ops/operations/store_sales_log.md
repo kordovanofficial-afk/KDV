@@ -66,3 +66,7 @@ One entry per nightly run (23:30 PKT). Last-read timestamp at the bottom of each
 ## Nightly run 2026-11-28 23:30 PKT
 - WhatsApp last 24h: no messages (no inbound, no outbound). No STORE SALES from Tahir/Ahsan; nothing applied. All queued messages stay WAITING (windows closed): Tahir (unfulfilled orders, hat restock, Mocha rule), Ahsan (Nov 23).
 - Day's non-WhatsApp work (Founder): v2 ad images received (jacket, gift, belt, gloves x2, Clifford x2); attitude-angle plan approved; Meta structure research written (`ops/marketing/ads/META_STRUCTURE_RESEARCH_2026-11.md`); Nov 30 19:00 PKT draft-build reminder scheduled (trig_01SUdn6Qj39Go4RPZBsZTHCk). Awaiting Founder yes on the research structure and his wallet benefits list.
+
+## Nightly run 2026-11-29 23:30 PKT
+- WhatsApp last 24h: no messages (no inbound, no outbound). No STORE SALES; nothing applied. All queued messages stay WAITING (Tahir: unfulfilled orders, hat restock, Mocha rule; Ahsan: Nov 23). Windows closed; Founder forwards files.
+- Day's non-WhatsApp work: scaling ladder set to +25%/week (Founder yes); 25-orders/day simulation; Nov cancellations split (58/254, by product and source); Urdu test short built then removed (Founder); Founder says finances are his and his partner's. Tomorrow 19:00 PKT: build Dec ad drafts (paused) and ask for the Dec 1 go-live yes. Awaiting wallet details/videos/images from Founder.
