@@ -1,0 +1,36 @@
+Baseline check (spend 5,830): total 7.8/day paid 3.9 CPA 1484
+
+== cost-per-click scale elasticity e=0.15 ==
+A: as today (no CRO)                   spend for 25/day: Rs   42214 | paid 21.1 | CPA  1997 | ad-profit/day  -19350
+B: CRO wave 0+1 (+30% CVR), AOV 3,200  spend for 25/day: Rs   29017 | paid 20.0 | CPA  1452 | ad-profit/day   -4554
+C: strong CRO (+60% CVR), AOV 3,600    spend for 25/day: Rs   21188 | paid 18.8 | CPA  1125 | ad-profit/day    4739
+D: best (+100% CVR), AOV 4,000         spend for 25/day: Rs   14736 | paid 17.3 | CPA   853 | ad-profit/day   11711
+
+== cost-per-click scale elasticity e=0.25 ==
+A: as today (no CRO)                   spend for 25/day: Rs   54967 | paid 21.1 | CPA  2600 | ad-profit/day  -32102
+B: CRO wave 0+1 (+30% CVR), AOV 3,200  spend for 25/day: Rs   35940 | paid 20.0 | CPA  1798 | ad-profit/day  -11478
+C: strong CRO (+60% CVR), AOV 3,600    spend for 25/day: Rs   25166 | paid 18.8 | CPA  1337 | ad-profit/day     761
+D: best (+100% CVR), AOV 4,000         spend for 25/day: Rs   16676 | paid 17.3 | CPA   965 | ad-profit/day    9771
+
+== cost-per-click scale elasticity e=0.40 ==
+A: as today (no CRO)                   spend for 25/day: Rs   96318 | paid 21.1 | CPA  4556 | ad-profit/day  -73453
+B: CRO wave 0+1 (+30% CVR), AOV 3,200  spend for 25/day: Rs   56632 | paid 20.0 | CPA  2834 | ad-profit/day  -32169
+C: strong CRO (+60% CVR), AOV 3,600    spend for 25/day: Rs   36274 | paid 18.8 | CPA  1927 | ad-profit/day  -10347
+D: best (+100% CVR), AOV 4,000         spend for 25/day: Rs   21687 | paid 17.3 | CPA  1255 | ad-profit/day    4760
+
+== orders/day by budget (e=0.25) ==
+budget    A      B      C      D
+  5000   7.4    9.6   11.8   14.7 
+  8000   8.8   11.5   14.1   17.7 
+ 12000  10.6   13.8   17.0   21.2 
+ 20000  13.8   17.9   22.0   27.5 
+ 30000  17.3   22.5   27.7   34.6 
+ 40000  20.5   26.7   32.8   41.0 
+
+== CPA by budget (e=0.25) ==
+  5000  1428   1098    892    714 
+  8000  1606   1235   1004    803 
+ 12000  1777   1367   1111    889 
+ 20000  2019   1553   1262   1010 
+ 30000  2235   1719   1397   1117 
+ 40000  2401   1847   1501   1201 

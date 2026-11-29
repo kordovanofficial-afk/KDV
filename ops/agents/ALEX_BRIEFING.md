@@ -201,3 +201,6 @@ Playbook `ops/marketing/ads/SCALING_PLAYBOOK_2026-12.md`; monitor trigger `trig_
 
 ## 2026-11-28 — Clarity decision (see ops/marketing/seo/clarity_2026-11-26/DECISION_2026-11-28.md)
 Clarity confirms the CRO plan; no new project. Use it only for before/after pulls (Dec 3, 7, 11). Wave 0 adds mobile script-error fix + wallets collection cards. Need Founder screenshot of top script errors in Clarity dashboard.
+
+## 2026-11-29 — Simulation: path to 25 orders/day (Founder: follow best course)
+See ops/marketing/ads/simulation/. 25/day needs conversion up (+60% CVR, AOV ~3,600) AND spend ~Rs 25k/day; spend alone at today's CVR = ~55k/day at a ~32k/day loss. Phase plan: Dec 1-14 spend 5,000 + fix conversion + measure elasticity (target 10-12/day); Dec 15-31 step up on green gates (target 14-17/day at 8-12k); Jan 20-25k if CVR +60% verified. Proposed ladder change (needs Founder yes): green-week step +25%/week (max +1,250/day) instead of +10%/+500, because +10%/week would take 17 weeks to reach 25k.
