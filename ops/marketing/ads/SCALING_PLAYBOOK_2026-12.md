@@ -21,7 +21,7 @@ Principle: money only moves toward ads that PROVE themselves on Shopify-confirme
 | Funding | any winner needs money | take it from killed/descaled ads first |
 
 ## Total budget ladder
-- Dec stays 5,000/day. Total rises only if the week's blended Shopify CPA <=1,400 AND refusal <= avg AND no stock red: +10% of total per week, max +500/day per step. Two red weeks in a row: -10%.
+- Dec starts at 5,000/day. Total rises only if the week's blended Shopify CPA <=1,400 AND refusal <= avg AND no stock red: **+25% of total per week, max +1,250/day per step (Founder yes Nov 29; was +10%/+500 which would take 17 weeks to reach 25k)**. Each step is spread as +20%/72h on the best-CPA ad set(s). Two red weeks in a row: -10%. Each step also measures cost-per-click elasticity for the simulation (ops/marketing/ads/simulation/).
 - Learning protection: Meta's 50/week math says we are over-split (0.5 ad sets supportable at 5,000/day), so: no new ad set unless it replaces one; test = one ad per cell, 2 cells max, one product.
 - Scale per product as ceilings allow: Mocha first (proven), hats (stock-gated), belt/gloves only after Prospecting data.
 
