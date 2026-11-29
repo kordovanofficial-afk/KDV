@@ -1,0 +1,6 @@
+# November cancellations (Nov 1-29): 58 of 254 orders (22.8%), Rs ~241,000
+By main product: Mocha Mate 15 | Leather Key Chain 10 (burst #23083-#23092, Nov 20-28, 10 single-item Rs 1,220-1,470 orders, mixed Google/Bing/direct: prank/test pattern) | Gloves 7 | Elite mobile wallet 3 (+1 with Aristocrat) | Rigor Lite 3 | Plain Bifold 2 | Bastion 2 | Cap 2 | Clifford hat 2 | single: Sheppard, Midtown Lite, Stallion, Ladies Clutch, Money Clip, Truckkr, KODO, Luke, Executive Briefcase (9) | multi-item 2 (+Elite/Aristocrat counted above... 23051 wallet+2 belts, 23196 two bags).
+By last-visit source: paid Meta 24 (H1 Mocha 10, old catalogue retarget "Facebook_UA" 5, gloves ads 5 [W01 2, retarget wrt2 2, Autopilot 1], BF 2 [bf_clifford, bf_executive], sale_1111 carousel 1, Truckkr 1) | email 1 | organic/direct/search 31 (10 are the key-chain burst; 3 had a Meta ad as FIRST visit: #23044, #23051, #23165) | no journey data 2 (#22962, #22972).
+Excluding the key-chain burst: 48 cancels, 24 paid (50%), 21 organic/direct, 1 email, 2 unknown.
+Fraud tag (13) = shipped then cancelled (11 fulfilled): refusal/RTO shorthand; paid share 7 of 13 (H1 4, W01 2, retarget 1).
+Caveat: counts only; cancel RATE by channel needs total orders per channel (not pulled). H1 Mocha cancel ~29% was measured in the Nov 27 ads study.
