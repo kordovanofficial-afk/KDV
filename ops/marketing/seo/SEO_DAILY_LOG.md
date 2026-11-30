@@ -1,2 +1,7 @@
 # SEO daily log (date | task | result | number to watch)
 - 2026-11-30 (Mon weekly update, before plan start): GSC last 7d (Nov 22-28) 2,138 clicks / 52,843 impr / CTR 4.05% vs prior 7d 1,923 / 49,893 / 3.85% (+11% clicks); avg position slipped to 9.3 on Nov 28 (more impressions on new queries). Shopify 7d: search 2,605 sessions CVR 0.65% (target ~1.0%), social 1.42%, direct 0.88%. Clarity pull NOT run: /root/.config/clarity_token missing (container reset); Founder must re-supply token. Number to watch: organic CVR 0.65%.
+
+## Mon 2026-11-30 weekly update
+GSC Nov 22-28 vs Nov 15-21: clicks 2,138 vs 1,923 (+11%), impressions 52.8k vs 49.9k (+6%), avg position ~7.3 vs ~6.8 (Nov 28 dipped to 9.3 on an impressions spike: watch). Shopify sessions last 7d: search 2,605 (CVR 0.65%), social 2,543 (1.42%), direct 1,364 (0.88%). Organic CVR target 1.0%.
+Clarity 3d (token re-stored by Founder; pulled): mobile 2,670 sessions, quick-back 19.1% (was 21.8%), dead clicks 8.8%, script errors 6.2% (was 7.8%, mostly browser noise), scroll depth 29.3%, active time 40s; PC 479 sessions, dead clicks 22.3%.
+BF wrap (7d ad level): bf_clifford 9,186 spend, 11 Meta purchases (~835); BAGS set 7 ads ~14,990 spend, 3 Meta purchases (~5,000 each, failed; ends tonight); Retarget v2 4,683 spend, 6 purchases (~780, active); old Retarget ad DISAPPROVED, paused; RT-W chai dhaba 3,644 spend, 5 purchases. Not rechecked today: belt-pouch hide in catalogue, Master croc label.

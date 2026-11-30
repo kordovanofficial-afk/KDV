@@ -213,3 +213,5 @@ Scheduled `send_later` Dec 1 00:12 PKT (after the 00:05 revert trig_01VKvQUEkanN
 
 ## 2026-11-30 Monday read (BF wrap)
 7d ad-level: hats bf_clifford 9,186 spend / 11 Meta purchases (~835); H1 12,992 / 11 (~1,181); Retarget v2 4,683 / 6 (~780); RT-W chai dhaba v2 3,644 / 5 (~729); BF BAGS set (7 ads) ~15,000 spend / ~3 purchases (~5,000 each) = failed, ends Nov 30 23:59 (planned). Old Retarget ad 120228534677040428 (DISAPPROVED) PAUSED Nov 30 now that v2 is active (read-back: is_draft=false). Not checked today: Master's 'Croc' label, cigarette-case catalogue hide. Clarity token missing.
+
+## 2026-11-30 Monday read: hats ad (bf_clifford) and Retarget v2 and RT-W chai dhaba are the Nov winners; bags set failed (~5,000 per Meta purchase) and is not carried into Dec (as planned). Clarity: quick-back down to 19.1% mobile; Wave 0/1 CRO still the lever. Clarity token re-stored by the Founder in /root/.config/clarity_token (outside git); container resets may wipe it, ask again if missing.
