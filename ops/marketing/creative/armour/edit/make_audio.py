@@ -44,14 +44,14 @@ def bell(t0,m,gain=1.0):
     mod=np.sin(2*np.pi*f*3.5*t)*e*2.0
     return np.sin(2*np.pi*f*t+mod)*e*gain
 bells=np.zeros(n)
-notes=[(0.9,74),(2.2,77),(4.4,81),(5.6,76),(7.6,74),(8.9,72),(10.4,77),(11.9,79),(13.4,74),(15.0,81),(16.4,77),(17.6,79),(19.1,86),(19.9,81),(21.0,74)]
+notes=[(0.3,74),(1.4,77),(2.8,81),(4.0,76),(5.2,74),(6.4,72),(7.6,77),(8.8,79),(9.9,86),(10.6,81),(11.5,74),(12.6,77)]
 for t0,m in notes: bells+=bell(t0,m,0.55)
 # ---------- risers/hits
 def boom(t0,f0=62,dur=1.8,g=1.0):
     e=env(t0,0.002,dur/4.5); fr=f0*np.exp(-(t-t0)*1.1); fr=np.where(t>=t0,fr,0)
     return np.sin(2*np.pi*np.cumsum(fr)/SR)*e*g
-hits=boom(0.25,60,2.2,0.6)+boom(18.65,55,3.4,1.1)
-rise=np.zeros(n); r0,r1=14.6,18.6; m_=(t>=r0)&(t<=r1)
+hits=boom(0.1,60,1.8,0.7)+boom(10.4,55,3.2,1.1)
+rise=np.zeros(n); r0,r1=7.6,10.3; m_=(t>=r0)&(t<=r1)
 ramp=np.zeros(n); ramp[m_]=((t[m_]-r0)/(r1-r0))**2.2
 nz=rng.standard_normal(n); rise=bp(nz,300,3500)*ramp*0.5
 rise+=np.sin(2*np.pi*np.cumsum(110*2**(2*np.clip((t-r0)/(r1-r0),0,1)))/SR)*ramp*0.12*(t>=r0)*(t<=r1)
@@ -62,15 +62,15 @@ def noise_burst(t0,dur,lo,hi,g,shape=1.0,att=0.01):
 def click(t0,g=1.0,f=1900):
     e=env(t0,0.0005,0.012); body=np.sin(2*np.pi*f*t)*e; knock=noise_burst(t0,0.03,800,6000,0.8,1.0,0.0005); return (body*0.6+knock)*g
 sfx=np.zeros(n)
-for t0,d,g in [(1.5,0.9,0.5),(3.9,0.8,0.45),(5.1,0.9,0.5),(8.0,0.7,0.4),(11.5,1.1,0.35)]:   # leather rustle
+for t0,d,g in [(0.6,0.9,0.5),(1.9,0.8,0.5),(3.4,0.8,0.4),(5.5,0.7,0.4),(8.2,0.8,0.35)]:   # leather rustle
     sfx+=noise_burst(t0,d,600,3200,g,1.4,0.06)*(1+0.5*np.sin(2*np.pi*9*t))
-sfx+=click(2.95,0.9,1500)+click(3.1,0.5,1100)            # snap tab
-sfx+=noise_burst(8.2,0.18,2500,9000,0.7,0.8,0.01)+noise_burst(8.38,0.22,2000,8000,0.5,0.8,0.01)   # page flick
-sfx+=click(9.45,0.7,2600)+click(9.62,0.45,3100)           # pen click
-sfx+=noise_burst(12.0,0.9,2500,9500,0.35,1.2,0.05)         # cash/paper rustle
-sfx+=noise_burst(13.1,0.25,1500,7000,0.5,0.7,0.01)         # card slide
-for tt0 in (3.55,7.05,10.55,14.05,18.55): sfx+=noise_burst(tt0-0.2,0.7,300,2500,0.35,1.5,0.25)   # soft whooshes
-shim=bp(rng.standard_normal(n),5000,12000)*env(18.7,0.05,1.2)*0.12   # end-card shimmer
+sfx+=click(2.0,0.8,1500)+click(2.15,0.45,1100)            # snap tab
+sfx+=noise_burst(5.9,0.18,2500,9000,0.7,0.8,0.01)+noise_burst(6.08,0.22,2000,8000,0.5,0.8,0.01)   # page flick
+sfx+=click(6.9,0.7,2600)+click(7.07,0.45,3100)           # pen click
+sfx+=noise_burst(8.6,0.9,2500,9500,0.35,1.2,0.05)         # cash/paper rustle
+sfx+=noise_burst(9.3,0.25,1500,7000,0.5,0.7,0.01)         # card slide
+for tt0 in (2.45,5.15,7.75,10.35): sfx+=noise_burst(tt0-0.2,0.7,300,2500,0.35,1.5,0.25)   # soft whooshes
+shim=bp(rng.standard_normal(n),5000,12000)*env(10.5,0.05,1.2)*0.12   # end-card shimmer
 # ---------- bus + reverb
 def reverb(x,wet,decay=2.4):
     L=int(decay*SR); tt=np.arange(L)/SR
