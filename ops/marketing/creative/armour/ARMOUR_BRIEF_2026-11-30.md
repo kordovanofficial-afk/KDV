@@ -1,0 +1,6 @@
+# Armour dual mobile wallet — what the Founder's video shows (Nov 30) + proposed angle
+Source: Founder's explanation video (46s, voice transcribed, 16 frames viewed) + live product page (Rs 5,850, 41 in stock, cow leather, brown, long format).
+Seen/said: glasses pocket on the front flap; two mobile phone slots; notepad with pen holder (a pen is shown); about 5 card pockets plus more card slots inside; cash pocket / hidden pocket + side pocket + straight pocket; snap-tab closure; embossed Kordovan logo; branded cards inside. Founder: "very much in demand, because people in Pakistan carry two phones", "loved by people who carry two phones and need to take notes".
+RULE: never mention PTA/non-PTA phones in ads (policy + shaming risk). Say "two phones" only.
+Proposed angle (Alex lens): "The two-phone man" = "Two phones. One pocket." Attitude version: make the OTHER choice look weak (phones in one hand, glasses in the other, pen behind the ear), never insult the buyer. Cold = split-screen comparison; warm = cinematic desk/office scene. Gift (fathers, business owners) as December test.
+To confirm before prompts: phone sizes that fit, notepad refillable?, pen included?, exact card-slot count, colours (brown only?), what the hidden pocket holds, closure type.
