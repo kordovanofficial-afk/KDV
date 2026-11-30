@@ -207,3 +207,6 @@ See ops/marketing/ads/simulation/. 25/day needs conversion up (+60% CVR, AOV ~3,
 - Nov 29 DECISION (Founder yes): total-budget ladder = +25%/week, max +1,250/day, after a green week (CPA <=1,400, refusal <= avg, stock ok); two red weeks -10%. Monitor trigger still asks for the total increase each time (L3).
 
 ## 2026-11-29 — Founder: finances are handled by him and his partner (Nov draws ~200k each). Claude does NOT manage or advise on draws/cash unless asked; focus = brand growth. The cash-floor ad rules I proposed are NOT adopted. Scaling gates stay performance-based (Shopify CPA vs ceiling); L3 spend still needs his yes. Hat vendor payment terms remain his/Tahir's call.
+
+## 2026-11-30 — DECISION (L3, Founder yes): December plan goes live Dec 1
+Scheduled `send_later` Dec 1 00:12 PKT (after the 00:05 revert trig_01VKvQUEkanNX7cBoyVgdfpN) activates: hats set 700/day (+ Clifford status & objection ads), TOF Prospecting 640 (tea-stall gloves + belt), TEST 500 (split-screen gloves), H1 1,860 / Retarget 800 / RT-W 500 unchanged. Total 5,000/day. Drafts are built at 19:00 Nov 30 (trig_01SUdn6Qj39Go4RPZBsZTHCk). Go-live aborts if the price revert did not run or total != 5,000.
