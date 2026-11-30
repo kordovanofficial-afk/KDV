@@ -210,3 +210,6 @@ See ops/marketing/ads/simulation/. 25/day needs conversion up (+60% CVR, AOV ~3,
 
 ## 2026-11-30 — DECISION (L3, Founder yes): December plan goes live Dec 1
 Scheduled `send_later` Dec 1 00:12 PKT (after the 00:05 revert trig_01VKvQUEkanNX7cBoyVgdfpN) activates: hats set 700/day (+ Clifford status & objection ads), TOF Prospecting 640 (tea-stall gloves + belt), TEST 500 (split-screen gloves), H1 1,860 / Retarget 800 / RT-W 500 unchanged. Total 5,000/day. Drafts are built at 19:00 Nov 30 (trig_01SUdn6Qj39Go4RPZBsZTHCk). Go-live aborts if the price revert did not run or total != 5,000.
+
+## 2026-11-30 Monday read (BF wrap)
+7d ad-level: hats bf_clifford 9,186 spend / 11 Meta purchases (~835); H1 12,992 / 11 (~1,181); Retarget v2 4,683 / 6 (~780); RT-W chai dhaba v2 3,644 / 5 (~729); BF BAGS set (7 ads) ~15,000 spend / ~3 purchases (~5,000 each) = failed, ends Nov 30 23:59 (planned). Old Retarget ad 120228534677040428 (DISAPPROVED) PAUSED Nov 30 now that v2 is active (read-back: is_draft=false). Not checked today: Master's 'Croc' label, cigarette-case catalogue hide. Clarity token missing.

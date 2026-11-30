@@ -1,1 +1,2 @@
 # SEO daily log (date | task | result | number to watch)
+- 2026-11-30 (Mon weekly update, before plan start): GSC last 7d (Nov 22-28) 2,138 clicks / 52,843 impr / CTR 4.05% vs prior 7d 1,923 / 49,893 / 3.85% (+11% clicks); avg position slipped to 9.3 on Nov 28 (more impressions on new queries). Shopify 7d: search 2,605 sessions CVR 0.65% (target ~1.0%), social 1.42%, direct 0.88%. Clarity pull NOT run: /root/.config/clarity_token missing (container reset); Founder must re-supply token. Number to watch: organic CVR 0.65%.
