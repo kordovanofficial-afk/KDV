@@ -70,3 +70,7 @@ One entry per nightly run (23:30 PKT). Last-read timestamp at the bottom of each
 ## Nightly run 2026-11-29 23:30 PKT
 - WhatsApp last 24h: no messages (no inbound, no outbound). No STORE SALES; nothing applied. All queued messages stay WAITING (Tahir: unfulfilled orders, hat restock, Mocha rule; Ahsan: Nov 23). Windows closed; Founder forwards files.
 - Day's non-WhatsApp work: scaling ladder set to +25%/week (Founder yes); 25-orders/day simulation; Nov cancellations split (58/254, by product and source); Urdu test short built then removed (Founder); Founder says finances are his and his partner's. Tomorrow 19:00 PKT: build Dec ad drafts (paused) and ask for the Dec 1 go-live yes. Awaiting wallet details/videos/images from Founder.
+
+## Nightly run 2026-11-30 23:30 PKT
+- WhatsApp last 24h: no messages (no inbound, no outbound). No STORE SALES; nothing applied. Queued messages stay WAITING (Tahir: unfulfilled orders, hat restock, Mocha rule (stock 6, not under 5); Ahsan: Nov 23).
+- Day's work (Founder): Dec ad drafts built and staged in Meta (nothing live; ops/marketing/ads/DEC_DRAFTS_BUILT_2026-11-30.md); Dec 1 go-live yes given, runs 00:12 PKT (trig_01YTseKeAiyYKb2vEM48ttQ9); Armour ad edits, voiceover scripts, content-principles skill installed; Clarity token re-stored; Founder handles finances.
