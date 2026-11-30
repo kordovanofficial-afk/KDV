@@ -58,6 +58,7 @@ def build(fmt):
         txt("Still carrying two phones in two pockets?",1.6,4.8,s(.235),s(.034),"F7F2EA",FONT,fi=0.7),
         price,
         txt("Rs 5,850   \u00b7   Cash on delivery   \u00b7   Free delivery",3.4,total-0.3,s(.899),s(.03),"F7F2EA",INTER,fi=0.6),
+        txt("Fits up to iPhone 17 Pro Max",st[1]+0.6,st[1]+2.7,s(.83),s(.038),"E0A874",INTER),
         txt("Notepad  \u00b7  Pen",st[2]+0.4,st[2]+2.8,s(.83),s(.04),font=INTER),
         txt("Cards  \u00b7  Cash",st[3]+0.4,st[3]+2.8,s(.83),s(.04),font=INTER),
         txt("THE ARMOUR",st[4]+0.4,total-0.3,s(.675),s(.088),fi=1.0),

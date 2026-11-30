@@ -5,7 +5,7 @@ from build import canvas, A4, cover, prompt_page, OUT
 from data import SZ, COMMON_DONT, REAL
 LOGO="LOGO: the uploaded Kordovan horse-head logo PNG exactly as supplied (do not redraw it), {c}, 110 px wide, {pos}."
 FACTS=("PRODUCT FACTS (only these may appear or be implied): long-format genuine cow leather organiser wallet in brown; two exterior phone slots; built-in glasses case on the front flap; "
- "notepad pocket with pen loop; interior card slots and ID window; snap-tab closure; Kordovan logo embossed on the front. Do NOT show or imply any phone size, card count or refillable notepad, "
+ "notepad pocket with pen loop; interior card slots and ID window; snap-tab closure; Kordovan logo embossed on the front. The largest phone that fits is the iPhone 17 Pro Max (Founder confirmed); that is the only phone model that may be named. Do NOT show or imply a card count or a refillable notepad, "
  "and do not mention PTA or any phone legality.")
 COLD=("Create one photorealistic advertising image in the style of a high-performing cold social-media comparison ad. "+SZ+" "
  "LAYOUT (top to bottom): (1) top band 1080x300 px solid espresso #241C16: small wordmark \"KORDOVAN\" in Inter Medium 28 px, letter-spaced, cream #F7F2EA, left at x=90, y=70, with a thin 140 px brass #C08B5C line under it; "
@@ -33,7 +33,7 @@ PROMPTS=[
   meta=["ANGLE: same two-phone man, shown to people who already visited. Statement headline in the style of the Clifford winner.","UPLOAD: the same Armour photo + logo PNG","SAVE AS: ARM02_warm_armour_static_messypockets_v1.jpg","USED FOR: Retarget / warm ad set after the cold test shows a signal. utm_content = file name without .jpg"],p=WARM)]
 def build():
     path=os.path.join(OUT,"Kordovan_Armour_Ad_Prompts.pdf"); c=canvas.Canvas(path,pagesize=A4)
-    cover(c,"Kordovan: Armour ad prompts (1 cold + 1 warm)",["Angle: 'The two-phone man'. Facts used come only from the live product page and the Founder's walkthrough video. Open questions (phone sizes, card count, refillable notepad, colours) are deliberately left out of the images.","One prompt per page. Each is one self-contained block: paste the whole block into the image tool, upload the product photo + logo PNG, then check text spelling and that the wallet matches your real one.",
+    cover(c,"Kordovan: Armour ad prompts (1 cold + 1 warm)",["Angle: 'The two-phone man'. Facts used come only from the live product page and the Founder's walkthrough video. Confirmed by the Founder Nov 30: the largest phone that fits is the iPhone 17 Pro Max. Still unconfirmed and left out: card count, refillable notepad, colours.","One prompt per page. Each is one self-contained block: paste the whole block into the image tool, upload the product photo + logo PNG, then check text spelling and that the wallet matches your real one.",
       "Cinematic video ads (4:5 and 9:16) were delivered separately."])
     for a in PROMPTS: prompt_page(c,f"Prompt {a['n']} · {a['title']}",a["meta"],a["p"])
     c.save(); return path
