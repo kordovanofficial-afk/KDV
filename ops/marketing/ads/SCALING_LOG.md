@@ -4,3 +4,7 @@ Pre-check: price revert completed first (see BF README). Actions: PAUSED bf_clif
 
 ## 2026-12-01 verification read (13:xx PKT)
 Live ad sets (budgets read back): H1 1,860 · Retarget 800 · RT-W 500 · Hats 700 · Prospecting 640 · Test 500 = 5,000/day. BAGS BF ad set paused. All 5 new ads ACTIVE (passed review). bf_clifford not active. Nov 30 Meta spend 8,728 (11 Meta purchases); Shopify Nov 30: 14 orders, Rs 86,810 net.
+
+## Dec 1 13:43 PKT: new-ads check (report only)
+All 5 new ads ACTIVE, none disapproved (no review queue). Spend so far today / purchases: clifford status v2 37 / 0 · clifford objection v1 184 / 0 · gloves lifestyle problem v1 134 / 0 · executive static value v1 138 / 0 · gloves split comparison v1 184 / 0 (all too early to judge; kill rule needs 1,000 spend).
+Ad sets: H1 1,860 · Hats 700 · Prospecting 640 · Test 500 live (spend today 930 / 220 / 272 / 183). Retarget and RT-W are campaign-budget (no ad set budget in the read; spend 384 / 235). BF BAGS ONLY PAUSED. Next read: first monitor Dec 4.
