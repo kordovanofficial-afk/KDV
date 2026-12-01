@@ -8,3 +8,6 @@ Live ad sets (budgets read back): H1 1,860 · Retarget 800 · RT-W 500 · Hats 7
 ## Dec 1 13:43 PKT: new-ads check (report only)
 All 5 new ads ACTIVE, none disapproved (no review queue). Spend so far today / purchases: clifford status v2 37 / 0 · clifford objection v1 184 / 0 · gloves lifestyle problem v1 134 / 0 · executive static value v1 138 / 0 · gloves split comparison v1 184 / 0 (all too early to judge; kill rule needs 1,000 spend).
 Ad sets: H1 1,860 · Hats 700 · Prospecting 640 · Test 500 live (spend today 930 / 220 / 272 / 183). Retarget and RT-W are campaign-budget (no ad set budget in the read; spend 384 / 235). BF BAGS ONLY PAUSED. Next read: first monitor Dec 4.
+
+## Dec 1 ~15:00 PKT: The Vault ads LIVE (Founder yes)
+tof_vault_split_comparison_v1 ad 120256341360510428 (creative 1556078029697950, image hash e86caa5dbf96e3c56655a650a8fa448a) -> TOF Prospecting ad set 120256055941820428. warm_vault_scene_stopdigging_v1 ad 120256341360860428 (creative 1949801196007493, hash 4be0aba2071bd30f2cd0a1fb036d75ba) -> Hats WARM ad set 120256204345990428. "Two colours. One Vault." held back (no upload). utm_campaign=vault_dec26. No budget change; no AI-disclosure set. Status ACTIVE / IN_PROCESS (Meta review), no errors. Read at Rs 1,000 spend each; ceiling ~1,460 per Shopify order + refusal rate. Product: stock 15 navy / 13 tan at launch.
