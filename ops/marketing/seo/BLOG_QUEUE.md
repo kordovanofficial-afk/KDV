@@ -1,0 +1,16 @@
+# Weekly blog queue (Founder Dec 1: ONE new blog per WEEK, written AND published; standing OK, CQRO rule check before publish)
+Cadence: every Wednesday 10:41 PKT (`trig_` in CLAUDE.md). New articles only (refreshes of existing pages stay on the SEO plan + Founder yes).
+Format: proven 'Top 10 / price bands / guide' style; 1,200-1,600 words; answer-first intro; price table from LIVE Shopify prices; links to 2-3 money collections with descriptive anchors; FAQ block; no exact competitor prices; no Karachi/coins/workshop/croc words/full-grain on jackets/RFID/invented reviews or stats/fake urgency; 'handcrafted in Pakistan'.
+Rule gate: run the CQRO rule list on the HTML before publishing. If any claim cannot be proven from Shopify/product pages, drop it. If the gate fails, do NOT publish; report to the Founder.
+Publish: articleCreate in the matching blog, isPublished true, SEO title <=65 and meta <=160 with 'Pakistan'; read back live; log below; request-indexing note to Founder (manual in GSC).
+## Queue (demand from GSC Nov 2-29)
+1. Dec 2: Leather Wallet Price in Pakistan (2026): What You Pay and What You Get (wallets blog) [queries: 'wallet for men' 6,172 impr, 'leather wallet price in pakistan']
+2. Dec 9: Best Leather Gloves for Men in Pakistan (2026) (news blog) [gloves queries CTR 11-30%]
+3. Dec 16: How Many Card Slots Do You Actually Need? (wallets; Vault 12+4, Mocha, slim) 
+4. Dec 23: Cowboy Hats in Pakistan: Sizes, Prices and How to Wear One (news) [cowboy hat queries pos 2-4]
+5. Dec 30: Top 10 Leather Shoe Brands in Pakistan (2026) (shoes; draft exists `2026-11-14_top10_leather_shoes_draft.md`; refresh prices + CQRO)
+6. Jan 6: Top 10 Leather Bag Brands in Pakistan (bags)
+7. Jan 13: Leather Belts in Pakistan: Sizes, Buckles, Price (news)
+8. Jan 20: Wedding/Shaadi gift guide: leather wallet, belt, shoes
+## Published log
+(none yet)
