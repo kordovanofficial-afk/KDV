@@ -16,3 +16,6 @@ tof_vault_split_comparison_v1 ad 120256341360510428 (creative 1556078029697950, 
 - tof_vault_colourpick_v1: ad 120256341525320428 (creative 1626565265389842, hash fe104fe7b0535c3fd94662e8cb7c254b) -> TEST ad set 120256327307520428 (cold LLA, 500/day). Founder image was 1092x1440 (3:4); mirror-padded 30 px each side to 1152x1440 (4:5) so Meta does not crop the header/buttons.
 - warm_belt_scene_standards_v1: ad 120256341525700428 (creative 1380421634031825, hash 47df80e75f95326e7fff72ef6646713f) -> Hats WARM ad set 120256204345990428 (warm audience = bag+hat viewers + All Visitors 180D + Purchasers 180D; belt is in All Visitors). Link /products/natural-grain-double-stich-leather-belt, utm_campaign belt_dec26.
 - Both DRAFT, active_errors none, no AI-disclosure set. Publish = activate each ad with publish_as_active (ads only).
+
+## Dec 1 ~16:00 PKT: Batch 1 ads LIVE (Founder yes)
+tof_vault_colourpick_v1 (120256341525320428, TEST lane) and warm_belt_scene_standards_v1 (120256341525700428, Hats WARM) published ACTIVE / IN_PROCESS (Meta review), no errors. No budget change. 7-day test lane read per CREATIVE_BATCH_PLAN_2026-12.md; first monitor Dec 4. Armour still waits on the phone-size yes.
