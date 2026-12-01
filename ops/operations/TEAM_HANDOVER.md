@@ -75,3 +75,5 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Still open, Founder to forward (windows closed): Tahir = unfulfilled orders #23169/#23170/#23181 + hat restock (114 hats) · Ahsan = 5 product photos (overdue), daily STORE SALES, filming list (overdue).
 - Waiting on Founder: wallet benefits (Armour/Thomas/Shelby/Truckkr); Dec 1 go-live yes (asked Nov 30 evening); Boardroom card cmo-always-on-funnel-dec.
 - Next check-in Dec 1.
+
+## Dec 1: BF revert done, to-source file `downloads/For_Tahir_ToSource_Dec1.txt` (Clifford Rustic Brown L -3, Executive Briefcase Black -1). Founder forwards (Tahir's window is closed).
