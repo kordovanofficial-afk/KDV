@@ -11,3 +11,8 @@ Ad sets: H1 1,860 · Hats 700 · Prospecting 640 · Test 500 live (spend today 9
 
 ## Dec 1 ~15:00 PKT: The Vault ads LIVE (Founder yes)
 tof_vault_split_comparison_v1 ad 120256341360510428 (creative 1556078029697950, image hash e86caa5dbf96e3c56655a650a8fa448a) -> TOF Prospecting ad set 120256055941820428. warm_vault_scene_stopdigging_v1 ad 120256341360860428 (creative 1949801196007493, hash 4be0aba2071bd30f2cd0a1fb036d75ba) -> Hats WARM ad set 120256204345990428. "Two colours. One Vault." held back (no upload). utm_campaign=vault_dec26. No budget change; no AI-disclosure set. Status ACTIVE / IN_PROCESS (Meta review), no errors. Read at Rs 1,000 spend each; ceiling ~1,460 per Shopify order + refusal rate. Product: stock 15 navy / 13 tan at launch.
+
+## Dec 1 ~15:40 PKT: Batch 1 drafts built (NOT live, waiting for Founder yes)
+- tof_vault_colourpick_v1: ad 120256341525320428 (creative 1626565265389842, hash fe104fe7b0535c3fd94662e8cb7c254b) -> TEST ad set 120256327307520428 (cold LLA, 500/day). Founder image was 1092x1440 (3:4); mirror-padded 30 px each side to 1152x1440 (4:5) so Meta does not crop the header/buttons.
+- warm_belt_scene_standards_v1: ad 120256341525700428 (creative 1380421634031825, hash 47df80e75f95326e7fff72ef6646713f) -> Hats WARM ad set 120256204345990428 (warm audience = bag+hat viewers + All Visitors 180D + Purchasers 180D; belt is in All Visitors). Link /products/natural-grain-double-stich-leather-belt, utm_campaign belt_dec26.
+- Both DRAFT, active_errors none, no AI-disclosure set. Publish = activate each ad with publish_as_active (ads only).
