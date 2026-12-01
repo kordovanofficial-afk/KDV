@@ -53,3 +53,18 @@ Test (10% budget, one new format a week vs the control) → ≥2 Shopify orders 
 - PROVEN: H1 Mocha comparison (12 live/17 placed, 1,182 per placed) · BOF retarget (9/13, 1,137) · BF Clifford hat (2 orders on 1,925) · gloves chai-dhaba lifestyle v2 (1 on 451).
 - 11.11: S1 Bastion STATIC won (3 live orders, incl. 11,710) vs S2 video 1 and S4 carousel 0 → December: lead with static single-product.
 - LOST: MOF "Ordered vs Arrived" (1 order on 4,962) · Truckkr test (0 live on ~6.4k) · gloves comparison (W01 + RT v2, >1,600 per order).
+
+## BF read, Nov 26-30 (Shopify last-visit utm_content vs Meta spend; Dec 1 check-in)
+| Ad | Spend | Shopify orders | Revenue | CPA | Verdict |
+|---|---|---|---|---|---|
+| bf_clifford (hat) | 6,319 | 8 | 59,610 | ~790 | WINNER, keep in WARM Hats |
+| bf_executive (briefcase) | 6,105 | 1 | 21,400 | 6,105 | 3.5x ROAS but one order; thin |
+| bf_venture | 3,848 | 0 | 0 | none | dead, do not reuse |
+| bf_gridle | 3,848 | 0 | 0 | none | dead |
+| bf_dblp | 1,172 | 1 | 2,950 | 1,172 | too little spend to judge |
+| bf_diva | 413 | 1 | 4,790 | 413 | too little spend |
+| bf_carousel / bf_corporate | 895 | 0 | 0 | none | too little spend |
+| Mocha H1 Comparison (same days) | 9,427 | 9 | 33,850 | ~1,047 | still proven, under 1,460 ceiling |
+| Retarget v2 clean catalogue | 5,609 | 4 live (1 cancelled) | 15,620 | ~1,402 | near ceiling, hold |
+| Gloves chai dhaba v2 | 2,534 | 1 | 2,200 | 2,534 | over 1,000 gloves ceiling; review |
+Whole BF bag/hat set: 22,600 spent, 11 orders, 88,750 revenue (3.9x, CPA ~2,055). Hat creative angle ("A cowboy hat? In Pakistan? Exactly.") is the only repeat winner. BAGS ONLY ad set already PAUSED (prices reverted Dec 1).

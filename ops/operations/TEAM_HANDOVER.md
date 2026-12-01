@@ -77,3 +77,10 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Next check-in Dec 1.
 
 ## Dec 1: BF revert done, to-source file `downloads/For_Tahir_ToSource_Dec1.txt` (Clifford Rustic Brown L -3, Executive Briefcase Black -1). Founder forwards (Tahir's window is closed).
+
+## Dec 1 check-in
+- Done: BF read logged in CREATIVE_PLAYBOOK (Clifford hat CPA ~790 won; Venture/Gridle 7.7k with 0 orders). Dec funnel confirmed live, BAGS ONLY paused. The Vault listing created as DRAFT (Founder approved Rs 3,200, 15 per colour), waiting on his images.
+- Bridge watch: UNCHECKED (status URL carries a key, curl blocked); Founder to check.
+- Still open for the Founder to forward: Tahir = For_Tahir_ToSource_Dec1.txt + hat restock + unfulfilled orders; Ahsan = 5 product photos (overdue), daily STORE SALES, filming list (overdue).
+- Waiting on Founder: Vault images + dimensions + lining; Armour PDP phone-size yes (WEEKLY_APPROVALS.md); wallet benefits for Thomas/Shelby/Truckkr.
+- Next check-in Dec 3.
