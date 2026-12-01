@@ -227,3 +227,5 @@ Alex verdict CHANGE on v2: warm film doing a cold job; hook frame showed only a 
 - Dec 1: Vault website image prompts REBUILT on the jacket shot-sheet system (FIXED/PROTECT/PALETTE/NEVER, 5 shots x 2 colours, live wallet-page pattern). Old 12-image pack rejected by Founder. File: downloads/Kordovan_The_Vault_Website_Image_Prompts.pdf (source ops/marketing/creative/dec-ads/vault_web.py).
 
 - Dec 1: Founder approved all 6 expert-research points (creative volume is the lever, budget/structure unchanged, 7-day test lane, no near-duplicate v2, warm 40% until Dec 4, Vault per-product ceiling). Batch 1 in CREATIVE_BATCH_PLAN_2026-12.md.
+
+- Dec 1: Founder approved the Armour phone-size line (fits up to iPhone 17 Pro Max); live on PDP, before-values saved. Armour is new: no history/comparison; provisional ceiling ~2,500/order. Batch 1 ads (Vault colour-pick, belt standards) LIVE.

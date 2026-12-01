@@ -4,7 +4,7 @@ Founder makes the images; Claude writes full one-block prompts (image prompt sta
 
 ## Batch 1 (week of Dec 2-8, theme: ATTITUDE + new products)
 1. BELT status line (warm cinematic, Clifford-style statement headline): "Some belts hold up trousers. Ours hold up standards." Executive belt, ceiling ~1,700.
-2. ARMOUR cold split: Founder's existing image "TWO PHONES. ONE POCKET." Blocked until the Armour PDP phone-size line (iPhone 17 Pro Max) is approved in WEEKLY_APPROVALS.md. Ceiling per product to set with CFO.
+2. ARMOUR cold split: Founder's existing image "TWO PHONES. ONE POCKET." PDP phone-size line APPROVED + LIVE Dec 1. Needs the image FILE re-sent (earlier pasted images did not persist). No Armour history or comparison exists (new product): provisional ceiling ~Rs 2,500 per Shopify order (GP 3,900 on 5,850, cost 1,950, same ~65% of GP rule as Mocha); judge at Rs 2,500-5,000 spend; confirm with CFO.
 3. VAULT colour pick (poll-style, cold): "Navy or Tan? Pick the one that fits you." Distinct from the split and lamp ads; also the held "Two colours. One Vault." image is NOT this concept.
 ## Batch 2 (Dec 9-15, theme: PROOF, only real sources)
 Used-wallet patina (Founder's own), "Ordered vs Arrived" phone photo, desk demo of the Armour with two phones (Founder footage + voiceover per content-principles). 
