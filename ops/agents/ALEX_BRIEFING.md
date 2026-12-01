@@ -229,3 +229,4 @@ Alex verdict CHANGE on v2: warm film doing a cold job; hook frame showed only a 
 - Dec 1: Founder approved all 6 expert-research points (creative volume is the lever, budget/structure unchanged, 7-day test lane, no near-duplicate v2, warm 40% until Dec 4, Vault per-product ceiling). Batch 1 in CREATIVE_BATCH_PLAN_2026-12.md.
 
 - Dec 1: Founder approved the Armour phone-size line (fits up to iPhone 17 Pro Max); live on PDP, before-values saved. Armour is new: no history/comparison; provisional ceiling ~2,500/order. Batch 1 ads (Vault colour-pick, belt standards) LIVE.
+- Dec 1: Armour website image prompts (7 shots) written; audit found current gallery AI renders have a US note, brand-marked watch, bank-card chips, notepad text and NO phones-in-slots shot. Replace 2,3,4,6; real photos tomorrow drive the rebuild. downloads/Kordovan_The_Armour_Website_Image_Prompts.pdf
