@@ -223,3 +223,5 @@ Alex verdict CHANGE on v2: warm film doing a cold job; hook frame showed only a 
 
 ## 2026-11-30 Armour: Founder says the Armour was originally made for the military (high demand) and is now launched to test the civilian market. POSSIBLE heritage angle ('Built for the people who carry everything'). NOT USED in any copy until verified: needs provenance (PO/invoice/photo), wording that does not imply official endorsement, no uniforms/insignia/unit names. Founder's stills received (warm 'Messy pockets are a choice.' + cold split-screen); real file copies still needed. Still-film tool: ops/marketing/creative/armour/stills/still_film.py (sub-pixel push-ins, light sweep, dust, grain, silent).
 - Dec 1: December ads live (see SCALING_LOG); BF revert complete; to-source file for Tahir.
+
+- Dec 1: Vault website image prompts REBUILT on the jacket shot-sheet system (FIXED/PROTECT/PALETTE/NEVER, 5 shots x 2 colours, live wallet-page pattern). Old 12-image pack rejected by Founder. File: downloads/Kordovan_The_Vault_Website_Image_Prompts.pdf (source ops/marketing/creative/dec-ads/vault_web.py).
