@@ -74,3 +74,7 @@ One entry per nightly run (23:30 PKT). Last-read timestamp at the bottom of each
 ## Nightly run 2026-11-30 23:30 PKT
 - WhatsApp last 24h: no messages (no inbound, no outbound). No STORE SALES; nothing applied. Queued messages stay WAITING (Tahir: unfulfilled orders, hat restock, Mocha rule (stock 6, not under 5); Ahsan: Nov 23).
 - Day's work (Founder): Dec ad drafts built and staged in Meta (nothing live; ops/marketing/ads/DEC_DRAFTS_BUILT_2026-11-30.md); Dec 1 go-live yes given, runs 00:12 PKT (trig_01YTseKeAiyYKb2vEM48ttQ9); Armour ad edits, voiceover scripts, content-principles skill installed; Clarity token re-stored; Founder handles finances.
+
+## Nightly run 2026-12-01 23:30 PKT
+- WhatsApp last 24h: 1 inbound (Founder 08:39 PKT: "some ads are not running, are you waiting for approval"; auto-ack sent then). No STORE SALES reports; nothing applied to stock. Replied to the Founder with the Dec 1 ads status (5 Dec ads ACTIVE, 4 Vault/belt ads published, budget 5,000/day) and asked him to reply to keep the window open. Queued messages (Tahir/Ahsan) stay WAITING: their windows are closed (last Tahir inbound Nov 24).
+- Day's work: Vault listed + ads live; Batch 1 ads (Vault colour-pick, belt) live; Armour phone-size line live; expert Meta research adopted; weekly blog task (Wed 10:41 PKT); SEO impact read; whole-catalogue product audit (109 metafield writes, 41 titles, fake Bella Duff testimonial removed); Ahsan photo list for 5 no-image products (Founder to forward).
