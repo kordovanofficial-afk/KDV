@@ -19,3 +19,6 @@ tof_vault_split_comparison_v1 ad 120256341360510428 (creative 1556078029697950, 
 
 ## Dec 1 ~16:00 PKT: Batch 1 ads LIVE (Founder yes)
 tof_vault_colourpick_v1 (120256341525320428, TEST lane) and warm_belt_scene_standards_v1 (120256341525700428, Hats WARM) published ACTIVE / IN_PROCESS (Meta review), no errors. No budget change. 7-day test lane read per CREATIVE_BATCH_PLAN_2026-12.md; first monitor Dec 4. Armour still waits on the phone-size yes.
+
+## Dec 1 18:31 PKT: Vault + belt ads 4-hour check (report only)
+All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purchases: warm_vault_scene_stopdigging_v1 108 / 67 / 5 / 0 · tof_vault_split_comparison_v1 10 / 7 / 0 / 0 · tof_vault_colourpick_v1 4 / 4 / 1 / 0 · warm_belt_scene_standards_v1 29 / 10 / 2 / 0. Hats set today: Clifford objection v1 319 (632 impr), Clifford status v2 95, Vault lamp 108, belt 29 (the old BF Clifford ad is paused). No Vault Shopify orders yet; stock unchanged 15 navy / 13 tan. Early learning: Meta is shifting spend toward the Clifford objection ad in the hats set and the older gloves/executive ads in Prospecting (Vault split got 7 impressions): watch at Dec 4 whether new ads get a fair share; Meta's usual one-ad-takes-all pattern, no change made.
