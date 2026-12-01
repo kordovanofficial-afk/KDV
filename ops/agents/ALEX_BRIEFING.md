@@ -230,3 +230,4 @@ Alex verdict CHANGE on v2: warm film doing a cold job; hook frame showed only a 
 
 - Dec 1: Founder approved the Armour phone-size line (fits up to iPhone 17 Pro Max); live on PDP, before-values saved. Armour is new: no history/comparison; provisional ceiling ~2,500/order. Batch 1 ads (Vault colour-pick, belt standards) LIVE.
 - Dec 1: Armour website image prompts (7 shots) written; audit found current gallery AI renders have a US note, brand-marked watch, bank-card chips, notepad text and NO phones-in-slots shot. Replace 2,3,4,6; real photos tomorrow drive the rebuild. downloads/Kordovan_The_Armour_Website_Image_Prompts.pdf
+- Dec 1: whole-catalogue audit done (ops/marketing/seo/audit_2026-12-01/AUDIT_REPORT.md): 109 metafield writes, 41 titles, 19 description fixes, fake Bella Duff testimonial removed, tags cleaned; 5 no-image products to Ahsan.
