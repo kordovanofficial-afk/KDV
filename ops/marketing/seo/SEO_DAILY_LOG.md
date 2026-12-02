@@ -8,3 +8,6 @@ BF wrap (7d ad level): bf_clifford 9,186 spend, 11 Meta purchases (~835); BAGS s
 
 ## Tue 2026-12-01 (plan row 1): verify BF revert
 Read-back done: 33 bag/hat products all at regular price with compare-at null (e.g. Clifford 10,500, CEO bag 42,000); stock buffer reverted once (38 of 41 items; 3 belonged to a deleted product); negatives: Clifford Rustic Brown L -3, Executive Briefcase Black -1 (to-source file for Tahir). Sale used price/compare-at only, no sale text in seo.description was edited. Homepage hero + announcement are time-locked and off after Nov 30 23:59 PKT. Watch: price-revert delay of ~7h into Dec 1 (trigger interrupted by session restarts).
+
+## Wed 2026-12-02 (plan row 2): 30-URL cleanup RUN
+29 handles renamed with 301s (0 errors, all 29 redirects read back). Number to watch: GSC indexed clean URLs / crawl of old paths over 2 weeks; Clifford Faded Black ad link now redirects (watch Dec 4).
