@@ -11,3 +11,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 
 ## Wed 2026-12-02 (plan row 2): 30-URL cleanup RUN
 29 handles renamed with 301s (0 errors, all 29 redirects read back). Number to watch: GSC indexed clean URLs / crawl of old paths over 2 weeks; Clifford Faded Black ad link now redirects (watch Dec 4).
+
+## Wed 2026-12-02 weekly blog #1: Leather Wallet Price in Pakistan (2026) published, read back OK. Number to watch: GSC clicks on /blogs/wallets/leather-wallet-price-in-pakistan after 14 days. Founder: request indexing in Search Console.

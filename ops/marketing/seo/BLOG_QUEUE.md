@@ -13,4 +13,4 @@ Publish: articleCreate in the matching blog, isPublished true, SEO title <=65 an
 7. Jan 13: Leather Belts in Pakistan: Sizes, Buckles, Price (news)
 8. Jan 20: Wedding/Shaadi gift guide: leather wallet, belt, shoes
 ## Published log
-(none yet)
+- 2026-12-02: "Leather Wallet Price in Pakistan (2026): What You Pay and What You Get" published in the wallets blog, /blogs/wallets/leather-wallet-price-in-pakistan (article 599973986544, ~1,250 words, 25 live wallets, live prices checked Dec 2). CQRO gate passed (no coins/Karachi/workshop/RFID claim/invented stats; softened 3 unprovable lines before publishing). Watch: GSC clicks on this URL after 14 days (Dec 16); queries 'wallet for men' (6,172 impr, 0.4% CTR) and 'leather wallet price in pakistan'.
