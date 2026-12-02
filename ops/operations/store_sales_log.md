@@ -78,3 +78,8 @@ One entry per nightly run (23:30 PKT). Last-read timestamp at the bottom of each
 ## Nightly run 2026-12-01 23:30 PKT
 - WhatsApp last 24h: 1 inbound (Founder 08:39 PKT: "some ads are not running, are you waiting for approval"; auto-ack sent then). No STORE SALES reports; nothing applied to stock. Replied to the Founder with the Dec 1 ads status (5 Dec ads ACTIVE, 4 Vault/belt ads published, budget 5,000/day) and asked him to reply to keep the window open. Queued messages (Tahir/Ahsan) stay WAITING: their windows are closed (last Tahir inbound Nov 24).
 - Day's work: Vault listed + ads live; Batch 1 ads (Vault colour-pick, belt) live; Armour phone-size line live; expert Meta research adopted; weekly blog task (Wed 10:41 PKT); SEO impact read; whole-catalogue product audit (109 metafield writes, 41 titles, fake Bella Duff testimonial removed); Ahsan photo list for 5 no-image products (Founder to forward).
+
+## Nightly run 2026-12-02 23:30 PKT
+- WhatsApp last 24h: 2 inbound from the Founder (a thanks, then 22:08 PKT a request for today's per-ad report + how to give every ad a fair test). No STORE SALES from Tahir/Ahsan; nothing applied to stock. Queued Tahir/Ahsan messages stay WAITING (windows closed).
+- Replied to the Founder with the per-ad table (spend/CTR/ATC/checkout/purchase) and the fix: one concept per ad set at Rs 500/day, funded by trimming H1 Mocha; awaiting his YES. Today spend ~Rs 4,680.
+- Vault test-lane ad set 120256362822780428 now delivering (tiny); originals NOT paused yet; check trig_01JzuyMf4F3oWEQ7XsYBnRZD at 00:45Z Dec 3.
