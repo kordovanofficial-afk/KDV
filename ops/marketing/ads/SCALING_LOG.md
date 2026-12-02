@@ -22,3 +22,11 @@ tof_vault_colourpick_v1 (120256341525320428, TEST lane) and warm_belt_scene_stan
 
 ## Dec 1 18:31 PKT: Vault + belt ads 4-hour check (report only)
 All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purchases: warm_vault_scene_stopdigging_v1 108 / 67 / 5 / 0 · tof_vault_split_comparison_v1 10 / 7 / 0 / 0 · tof_vault_colourpick_v1 4 / 4 / 1 / 0 · warm_belt_scene_standards_v1 29 / 10 / 2 / 0. Hats set today: Clifford objection v1 319 (632 impr), Clifford status v2 95, Vault lamp 108, belt 29 (the old BF Clifford ad is paused). No Vault Shopify orders yet; stock unchanged 15 navy / 13 tan. Early learning: Meta is shifting spend toward the Clifford objection ad in the hats set and the older gloves/executive ads in Prospecting (Vault split got 7 impressions): watch at Dec 4 whether new ads get a fair share; Meta's usual one-ad-takes-all pattern, no change made.
+
+## Dec 2 2026 — Vault test ad set built (Founder: "yes make the Vault test ad set")
+- NEW ad set `120256362822780428` "KDV | TEST | Vault lane | Cold LLA | 4-core", Rs 500/day, in TOF campaign `120256055924930428`. Targeting copied from TEST ad set (LLA 1%+3%, 9 cities, home+frequently_in, 4-core placements, same 6 exclusions incl. COD Refusers).
+- 3 ads recreated from existing creatives (no new creative): comparison `120256362831540428` (creative 1556078029697950), stop-digging `120256362836410428` (1949801196007493; renamed tof_ — utm_content still warm_vault_scene_stopdigging_v1), colour-pick `120256362840300428` (1626565265389842).
+- Funding: H1 Mocha ad set `120255717721520428` 1,860 → 1,360 (-500) so total stays Rs 5,000/day. Founder not told the exact cut before; report to him.
+- Published; status IN_PROCESS (Meta review). ads_duplicate_entity unavailable; budgets in this tool use x100 minor units.
+- TODO: when the 3 new ads go ACTIVE, PAUSE the 3 originals (ads 120256341360510428, 120256341360860428, 120256341525320428). Do NOT pause before — the lamp ad has 6.97% CTR.
+- Read: Rs 1,000-3,000 spend per ad, Vault ceiling ~1,460/order.
