@@ -16,3 +16,12 @@ All ad sets edited Dec 3 -> 72h lock runs to Dec 6. No edits before then.
 ## Open question for Founder
 CLAUDE.md says pausing is L3 (ask). The Org V2 table says "pause per kill rule" alone. This charter takes the narrow reading:
 alone ONLY for the 2 written standing rules above. Confirm or widen.
+
+## Reference IDs (from CLAUDE.md, archived copy docs/archive/CLAUDE_FULL_2026-12-03.md; IDs drift: re-read live)
+- Account `995683712074843`. Pixel/dataset `1865080707652548`.
+- City keys: Karachi 1800796, Lahore 1807162, Islamabad 1796084, Rawalpindi 1822222, Faisalabad 1784775, Multan 1814658, Sialkot 1827865, Gujranwala 1792796, Hyderabad 1795700. No radius.
+- Audiences: LLA 1% `120254216730060428`, LLA 3% `120254216735280428`, Purchasers 180D `120252468019140428`, Delivered SEED `120254215371460428`,
+  All Visitors 180D `120252468018150428`, Jacket visitors 30D `120255689014190428`. COD Refusers EXCLUDE `120253660257910428`.
+- targeting is a FULL REPLACE (read + merge). After `ads_create_campaign` (sales) non-catalogue: set `{"promoted_object":{}}`.
+- Retarget v2 ad `120256265936730428`, clean product set `1166452646327632`. TEST ad set `120256327307520428`. BOF DPA / TOF-J / RT-J / MOF paused per history.
+- Shopify-managed Autopilot campaign `120256204494880428` PAUSED Nov 24. Playbook: `ops/ADS_PLAYBOOK_PK.md`, `ops/marketing/ADS_OPERATING_SYSTEM.md`, `ops/marketing/ads/SCALING_PLAYBOOK_2026-12.md`.
