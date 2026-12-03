@@ -1,0 +1,19 @@
+# BACKLINK PLAN (Founder Dec 3: "be everywhere on backlinks"). FREE and clean only. NO bought links, link farms, comment spam or PBNs: they get the site penalised.
+Reality: links come from being worth linking to. Our job = build linkable assets, make them easy to find, and ask people sensibly. Humans/Founder send outreach; Claude only drafts (L2: any send needs the Founder's yes).
+
+## 1. Linkable assets (Content seat builds; each article's brief names its angle)
+Leather price index Pakistan (quarterly, our real data) | leather types explained | original-vs-fake checks | size guides + printable charts | glossary | care guides.
+
+## 2. Free profiles and directories (one-time, Founder/team does; Claude writes the copy)
+Google Business Profile | Bing Places | Instagram/Facebook/YouTube/Pinterest/LinkedIn profiles all linking to kordovanleather.com (add to schema `sameAs`) | Pakistani business directories and e-commerce listings | Daraz? (only if a store exists) | Shopify store listings.
+Consistent name + URL everywhere. Track in ops/marketing/seo/BACKLINK_LOG.md (url, date, type, follow/nofollow).
+
+## 3. Earned mentions (drafts only, Founder approves each send)
+Pakistani fashion, lifestyle and business writers; local "best of" and "top brands" list authors (we are already ranked #2 for the top-10 jacket query: be accurate and make it easy to include us); student/tailor/craft blogs; reclaim unlinked brand mentions (search "Kordovan" mentions, ask to add a link).
+Product gifting to creators is a COST (inventory): needs the Founder's yes per case and must be disclosed by the creator.
+
+## 4. Community (Reddit/Quora): SKIPPED by Founder Dec 3. Do not draft or suggest Reddit replies; revisit only if he asks.
+Quora, Reddit (r/pakistan, r/malefashionadvice style threads), Facebook groups: answer real leather questions with real expertise; link only when it truly helps. Mostly nofollow, but it feeds traffic and brand search.
+
+## 5. Weekly cadence
+Ideation task adds each new article's link angle here. Monday scorecard counts new referring domains (GSC Links report, manual export by Founder monthly). Target: 5 new quality referring domains per month, then raise.
