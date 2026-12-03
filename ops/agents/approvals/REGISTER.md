@@ -129,3 +129,8 @@ Owner: CQRO (Hamna Qureshi). One row per checked item. Never delete a row.
 - JC-0..19 fixes applied to the draft. Live reads by CEO: 28 ACTIVE men's jackets, price min 22,000 / max 35,000; links /collections/mens-leather-shoes (24), -belts (7), -wallets (22) exist and are published.
 - Cowhide-on-request: CONFIRMED by Founder in chat Dec 3 (supplier can make cow leather on request, priced separately).
 - Still UNVERIFIED: warranty on each jacket product page, construction wording vs product text. Maker re-checks at apply time. Nothing live.
+
+## 2026-12-03 APPLIED (Founder yes in chat): collection mens-leather-jackets, metafield custom.description
+- Before-value: ops/marketing/seo/drafts/before/JACKETS_collection_custom.description_BEFORE_2026-12-03.json. Written via metafieldsSet 17:16 UTC, no userErrors. Admin read-back = new value exactly.
+- FINDING: theme sections/main-collection.liquid renders ONLY custom.editorial (line 144). custom.description is not rendered on the collection page (old rule-breaking text was NOT visible; browser check Dec 3 finds neither old nor new text). Effect: removes dormant risk only; no visible or SEO change. Lesson: grep the theme for where a field renders BEFORE drafting copy for it.
+- To revert: metafieldsSet the before-value JSON.
