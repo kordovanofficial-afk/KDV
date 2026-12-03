@@ -83,3 +83,8 @@ One entry per nightly run (23:30 PKT). Last-read timestamp at the bottom of each
 - WhatsApp last 24h: 2 inbound from the Founder (a thanks, then 22:08 PKT a request for today's per-ad report + how to give every ad a fair test). No STORE SALES from Tahir/Ahsan; nothing applied to stock. Queued Tahir/Ahsan messages stay WAITING (windows closed).
 - Replied to the Founder with the per-ad table (spend/CTR/ATC/checkout/purchase) and the fix: one concept per ad set at Rs 500/day, funded by trimming H1 Mocha; awaiting his YES. Today spend ~Rs 4,680.
 - Vault test-lane ad set 120256362822780428 now delivering (tiny); originals NOT paused yet; check trig_01JzuyMf4F3oWEQ7XsYBnRZD at 00:45Z Dec 3.
+
+## Nightly run 2026-12-03 23:30 PKT
+- WhatsApp last 24h: 1 inbound from the Founder (07:57 PKT "Yes go ahead and", auto-acked; the work was done in chat). No STORE SALES from Tahir/Ahsan; nothing applied to stock. Queued Tahir/Ahsan messages stay WAITING (windows closed).
+- Sent the Founder a short night update (ads applied, gloves split graduated, GA4 connected, Org v2 waiting on his yes) and asked him to reply to keep the window open.
+- GA4 live via kdv-seo-mcp v1.1 (28d: Paid Social 82 transactions / Rs 336k, Organic Search 48 / Rs 181k, Direct 21, Unassigned 83, Organic Social 11, AI Assistant 2).
