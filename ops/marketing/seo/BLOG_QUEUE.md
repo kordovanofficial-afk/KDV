@@ -1,6 +1,22 @@
 # Blog queue. CADENCE (Founder Dec 3): ONE new article every TWO days, alternating IDEATION day then PUBLISH day, driven by ops/seats/content/BLOG_PLAYBOOK.md. Topics: ops/seats/content/TOPIC_MAP.md (43 topics, priority order; the dated list below is the older plan).
 ## READY BRIEF
-(empty: next run is an IDEATION day)
+QUEUED Dec 3 by Founder for Dec 4 (publish day). Research done in the browser Dec 3, see ops/marketing/seo/AI_VISIBILITY_LOG.md.
+
+TITLE (working): Real vs Faux Leather Jackets in Pakistan: How to Tell, What to Pay, How Long to Wait
+SEO title <=65 with 'Pakistan'; meta <=160. NO "best" in title or body claims.
+TARGET QUERIES: leather jacket brands in Pakistan | leather jackets in Pakistan price | genuine leather jacket Pakistan | where to buy genuine leather jacket online Pakistan | real vs faux/eco leather jacket.
+WHY THIS ARTICLE: Google AI answers for these queries quote own-site pages that state leather type, size range, price band and lead time, and warn "eco/faux leather is not animal hide". Kordovan is named in AI text for the wallet price query (Dec 2 article + collection title with price band) but NOT for jackets. Same recipe for jackets.
+OUTLINE (answer-first, 1,500-2,000 words, original-value test):
+1. 60-word answer box: genuine leather vs faux, typical Pakistan price bands, what made-to-order means.
+2. How to tell real from faux (label wording: genuine/top-grain sheepskin vs eco/PU/faux; smell, edge, grain, weight, stitching, price floor). Practical, no brand bashing.
+3. Leather types in plain words (sheepskin/lambskin, cowhide, buffalo). Our jackets = TOP-GRAIN sheepskin, never "full-grain".
+4. Price bands from LIVE Shopify prices only (our 30 MTO jackets; pull current min/max). General market bands only as ranges without naming competitors' exact prices.
+5. Sizing and fit: chest measurement method, how to choose biker vs bomber vs cafe racer; pull size chart from product pages.
+6. Why made-to-order takes about 3 weeks: cut and stitched to your size after you order, paid 100% online. ALWAYS give the reason. Never promise COD on MTO. "4-7 days" and "50% deposit" are DEAD.
+7. FAQ block (5 Qs, FAQPage JSON-LD): how to check genuine leather, real vs faux price floor, how long does a made-to-order jacket take, how to care, how to measure.
+LINKS: /collections/mens-leather-jackets (descriptive anchor), 2 specific jackets, the Dec 2 wallet price article. Request internal links back from the jackets collection via ops/seats/seo-analytics/INBOX.md.
+LINK-EARNING ANGLE: the real-vs-faux checklist is quotable; offer it as a reference line in outreach.
+HARD RULES CHECK: no coins, no Karachi, no "our workshop" (a supplier makes our products), no croc/snake/python/ostrich/exotic/fur words (do not mention other brands' embossed styles), no invented stats/reviews/stock counts, no 'best'. Run the CQRO rule gate before articleCreate. Read back live. Founder requests indexing in GSC.
 
 Cadence: every Wednesday 10:41 PKT (`trig_` in CLAUDE.md). New articles only (refreshes of existing pages stay on the SEO plan + Founder yes).
 Format: proven 'Top 10 / price bands / guide' style; 1,200-1,600 words; answer-first intro; price table from LIVE Shopify prices; links to 2-3 money collections with descriptive anchors; FAQ block; no exact competitor prices; no Karachi/coins/workshop/croc words/full-grain on jackets/RFID/invented reviews or stats/fake urgency; 'handcrafted in Pakistan'.
