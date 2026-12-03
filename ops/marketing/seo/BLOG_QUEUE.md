@@ -1,4 +1,7 @@
-# Weekly blog queue (Founder Dec 1: ONE new blog per WEEK, written AND published; standing OK, CQRO rule check before publish)
+# Blog queue. CADENCE (Founder Dec 3): ONE new article every TWO days, alternating IDEATION day then PUBLISH day, driven by ops/seats/content/BLOG_PLAYBOOK.md. Topics: ops/seats/content/TOPIC_MAP.md (43 topics, priority order; the dated list below is the older plan).
+## READY BRIEF
+(empty: next run is an IDEATION day)
+
 Cadence: every Wednesday 10:41 PKT (`trig_` in CLAUDE.md). New articles only (refreshes of existing pages stay on the SEO plan + Founder yes).
 Format: proven 'Top 10 / price bands / guide' style; 1,200-1,600 words; answer-first intro; price table from LIVE Shopify prices; links to 2-3 money collections with descriptive anchors; FAQ block; no exact competitor prices; no Karachi/coins/workshop/croc words/full-grain on jackets/RFID/invented reviews or stats/fake urgency; 'handcrafted in Pakistan'.
 Rule gate: run the CQRO rule list on the HTML before publishing. If any claim cannot be proven from Shopify/product pages, drop it. If the gate fails, do NOT publish; report to the Founder.
