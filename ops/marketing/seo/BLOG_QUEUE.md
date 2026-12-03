@@ -1,22 +1,22 @@
 # Blog queue. CADENCE (Founder Dec 3): ONE new article every TWO days, alternating IDEATION day then PUBLISH day, driven by ops/seats/content/BLOG_PLAYBOOK.md. Topics: ops/seats/content/TOPIC_MAP.md (43 topics, priority order; the dated list below is the older plan).
 ## READY BRIEF
-QUEUED Dec 3 by Founder for Dec 4 (publish day). Research done in the browser Dec 3, see ops/marketing/seo/AI_VISIBILITY_LOG.md.
+SWAPPED Dec 3 by Founder (was real-vs-faux; dropped because the jackets collection editorial + /blogs/jackets/top-10-leather-jacket-brands-in-pakistan already cover that: duplicate risk). Dec 4 = PUBLISH day. Context: ops/marketing/seo/AI_VISIBILITY_LOG.md.
 
-TITLE (working): Real vs Faux Leather Jackets in Pakistan: How to Tell, What to Pay, How Long to Wait
-SEO title <=65 with 'Pakistan'; meta <=160. NO "best" in title or body claims.
-TARGET QUERIES: leather jacket brands in Pakistan | leather jackets in Pakistan price | genuine leather jacket Pakistan | where to buy genuine leather jacket online Pakistan | real vs faux/eco leather jacket.
-WHY THIS ARTICLE: Google AI answers for these queries quote own-site pages that state leather type, size range, price band and lead time, and warn "eco/faux leather is not animal hide". Kordovan is named in AI text for the wallet price query (Dec 2 article + collection title with price band) but NOT for jackets. Same recipe for jackets.
-OUTLINE (answer-first, 1,500-2,000 words, original-value test):
-1. 60-word answer box: genuine leather vs faux, typical Pakistan price bands, what made-to-order means.
-2. How to tell real from faux (label wording: genuine/top-grain sheepskin vs eco/PU/faux; smell, edge, grain, weight, stitching, price floor). Practical, no brand bashing.
-3. Leather types in plain words (sheepskin/lambskin, cowhide, buffalo). Our jackets = TOP-GRAIN sheepskin, never "full-grain".
-4. Price bands from LIVE Shopify prices only (our 30 MTO jackets; pull current min/max). General market bands only as ranges without naming competitors' exact prices.
-5. Sizing and fit: chest measurement method, how to choose biker vs bomber vs cafe racer; pull size chart from product pages.
-6. Why made-to-order takes about 3 weeks: cut and stitched to your size after you order, paid 100% online. ALWAYS give the reason. Never promise COD on MTO. "4-7 days" and "50% deposit" are DEAD.
-7. FAQ block (5 Qs, FAQPage JSON-LD): how to check genuine leather, real vs faux price floor, how long does a made-to-order jacket take, how to care, how to measure.
-LINKS: /collections/mens-leather-jackets (descriptive anchor), 2 specific jackets, the Dec 2 wallet price article. Request internal links back from the jackets collection via ops/seats/seo-analytics/INBOX.md.
-LINK-EARNING ANGLE: the real-vs-faux checklist is quotable; offer it as a reference line in outreach.
-HARD RULES CHECK: no coins, no Karachi, no "our workshop" (a supplier makes our products), no croc/snake/python/ostrich/exotic/fur words (do not mention other brands' embossed styles), no invented stats/reviews/stock counts, no 'best'. Run the CQRO rule gate before articleCreate. Read back live. Founder requests indexing in GSC.
+TITLE (working): Leather Jacket Size Guide for Men in Pakistan: How to Measure and How It Should Fit
+SEO title <=65 with 'Pakistan'; meta <=160. NO "best" anywhere.
+TARGET QUERIES (confirm demand in GSC first; if near zero, keep the topic but tell the Founder): leather jacket size chart | how should a leather jacket fit | how to measure for a leather jacket | leather jacket size guide Pakistan | biker vs bomber fit.
+OVERLAP RULE: do NOT repeat real-vs-faux checks, price bands or the MTO price explanation (they live on the collection page and the top-10 article). Link to them instead. List /blogs/* articles via Shopify before writing and confirm no existing sizing article.
+OUTLINE (answer-first, 1,500-1,900 words, original-value test = a reader can measure themselves and choose a size with confidence):
+1. 60-word answer box: measure chest over a thin layer, compare to the chart, leave room for what you will wear under it.
+2. Measure yourself in 5 steps (chest, shoulder, sleeve, jacket length, waist) with a tape or string; one mistake per step to avoid. Plain-language, cm and inches.
+3. How each cut should fit: biker (close, structured, belted waist), bomber (ribbed hem, forgiving), cafe racer (slim, band collar), vintage/double-breasted (more room). Describe from the cut guide on the live collection page, add no new product claims.
+4. Layering: tee only vs shirt vs light sweater; sheepskin is lighter and softer than cowhide (already stated on the collection page). Sizing for Pakistan winters by region only in general terms.
+5. The Kordovan size chart: pull the REAL size chart from the live product pages (Shopify) and show it as a table with the chest/length numbers exactly as listed. If the numbers differ across products, show the range and say which page to use. Do not invent measurements.
+6. Made to order and size: the jacket is cut after you order, so the size is set at checkout. Give the reason; say "about 3 weeks"; paid in full online; no COD. Any exchange/alteration/return policy: quote ONLY from the live Returns/Shipping policy page, else omit.
+7. FAQ block (5 Qs, FAQPage JSON-LD): how tight should a leather jacket be; between two sizes which to pick; how to measure chest; does leather stretch (say only what is generally true: leather softens and gives a little with wear, do not promise); do I size up for winter.
+LINKS: /collections/mens-leather-jackets (descriptive anchor), /collections/mens-biker-leather-jackets, /collections/mens-bomber-leather-jackets, the top-10 brands article, 2 specific jackets. Request internal links back via ops/seats/seo-analytics/INBOX.md.
+LINK-EARNING ANGLE: a printable measure-yourself checklist is quotable by other sites.
+HARD RULES: no coins, no Karachi, no "our workshop" (a supplier makes our products), no croc/snake/python/ostrich/exotic/fur, no invented stats/reviews/stock counts, top-grain not full-grain, no cowhide-on-request claim (unconfirmed), no 'best'. Run the CQRO rule gate before articleCreate; read back live; Founder requests indexing in GSC.
 
 Cadence: every Wednesday 10:41 PKT (`trig_` in CLAUDE.md). New articles only (refreshes of existing pages stay on the SEO plan + Founder yes).
 Format: proven 'Top 10 / price bands / guide' style; 1,200-1,600 words; answer-first intro; price table from LIVE Shopify prices; links to 2-3 money collections with descriptive anchors; FAQ block; no exact competitor prices; no Karachi/coins/workshop/croc words/full-grain on jackets/RFID/invented reviews or stats/fake urgency; 'handcrafted in Pakistan'.
