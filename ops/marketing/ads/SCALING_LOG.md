@@ -46,3 +46,9 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - Budgets read back: Vault lane 500, Hats 840, Prospecting 640, H1 860, Vault stop-digging 500, Gloves split 620 (in review), Retarget 640, RT-W 400 = 5,000.
 - Standing rule: gloves lifestyle ad (120256327312140428) pause at Rs 1,500 spend with 0 orders. RT-W: pause Dec 6 if no new order.
 - FOUNDER: "keep working on our ads every single day" -> scaling monitor trig_01U3DPy6Fet1FxzGYzKhYUHG changed from every 3 days to DAILY 13:17 PKT. Playbook rules apply daily (max 1 change per ad set / 72h).
+
+## Dec 3 2026 13:18 PKT daily monitor (REPORT ONLY: every ad set was edited today, 72h lock)
+- Shopify orders since Dec 2: 8 on Dec 2, 3 so far Dec 3 (23252-23254). By utm_content: gloves split comparison 3 (Dec 1 + 2 today, ~Rs 2,200 each) -> graduate confirmed; H1 Mocha 2 (23243, 23252); Hats warm 2 Clifford status (23245 10,750 + 23250 5,050) + 1 Vault lamp (23249 3,450); RT-W chaidhaba 1 (23244). 5 of 14 carry no UTM.
+- Per-ad 7d Meta spend: gloves lifestyle 1,129 / 0 orders (kill line 1,500, not hit); executive static 176 / 0; Clifford objection 620 / 0; Retarget v2 7,160 (Meta 11 purchases, Shopify ~4); H1 12,749 (Meta 9); RT-W chaidhaba 3,489 (Meta 3, Shopify ~1-2).
+- New solo ad sets (gloves split, Vault stop-digging) show 0 spend in the 7d read; they were created today and are still in review/learning. Check again tomorrow.
+- No changes. Total Rs 5,000/day unchanged. Next: gloves lifestyle pause at 1,500; RT-W Dec 6 review; Dec 4 read of Retarget cost > 1,400 trigger.
