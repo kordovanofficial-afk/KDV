@@ -1,6 +1,8 @@
 # DRAFT (L1, not live): /collections/mens-leather-jackets, metafield custom.description
 Status: draft for Founder. CQRO rule check + before-value file (live value saved at apply time) required before any write. Single writer: SEO seat.
-Collection id gid://shopify/Collection/438804021488. Live read Dec 3: 28 ACTIVE jackets, Rs 22,000-35,000, all MTO (inventory 0 by design).
+Collection id gid://shopify/Collection/438804021488. Live read Dec 3: 28 ACTIVE jackets, all men's, price field min Rs 22,000 (The Iconic) to max Rs 35,000 (Urban Rider); no Stallion (1-year warranty) in this collection.
+CQRO Dec 3 (REGISTER JC-0..19): fixes applied below (free-delivery wording, "cut for one customer", dropped "easiest cut to wear", "warm without bulk", "Four cuts, one leather", stock wording). Cowhide-on-request: CONFIRMED by Founder Dec 3 in chat (supplier can make cow leather on request, priced separately); log it in REGISTER.
+Construction details (asymmetric zip, ribbed hem, band collar, "arrive already broken in") are copied from the live collection editorial; maker re-checks them against live product text at apply time.
 
 ## What the live page already has (do NOT rewrite)
 descriptionHtml + custom.editorial already contain: top-grain sheepskin, price bands from live prices, real vs rexine checks, MTO reason + about 3 weeks, FAQPage JSON-LD, cut guide, sizing. The AI-answer recipe is already on the page. The gap is NOT this copy.
@@ -17,9 +19,9 @@ descriptionHtml + custom.editorial already contain: top-grain sheepskin, price b
 
 ## Replacement text (HTML; convert to the rich-text format on apply)
 <h2>Men's leather jackets at Kordovan</h2>
-<p>Kordovan sells genuine top-grain sheepskin leather jackets for men, handcrafted in Pakistan and made to order in your size. Regular prices run from Rs 22,000 to Rs 35,000, and delivery is free across Pakistan.</p>
-<h2>Four cuts, one leather</h2>
-<p><strong>Biker jackets</strong> have the asymmetric zip and belted waist. <strong>Bombers</strong> have a ribbed collar, cuff and hem and are the easiest cut to wear. <strong>Cafe racers</strong> are minimal, with a band collar and straight zip. <strong>Vintage and distressed</strong> finishes arrive already broken in. Every jacket here is top-grain sheepskin: light, soft and warm without bulk.</p>
+<p>Kordovan sells genuine top-grain sheepskin leather jackets for men, handcrafted in Pakistan and made to order, cut for one customer in your size. Regular prices run from Rs 22,000 to Rs 35,000, and delivery is free (orders over Rs 5,500, paid online).</p>
+<h2>Biker, bomber, cafe racer and vintage cuts</h2>
+<p><strong>Biker jackets</strong> have the asymmetric zip and belted waist. <strong>Bombers</strong> have a ribbed collar, cuff and hem. <strong>Cafe racers</strong> are minimal, with a band collar and straight zip. <strong>Vintage and distressed</strong> finishes arrive already broken in. Every jacket here is top-grain sheepskin, which is light and soft.</p>
 <h2>Made to order: what to expect</h2>
 <p>Each jacket is cut for one customer after you order, so allow about 3 weeks to your door. It is paid in full online (card or JazzCash), and cash on delivery is not offered because a jacket cut to your size cannot be resold. A lifetime craftsmanship warranty covers every jacket.</p>
 <h2>Wearing your jacket</h2>
