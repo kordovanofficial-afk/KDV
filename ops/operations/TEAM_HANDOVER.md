@@ -84,3 +84,11 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Still open for the Founder to forward: Tahir = For_Tahir_ToSource_Dec1.txt + hat restock + unfulfilled orders; Ahsan = 5 product photos (overdue), daily STORE SALES, filming list (overdue).
 - Waiting on Founder: Vault images + dimensions + lining; Armour PDP phone-size yes (WEEKLY_APPROVALS.md); wallet benefits for Thomas/Shelby/Truckkr.
 - Next check-in Dec 3.
+
+## Dec 3 check-in
+- Bridge watch: CONNECTED (curl works now). 564 sent since restart, 0 failed, 2 queued, uptime 497h, last sent 06:21Z today.
+- HQ: no new/in-progress assignments. Nothing waiting from the Founder in Boardroom.
+- Done: SEO baseline frozen (ops/marketing/seo/reports/2026-12_baseline.md); Vault test ad set live (SCALING_LOG).
+- Still open, Founder to forward (windows closed): Tahir = For_Tahir_ToSource_Dec1.txt + hat restock (114) + unfulfilled orders (#23245, #23248, #23250-52); Ahsan = 5 product photos (overdue), daily STORE SALES, filming list (overdue).
+- Waiting on Founder: yes to "one concept per ad set at Rs 500/day, trim H1 Mocha"; Vault dimensions/lining; wallet benefits (Thomas/Shelby/Truckkr); Armour photos+video; request indexing (Vault page, wallet blog, Armour); first real order for ChatGPT pixel check.
+- Next check-in Dec 5.
