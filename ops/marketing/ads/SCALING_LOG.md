@@ -30,3 +30,8 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - Published; status IN_PROCESS (Meta review). ads_duplicate_entity unavailable; budgets in this tool use x100 minor units.
 - TODO: when the 3 new ads go ACTIVE, PAUSE the 3 originals (ads 120256341360510428, 120256341360860428, 120256341525320428). Do NOT pause before — the lamp ad has 6.97% CTR.
 - Read: Rs 1,000-3,000 spend per ad, Vault ceiling ~1,460/order.
+
+## Dec 3 2026 05:46 PKT — Vault check
+- New test-lane ads now delivering but tiny (lifetime): comparison Rs 1.3/6 imps, stop-digging Rs 3.7/11 imps, colour-pick Rs 10.9/37 imps. Meta is starving them again even in their own set.
+- Original lamp ad `120256341360860428` (Hats WARM) = Rs 350, 375 imps, 6.13% CTR, **1 purchase** (first Vault order, ~Rs 350 CPA). DECISION: NOT paused (it is the Vault winner so far). Originals comparison (Rs 19) and colour-pick (Rs 14) are starved too; left on, no loss.
+- Next: Founder's yes on "one concept per ad set, Rs 500/day" (WhatsApp Dec 2 night). Dec 4 monitor reads again.
