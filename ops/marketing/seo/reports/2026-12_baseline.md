@@ -2,7 +2,7 @@
 Window: GSC 4–30 Nov 2026 (27 days; 1 Dec not yet in GSC). Shopify sessions 4 Nov–1 Dec. Source: GSC (`kdv-seo-mcp`), Shopify analytics. GA is not connected.
 
 ## Search Console (27 days)
-- Clicks **8,101** · Impressions **196,626** · CTR **4.12%** · avg position ~7.0 (rose to ~9.6 on 28–30 Nov as impressions jumped: new long-tail queries).
+- Clicks **8,231** · Impressions **196,572** · CTR **4.19%** · avg position ~7.0 (rose to ~9.6 on 28–30 Nov as impressions jumped: new long-tail queries).
 - Daily clicks 245–366 (flat); impressions 6.1k → 9.2k/day (+50%).
 
 ## Top pages by clicks (5 Nov–2 Dec)
