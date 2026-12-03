@@ -37,17 +37,18 @@ Grep the archives before re-investigating anything. Add new long write-ups to `o
 | Finance | `ops/seats/finance/` | charter live Dec 3 |
 | Ops (stock, WhatsApp, PostEx) | `ops/seats/ops/` | charter live Dec 3 |
 | Store CRO (theme/PDP/cart) | `ops/seats/store-cro/` | charter live Dec 3 |
-| Content/Blog | (Wed 10:41 PKT task; charter pending) | pending |
+| Content/Blog | `ops/seats/content/` (Wed 10:41 PKT task) | charter live Dec 3 |
 | Analytics + Market Intel | `ops/intel/` (task `trig_01KyrirpMU3eEBpgshwNTHA8`, 07:30 PKT) | live |
 | CQRO (quality gate) | `.claude/agents/cqro.md` | live |
 - Single writer per surface: only Paid Media writes to Meta; only SEO to seo fields; only Store CRO to the theme branch. Others ask via `ops/seats/<seat>/INBOX.md`.
 - Disagreement: metric owner decides in own domain; cross-domain = CEO with Alex lens; money/irreversible = Founder. Show both views.
+- Monday scorecard template `ops/scorecards/TEMPLATE.md`; first draft `ops/scorecards/2026-12-03_scorecard_0.md`.
 - Seats read their `ops/intel/LATEST_<seat>.md`; no seat searches the web on its own. Monday one-page scorecard = orders/day, spend, Shopify CPA, CVR, GSC clicks, RTO/refusal, stock-outs, real ROAS.
 - Old agents (`cro`, `cmo`, `ad-director`, `cfo`, `coo`) still exist until Week 3-4 retirement; where they conflict with a seat charter, the charter wins.
 
 ## SCHEDULES (PKT)
-06:47 morning brief (`trig_01MoDsdkvSLUsZux7nsEYYXP`) | 07:30 Market Intel | 10:13 daily SEO row (`trig_012uFWWM7dFSr5hqTzMNWveM`) | Wed 10:41 new blog |
-11:59 team check-in every 2 days (`trig_01FZUWyfpBhnn9BUytoB2t45`) | 13:17 ads monitor (`trig_01U3DPy6Fet1FxzGYzKhYUHG`) | 23:30 nightly WhatsApp/stock (`trig_01F7dSLQsNatvpcAJWx4yZxL`).
+LIVE (verified in trigger list Dec 3): 07:30 Market Intel `trig_01KyrirpMU3eEBpgshwNTHA8` | 10:13 daily SEO row `trig_012uFWWM7dFSr5hqTzMNWveM` | Wed 10:41 new blog `trig_01GiMCRUKN6TjBHRCDivGwBZ` | 13:17 ads monitor `trig_01U3DPy6Fet1FxzGYzKhYUHG` | Dec 4 08:00 ads brief `trig_012Jpn5Q21CnXm1sG8nrsb6p` | Dec 7 jackets SEO read | Jan 15 ChatGPT-ads revisit.
+NOT FOUND in the trigger list Dec 3 (listed in the old CLAUDE.md, may have expired): 06:47 morning brief, 11:59 team check-in, 23:30 nightly WhatsApp/stock run. Founder decides whether to recreate. No long autonomous loops between runs unless the Founder asks. Anything a human must do = a ready-to-forward file in `downloads/` + a line in `ops/operations/TEAM_HANDOVER.md`.
 No long autonomous loops between runs unless the Founder asks. Anything a human must do = a ready-to-forward file in `downloads/` + a line in `ops/operations/TEAM_HANDOVER.md`.
 
 ## MODEL POLICY (Founder, Nov 23)
