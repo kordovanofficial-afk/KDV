@@ -232,3 +232,5 @@ Alex verdict CHANGE on v2: warm film doing a cold job; hook frame showed only a 
 - Dec 1: Armour website image prompts (7 shots) written; audit found current gallery AI renders have a US note, brand-marked watch, bank-card chips, notepad text and NO phones-in-slots shot. Replace 2,3,4,6; real photos tomorrow drive the rebuild. downloads/Kordovan_The_Armour_Website_Image_Prompts.pdf
 - Dec 1: whole-catalogue audit done (ops/marketing/seo/audit_2026-12-01/AUDIT_REPORT.md): 109 metafield writes, 41 titles, 19 description fixes, fake Bella Duff testimonial removed, tags cleaned; 5 no-image products to Ahsan.
 - Dec 2: ChatGPT ads: pixel set up (free), NO spend; revisit Jan 15 2027. Decision file ops/marketing/ads/CHATGPT_ADS_DECISION_2026-12-02.md.
+
+- Dec 3: Founder asked for role-based desks. Proposal `ops/agents/ORG_V2_PROPOSAL_2026-12-03.md` (waiting for his yes; no agent files or schedules changed).
