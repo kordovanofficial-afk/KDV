@@ -47,8 +47,8 @@ Grep the archives before re-investigating anything. Add new long write-ups to `o
 - Old agents (`cro`, `cmo`, `ad-director`, `cfo`, `coo`) still exist until Week 3-4 retirement; where they conflict with a seat charter, the charter wins.
 
 ## SCHEDULES (PKT)
-LIVE (verified in trigger list Dec 3): 07:30 Market Intel `trig_01KyrirpMU3eEBpgshwNTHA8` | 10:13 daily SEO row `trig_012uFWWM7dFSr5hqTzMNWveM` | Wed 10:41 new blog `trig_01GiMCRUKN6TjBHRCDivGwBZ` | 13:17 ads monitor `trig_01U3DPy6Fet1FxzGYzKhYUHG` | Dec 4 08:00 ads brief `trig_012Jpn5Q21CnXm1sG8nrsb6p` | Dec 7 jackets SEO read | Jan 15 ChatGPT-ads revisit.
-NOT FOUND in the trigger list Dec 3 (listed in the old CLAUDE.md, may have expired): 06:47 morning brief, 11:59 team check-in, 23:30 nightly WhatsApp/stock run. Founder decides whether to recreate. No long autonomous loops between runs unless the Founder asks. Anything a human must do = a ready-to-forward file in `downloads/` + a line in `ops/operations/TEAM_HANDOVER.md`.
+LIVE (Dec 3, all PKT): 06:47 morning brief `trig_01VbSsjrvG6P7docLgjoH2ZM` | 07:30 Market Intel `trig_01KyrirpMU3eEBpgshwNTHA8` | 10:13 daily SEO row `trig_012uFWWM7dFSr5hqTzMNWveM` | 10:41 BLOG ENGINE daily, alternating ideate day / publish day = 1 article per 2 days `trig_01GiMCRUKN6TjBHRCDivGwBZ` (rules: `ops/seats/content/BLOG_PLAYBOOK.md`, topics `TOPIC_MAP.md`, links `ops/marketing/seo/BACKLINK_PLAN.md`) | 11:59 org check-in every 2 days `trig_01NTixG41pc5LmzjMHnQZzQa` | 13:17 ads monitor `trig_01U3DPy6Fet1FxzGYzKhYUHG` | 23:30 Ops nightly stock run `trig_01S1mBm9AvzwonrT1eyDhzAF` | one-shots: Dec 4 ads brief, Dec 7 jackets SEO read, Jan 15 ChatGPT-ads revisit.
+No long autonomous loops between runs unless the Founder asks. Anything a human must do = a ready-to-forward file in `downloads/` + a line in `ops/operations/TEAM_HANDOVER.md`.
 No long autonomous loops between runs unless the Founder asks. Anything a human must do = a ready-to-forward file in `downloads/` + a line in `ops/operations/TEAM_HANDOVER.md`.
 
 ## MODEL POLICY (Founder, Nov 23)
