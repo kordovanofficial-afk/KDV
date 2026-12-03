@@ -12,7 +12,7 @@ Consistent name + URL everywhere. Track in ops/marketing/seo/BACKLINK_LOG.md (ur
 Pakistani fashion, lifestyle and business writers; local "best of" and "top brands" list authors (we are already ranked #2 for the top-10 jacket query: be accurate and make it easy to include us); student/tailor/craft blogs; reclaim unlinked brand mentions (search "Kordovan" mentions, ask to add a link).
 Product gifting to creators is a COST (inventory): needs the Founder's yes per case and must be disclosed by the creator.
 
-## 4. Community (genuine answers only, disclosed, low volume)
+## 4. Community (Reddit/Quora): SKIPPED by Founder Dec 3. Do not draft or suggest Reddit replies; revisit only if he asks.
 Quora, Reddit (r/pakistan, r/malefashionadvice style threads), Facebook groups: answer real leather questions with real expertise; link only when it truly helps. Mostly nofollow, but it feeds traffic and brand search.
 
 ## 5. Weekly cadence
