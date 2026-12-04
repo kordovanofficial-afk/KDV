@@ -69,3 +69,9 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - Paused (read back PAUSED): tof_executive_static_value_studio_v1 (120256327312170428), tof_vault_split_comparison_v1 (120256341360510428). Prospecting ad set 120256055941820428 (Rs 640/day) now has no active ads: money idle. 72h lock blocks moving budget until Dec 6; plan: first new static (downloads/Static_Ad_Prompts_Dec4.md) goes there after Founder yes to activate.
 - Ads Library (PK, active) gives titles/dates only, no images or performance. Pattern: Jagro = price in headline + free card holder + "check first, pay later" + 50K customers; Herdon = 10+ near-identical ad copies; Hilyah = catalogue-style; Lockzy = belt colour variants. Nobody leads with a comparison or leather-proof hook. Prompts built on that gap.
 - Dec 4: Founder set TEST-lane rule (1 ad per ad set, Rs 500/day, replace each closed test with a new researched angle). Written to SCALING_PLAYBOOK.
+
+## Dec 4 ~16:00 PKT: LAUNCHED test #1 (Founder yes)
+- Ad set 120256397640700428 "KDV | TOF Test | st_mocha_twowallets_v1", Rs 500/day, campaign 120256055924930428 (Prospecting). Same audience as Prospecting (LLA 1% + 3%, 9 cities, 6 exclusions incl. COD Refusers 120253660257910428), A+A on, Advantage+ placements.
+- Ad 120256397646090428 / creative 1805619894065754 / image hash 411639620e87c0fa0dba3fa2633ca19a. Link kordovanleather.com/products/mocha-mate, utm_content=st_mocha_twowallets_v1, utm_campaign=tof_test_dec26. Read back: ACTIVE, IN_PROCESS (in Meta review).
+- Gotcha: budgets go in x100 units (Rs 500 = 50000). First draft was Rs 5; corrected before publish.
+- Read plan: day-2 (Dec 6) dud check only; kill at spend >= ~Rs 1,500-2,250 with 0 Shopify orders; winner => scaling campaign. Old Prospecting ad set 120256055941820428 (Rs 640) stays empty; move its budget Dec 6.
