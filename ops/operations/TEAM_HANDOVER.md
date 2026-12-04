@@ -92,3 +92,4 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Still open, Founder to forward (windows closed): Tahir = For_Tahir_ToSource_Dec1.txt + hat restock (114) + unfulfilled orders (#23245, #23248, #23250-52); Ahsan = 5 product photos (overdue), daily STORE SALES, filming list (overdue).
 - Waiting on Founder: yes to "one concept per ad set at Rs 500/day, trim H1 Mocha"; Vault dimensions/lining; wallet benefits (Thomas/Shelby/Truckkr); Armour photos+video; request indexing (Vault page, wallet blog, Armour); first real order for ChatGPT pixel check.
 - Next check-in Dec 5.
+- Dec 4 (Ops/Tahir): KDV#23255 Rs 84,250 COD (2 cabin trolley bags) is dispatched via PostEx. Please confirm with the customer by phone/WhatsApp that they expect it, to prevent an RTO.
