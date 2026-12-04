@@ -76,3 +76,7 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - Gotcha: budgets go in x100 units (Rs 500 = 50000). First draft was Rs 5; corrected before publish.
 - Read plan: day-2 (Dec 6) dud check only; kill at spend >= ~Rs 1,500-2,250 with 0 Shopify orders; winner => scaling campaign. Old Prospecting ad set 120256055941820428 (Rs 640) stays empty; move its budget Dec 6.
 - Dec 4: Test #2 creative READY, not launched: st_vault_digging_v1 (downloads/st_vault_digging_v1.jpg). Subline changed from "TWELVE SLOTS. ONE WALLET." to "EVERY CARD HAS ITS PLACE." (image shows ~6 slots). Launch Dec 6 at Rs 500/day own ad set, funded by cutting Retarget v2 once the 72h lock ends (Founder yes at that time).
+
+## Dec 4 ~16:30 PKT: LAUNCHED test #2 (Founder: "forget about the 5000 allocation for a while... run this now")
+- Ad set 120256397758610428 "KDV | TOF Test | st_vault_digging_v1", Rs 500/day, Prospecting campaign. Ad 120256397760420428 / creative 1497808848956284 / image hash d92c798ba5d7ffa5fb77cf5e9bb44313. Link /products/the-vault-two-tone-leather-bifold-wallet, utm_content=st_vault_digging_v1. Read back: ACTIVE, IN_PROCESS (review).
+- Total daily budget is now ~Rs 5,500 intended (5,000 allocation lifted by Founder to scale; test budgets are additive). Retarget v2 cut NOT needed. Kill rule unchanged (spend >= 1.5x ceiling, 0 Shopify orders).
