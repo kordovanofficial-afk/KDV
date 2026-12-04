@@ -88,3 +88,8 @@ One entry per nightly run (23:30 PKT). Last-read timestamp at the bottom of each
 - WhatsApp last 24h: 1 inbound from the Founder (07:57 PKT "Yes go ahead and", auto-acked; the work was done in chat). No STORE SALES from Tahir/Ahsan; nothing applied to stock. Queued Tahir/Ahsan messages stay WAITING (windows closed).
 - Sent the Founder a short night update (ads applied, gloves split graduated, GA4 connected, Org v2 waiting on his yes) and asked him to reply to keep the window open.
 - GA4 live via kdv-seo-mcp v1.1 (28d: Paid Social 82 transactions / Rs 336k, Organic Search 48 / Rs 181k, Direct 21, Unassigned 83, Organic Social 11, AI Assistant 2).
+
+## Nightly run 2026-12-04 23:30 PKT
+- WhatsApp last 24h: Ahsan sent STORE SALES 04-Dec (22:03 PKT, 11 lines). Front-desk Worker already replied "Done:" for 3 lines (Gloves Black M -2 now -1; Gloves Dark Red L -1 now 3; Imperial Reversible Belt Black & Brown -2 now -3), so I applied nothing (no double-apply). 8 lines asked back by the Worker, still unanswered: Tp-Hairon Ladies bag, Bella Duff x2 (colour?), TP Eva Clutch Tan, Armour Dual Mobile Crazyhorse w/ Note Pad x2, Long Wallet Gift Box, DT Cow Leather Button Vest Brown, Mocha Mate x1, DT Biker Jacket Tan M. Founder: none in the last 24h.
+- Stock note: Gloves Black M now -1 and Imperial Belt Black & Brown now -3 (stock records were already behind; Founder says not to worry about stock). Mocha Mate "no matching product" is a name mismatch (title differs on the site): Ops should give Ahsan the exact Shopify name.
+- Sent Ahsan the queued Nov 23 message (daily STORE SALES habit + 5-product photos). Tahir queued messages stay WAITING (window closed).

@@ -78,7 +78,7 @@ Status: SENT 2026-11-15 15:25 PKT. On reply: compare with ops/operations/wallet_
 ## SENT 2026-11-21 16:15 PKT — to Mr. Tahir (923002042352): bag costs + Extendable count (wamid ...NUI1NEQ2QkE5OUI2ODU3QjY4; he texted Hi at 15:43 PKT; window open until Nov 22 15:43 PKT)
 Send the text of downloads/For_Tahir_Bag_Costs_Nov21.txt as soon as Tahir messages the Kapso number (24h window). He has NEVER messaged it, so it can't be sent until he does. Founder (Nov 21): he is asking Tahir to text the Kapso number; send as soon as Tahir's first message lands, and push for a reply within 24h. Check-ins scheduled via send_later.
 
-## Nov 23 — queued for Ahsan (send when he next messages) — Status: WAITING
+## Nov 23 — queued for Ahsan (send when he next messages) — Status: SENT 2026-12-04 23:35 PKT (he texted STORE SALES 22:03 PKT; photos wording changed 'kal tak' -> 'jald')
 "Assalam o Alaikum Ahsan bhai! Asad sahab ne kaha hai ke ab main aap se direct baat karunga. 2 cheezen:
 1) Har shaam store band hone se pehle 'STORE SALES dd-Mon' bhej dein (agar koi sale nahi hui to 'NO SALES dd-Mon'). Is se website ka stock theek rehta hai aur main aap se direct baat kar sakta hoon.
 2) 5 products ki photos (Master's, City Backpack, Voyager, A4 Folder, Lanyard) kal tak chahiye – list Asad sahab ne bheji thi.
