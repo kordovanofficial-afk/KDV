@@ -16,3 +16,10 @@ Needs: Founder deploy yes (one deploy), CQRO check.
 - Live read-back: jacket PDP shows kv-mto-steps + kv-mto-fit; /collections/mens-leather-jackets shows kv-coll__mto; Mocha PDP untouched.
 - Dropped "Lifetime warranty" from my new collection strip (CQRO: per-jacket warranty UNVERIFIED, JC-11). The existing PDP badge is unchanged.
 - Removed the unsourced "winter is our busiest season and the bench is full" from the PDP accordion (theme). The same phrase is ALSO in all 30 jackets' product descriptionHtml (data, not theme). Sweep needs a Founder yes (L2 bulk write, before-value file first).
+
+## 2026-12-04 - Jacket description sweep (Founder: "yes, sweep the 30 jacket descriptions")
+- Removed the unsourced capacity claim "winter is our busiest season and the bench is full, so " from `descriptionHtml` of all 30 active jackets. Sentence now reads "...we would rather quote you honestly than promise a date we can't hold."
+- Only descriptionHtml changed (no seo, no metafields; shadow-rider reviews_verified untouched). 2 batches x 15 `productUpdate`, 0 userErrors.
+- Before/after files: `ops/marketing/seo/jackets_bench_sweep_2026-12-04/before.json` and `after.json`.
+- Read-back: 4 products (rebel, maverick, durham, shadow-rider) read from Shopify show the new text; live Maverick PDP has 0 matches for "bench is full". Shopify text search still lists 14 handles for the phrase = stale search index, not content (direct reads are clean).
+- Revert: write `before.json` descriptionHtml back via productUpdate.
