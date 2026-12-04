@@ -91,3 +91,9 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - Link /products/the-saffire-belt, utm_content=st_belt_tenyears_v1. Read-back: ACTIVE / IN_PROCESS (review).
 - Founder go: "its the sapphire belt in brown and it shows stok". Saffire is NOT inventory-tracked (tracksInventory false, policy CONTINUE), so a 0 count is meaningless and it always sells. Image shows the brown belt; note the stitching colour differs slightly from the live Brown photo.
 - Test spend now 4 x Rs 500 = Rs 2,000/day. Recommend capping at 4 concurrent tests until one shows a real Shopify CPA at or under its ceiling.
+
+### Dec 4, TEST #5 launched: Clifford hat (Faded Black) "Not for everyone. That's the point."
+- Ad set 120256397898760428 (Rs 500/day), ad 120256397900300428, creative 1460345399019561, image hash a08964b8e2c35afe122b03e65e457b57, file `downloads/st_hat_notforeveryone_v2.jpg`. Read-back: ACTIVE / IN_PROCESS.
+- Link /products/clifford-cowboy-hat-faded-black, utm_content=st_hat_notforeveryone_v2. Image checked against the live Faded Black photo (matches).
+- Stock risk: Faded Black 15 total (S 4, M 10, L 1, XL 0). Same SKU also sells in the warm Hats set. Pause this test if stock hits about 5 with no restock.
+- Caveat: Clifford was a WARM winner; this is its first cold test. Total test spend now 5 x Rs 500 = Rs 2,500/day (above the 4-test cap I recommended; Founder sent it as a go).
