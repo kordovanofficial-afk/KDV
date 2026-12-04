@@ -58,3 +58,9 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - Gloves lifestyle ad 120256327312140428: 7d spend Rs 1,557.73, 0 purchases = kill line (1,500) crossed. A pause call at ~11:00 PKT was interrupted by the Founder before it ran, so it is NOT paused; spend barely moved since the morning (1,557.49 -> 1,557.73, Meta is starving it), so no money is being lost. Left ACTIVE; asking the Founder for a one-word yes to pause it.
 - New solo sets delivering: gloves split solo 371 spend (1 ATC, 0 purchases), Vault stop-digging solo 363 (CTR 1.97%). RT-W chaidhaba 3,512 / 3 Meta purchases (Shopify ~1); Dec 6 review stands.
 - No budget changes. Total Rs 5,000/day.
+
+## Dec 4 2026 ~14:00 PKT: gloves lifestyle PAUSED (Founder "pause it") + 14-day deep check
+- Paused ad 120256327312140428 (7d/14d spend 1,557.73, 0 orders, kill line 1,500). Read back: status PAUSED.
+- Side effect to watch: the Prospecting ad set (120256055941820428, 640/day) now holds only executive static (194 spend, CTR 0.76%, 0 orders) and the ORIGINAL vault split comparison (19.88, starved duplicate of the Vault-lane copy). Meta will push the 640/day onto those two. No receiver ad set can be edited before Dec 6 (72h lock / new sets), so no budget move now.
+- 14d per-ad (Meta spend / purchases): H1 Comparison 23,893 / 20 (Shopify ~1,416 7d, last 3d weak) · Retarget v2 7,824 / 11 (Shopify ~4, ~1,950) · RT-W chaidhaba 5,802 / 6 (Shopify ~1-2) · Clifford objection 993 / 0 · Vault lamp 537 / 1 · Clifford status 415 / 1 · gloves split solo 372 / 0 · Vault stop-digging solo 363 / 0 · Vault colour-pick 304 / 0 · belt 154 / 0 (1 ATC) · executive 195 / 0 · Vault split dup 20 / 0.
+- PROPOSED for Dec 6 (needs Founder yes): re-use the Prospecting 640 on whichever new solo set has an order by then, and pause executive static + the Vault split duplicate there.
