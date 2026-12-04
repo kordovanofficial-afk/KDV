@@ -85,3 +85,9 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - Ad set 120256397789580428 "KDV | TOF Test | st_gloves_feel_v1", Rs 500/day, Prospecting campaign. Ad 120256397791580428 / creative 1057316850730973 / image hash 18d302deb1e9645afe2a24ed6665a61b. Link /products/durable-mens-leather-gloves-light-brown-kordovan, utm_content=st_gloves_feel_v1. Image verified vs live product photo (strap, buckle, seams).
 - RISK NOTE: Shopify showed totalInventory 14 for gloves at launch; Founder says back stock can be replenished within a day. Ops seat: sync gloves stock on tonight's run; pause the gloves tests if stock hits ~5 and no restock lands.
 - Live tests now: Mocha (…700428), Vault (…758610428), Gloves (…789580428), each Rs 500/day.
+
+### Dec 4, TEST #4 launched: Saffire belt "A belt should outlast three trends."
+- Ad set 120256397828320428 (Rs 500/day), ad 120256397837030428, creative 1181575657670631, image hash 2e18264edfbffdd3b240aab019c79603, file `downloads/st_belt_tenyears_v1.jpg`.
+- Link /products/the-saffire-belt, utm_content=st_belt_tenyears_v1. Read-back: ACTIVE / IN_PROCESS (review).
+- Founder go: "its the sapphire belt in brown and it shows stok". Saffire is NOT inventory-tracked (tracksInventory false, policy CONTINUE), so a 0 count is meaningless and it always sells. Image shows the brown belt; note the stitching colour differs slightly from the live Brown photo.
+- Test spend now 4 x Rs 500 = Rs 2,000/day. Recommend capping at 4 concurrent tests until one shows a real Shopify CPA at or under its ceiling.
