@@ -1116,3 +1116,14 @@
 .kv-tm__state{text-align:center;padding:8px 0 4px;}
 .kv-tm__state p{font-size:14.5px;color:var(--walnut);line-height:1.6;}
 .kv-tm__wa{display:block;text-align:center;margin-top:20px;padding-top:16px;border-top:1px solid var(--border);font-size:13.5px;color:var(--cognac);text-decoration:underline;}
+
+/* Dec 4 trust draft: made-to-order steps + jacket fit link (PDP) and jackets collection strip */
+.kv-mto-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px;}
+.kv-mto-steps li{background:rgba(160,98,58,.07);border-left:3px solid #A0623A;border-radius:6px;padding:10px 12px;font-size:13px;color:var(--walnut);display:flex;flex-direction:column;gap:2px;}
+.kv-mto-steps li b{color:var(--ink);font-weight:600;font-size:13.5px;}
+.kv-mto-fit{display:flex;align-items:center;gap:8px;margin-top:12px;padding:11px 14px;border:1px solid var(--pine);border-radius:8px;font-size:13.5px;font-weight:600;color:var(--pine);}
+.kv-mto-fit svg{width:18px;height:18px;fill:var(--pine);flex:none;}
+.kv-coll__mto{margin:16px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.kv-coll__mto div{background:rgba(160,98,58,.07);border-radius:8px;padding:12px 14px;font-size:13px;color:var(--walnut);}
+.kv-coll__mto b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px;}
+@media(max-width:640px){.kv-coll__mto{grid-template-columns:1fr;}}

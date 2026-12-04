@@ -248,6 +248,22 @@
       {%- endcomment -%}
       {%- if mto -%}
         <div class="kv-pdp__ship kv-pdp__ship--mto"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Made to order — paid online at checkout.</b> Cut and stitched for you, then delivered — <b>about 3 weeks to your door</b>. Pay by card or JazzCash. Cash on delivery isn’t offered on made-to-order pieces, because each one is cut for a single customer.</div></div>
+        {%- comment -%}
+          Dec 4 trust draft: show the buyer exactly what happens after they pay,
+          and give jackets a one-tap way to send measurements. Every claim here
+          already appears elsewhere on this page (about 3 weeks, cut for one
+          customer, send chest/shoulder/sleeve). No reviews, counts or guarantees
+          are added.
+        {%- endcomment -%}
+        <ol class="kv-mto-steps">
+          <li><b>1. You order</b><span>Pay online by card or JazzCash. Payment starts the cutting.</span></li>
+          <li><b>2. Cut &amp; stitched for you</b><span>Made to your size by skilled leather artisans in Pakistan.</span></li>
+          <li><b>3. At your door</b><span>About 3 weeks from checkout. Free delivery over PKR 5,500.</span></li>
+        </ol>
+        {%- if product.type contains 'Jacket' -%}
+          {%- capture wa_fit -%}Hi, I'd like to order the {{ product.title }}. My measurements are: chest ___ shoulder ___ sleeve ___{%- endcapture -%}
+          <a class="kv-mto-fit" href="https://wa.me/{{ wa }}?text={{ wa_fit | url_encode }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2z"/></svg>Not sure of your size? Send your measurements on WhatsApp</a>
+        {%- endif -%}
       {%- else -%}
         <div class="kv-pdp__ship"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Order today, dispatched in 1–2 days.</b> Cash on delivery available nationwide. Delivered in 2–6 business days.</div></div>
       {%- endif -%}
@@ -464,7 +480,7 @@
     <div class="kv-pdp__acc">
       <details open><summary>Leather Care</summary><div class="b">Wipe with a soft, dry cloth, condition every 4–6 weeks, and keep out of prolonged sun and water. See our full <a href="/pages/leather-care-guide">Leather Care Guide</a>.</div></details>
       {%- if mto -%}
-        <details><summary>Shipping &amp; Payment</summary><div class="b">This piece is made to order, so allow <b>about 3 weeks from checkout to your door</b> — skilled leather artisans in Pakistan cut and stitch it for you, then it ships. Winter is our busiest season and the bench is full, so we would rather quote you honestly than promise a date we cannot hold. Free delivery over PKR 5,500. <b>Payment is taken in full online at checkout</b> — credit card, debit card or JazzCash. Cash on delivery and bank transfer aren’t available on made-to-order pieces: each one is cut and stitched for a single customer to their measurements, so it cannot be put back on a shelf. Payment is what starts the cutting. Returns are handled case by case — see <a href="/pages/returns">Returns &amp; Exchanges</a>.</div></details>
+        <details><summary>Shipping &amp; Payment</summary><div class="b">This piece is made to order, so allow <b>about 3 weeks from checkout to your door</b> — skilled leather artisans in Pakistan cut and stitch it for you, then it ships. We would rather quote you honestly than promise a date we cannot hold. Free delivery over PKR 5,500. <b>Payment is taken in full online at checkout</b> — credit card, debit card or JazzCash. Cash on delivery and bank transfer aren’t available on made-to-order pieces: each one is cut and stitched for a single customer to their measurements, so it cannot be put back on a shelf. Payment is what starts the cutting. Returns are handled case by case — see <a href="/pages/returns">Returns &amp; Exchanges</a>.</div></details>
       {%- else -%}
         <details><summary>Shipping &amp; Returns</summary><div class="b">Dispatched in 1–2 business days; delivered in 2–6 days. Free delivery over PKR 5,500. Cash on delivery nationwide. 7-day returns on unused items — see <a href="/pages/returns">Returns &amp; Exchanges</a>.</div></details>
       {%- endif -%}

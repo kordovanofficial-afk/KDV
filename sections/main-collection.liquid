@@ -41,6 +41,15 @@
     </div>
   </div>
 
+  {%- comment -%} Dec 4 trust draft: jackets are made to order. Say how it works BEFORE the click. Facts match the PDP exactly. {%- endcomment -%}
+  {%- if collection.handle contains 'jacket' and current_tags == blank -%}
+    <div class="kv-wrap"><div class="kv-coll__mto">
+      <div><b>Cut for you, not pulled off a rack</b>Every jacket is cut and stitched after you order, to your size.</div>
+      <div><b>About 3 weeks to your door</b>Made by skilled leather artisans in Pakistan. Free delivery over PKR 5,500.</div>
+      <div><b>Paid online, and here is why</b>Card or JazzCash, because each one is made for a single customer.</div>
+    </div></div>
+  {%- endif -%}
+
   <!-- TOOLBAR -->
   <div class="kv-coll__bar"><div class="kv-wrap kv-coll__barin">
     <div class="kv-coll__pills">
