@@ -12,10 +12,16 @@ Grep the archives before re-investigating anything. Add new long write-ups to `o
   SEO, tag, type, metafield, alt text, handle or ad (cigarette cases = "Belt Pouch"; Urban Rider jacket = "plush collar", faux). Details: `ops/marketing/seo/policy_words_2026-11-24/`.
 - NEVER mention KARACHI in new content (ads, captions, product/SEO copy, blog, email, WhatsApp). Say "handcrafted in Pakistan" / "made in Pakistan".
   A SUPPLIER makes our products: never "our workshop" / "hand-cut by us". Exceptions kept: the "EXPRESS NEXT DAY DELIVERY (KARACHI ONLY)" rate, old ads, Shipping/Privacy policies.
-- ASK BEFORE EVERY PUSH to `kordovan`: it deploys STRAIGHT TO THE LIVE store (theme `165057069296`, role MAIN) while ads run. A yes covers one deploy only.
+- PUSH to `kordovan` (see STANDING AUTHORITY 3; otherwise ask): it deploys STRAIGHT TO THE LIVE store (theme `165057069296`, role MAIN) while ads run. A yes covers one deploy only.
   Work on the session `claude/*` branch, push there, then ask to merge. Never create PRs unless asked.
 - NEVER invent reviews, ratings, testimonials, "X sold" or stock counts. A review needs provenance: the customer gave the rating, the words are theirs,
   they know it goes online, someone can say when they were spoken to. Grammar/translation OK. Never offer anything in return. Never publish the machine-generated 76-row file.
+- STANDING AUTHORITY (Founder, Dec 4 2026, replaces "a yes is never standing" ONLY for the items below; revoke = Founder says so):
+  (1) Meta: raise/lower daily budgets and launch/pause ads at will when they meet growth criteria; TOTAL Meta spend never above Rs 10,000/day (hard cap; read it back after every change; 72h lock per ad set, no cuts below Meta min).
+  (2) Creative: pull product images, make ads/animations, push them ONLY when excellent (matches the real product, CQRO + Alex check passed, on-brand, no policy words).
+  (3) Website: push to `kordovan` when it is for the greater good of sales/brand: before-value file, CQRO check, merge only the files changed, live read-back, log, revert if conversion worsens.
+  (4) May create rules/SOPs that improve brand and sales and stay inside the Rs 10,000/day cap.
+  STILL FOUNDER-ONLY: anything above Rs 10,000/day, customer PII to Meta, prices/discounts/offers/coupons, refunds, fake or unsourced reviews/claims, MTO terms, deleting data, new paid tools. All other HARD RULES stay.
 - Approval levels: L0 analyse | L1 draft -> CQRO check | L2 customer-facing -> Founder | L3 money / irreversible / spend -> Founder EVERY time. A yes is never standing permission.
   Uploading customer PII to Meta needs explicit OK each time. Alex lens ([Alex lens] verdict, `.claude/agents/alex.md`) on every L2/L3 recommendation.
 - Made-to-order (30 jackets + 24 footwear): paid 100% online, "about 3 weeks to your door", ALWAYS with the reason. "4-7 days" and "50% deposit" are DEAD.
