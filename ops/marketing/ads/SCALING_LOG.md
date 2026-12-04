@@ -105,3 +105,9 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - Why: jackets collection had ~1,270 sessions in 2 weeks and 0 orders (see ops/intel/2026-12-04_growth_study.md). Rs 32K AOV, so a Rs 5-8K CAC still pays.
 - Kill rule for this test: spend about Rs 4,000-5,000 with 0 orders (higher than the Rs 1,500-2,250 for wallets/gloves because of AOV). Read Dec 8.
 - Test lane now 6 ads x Rs 500 = Rs 3,000/day. Gloves "gift" angle is test #7 once the founder sends the image.
+
+### Dec 4, TEST #7 launched: Gloves "gift" angle "He'll wear these every day. A winter gift that lasts."
+- Ad set 120256398363500428 (Rs 500/day), ad 120256398364220428, creative 2776709972723535, image hash 5466cf8a96da5d964aa6efd683ba3880, file `downloads/st_gloves_gift_v2.jpg`. Read-back: ACTIVE / IN_PROCESS (review).
+- v1 image (black gloves) NOT used: wrong colour vs the live tan product. v2 matches colour and strap; back-of-hand panel stitching is diagonal in the image vs vertical lines on the real glove (minor). Watch for "not as shown" refusals/returns.
+- Link /products/durable-mens-leather-gloves-light-brown-kordovan, utm_content=st_gloves_gift_v1. Stock 14 at launch (Founder: don't worry about stock).
+- Kill rule: spend about Rs 1,500-2,250 with 0 Shopify orders; day-2 check Dec 6. Test lane now 7 ads x Rs 500 = Rs 3,500/day.
