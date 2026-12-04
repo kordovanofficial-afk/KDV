@@ -11,3 +11,8 @@ Rules checked: no reviews/counts/guarantees added; every fact already on the PDP
 Not verified: no local Shopify renderer here. Liquid tags are balanced; the available linter cannot parse Shopify tags (same errors on HEAD). Verify after deploy: load a jacket PDP + /collections/mens-leather-jackets on mobile, then read back.
 Before-value: files at HEAD of this branch before this commit (git history is the before-file).
 Needs: Founder deploy yes (one deploy), CQRO check.
+
+## Dec 4 2026: DEPLOYED jackets trust (commit 659d79e on `kordovan`, Founder yes "deploy it", CQRO checked)
+- Live read-back: jacket PDP shows kv-mto-steps + kv-mto-fit; /collections/mens-leather-jackets shows kv-coll__mto; Mocha PDP untouched.
+- Dropped "Lifetime warranty" from my new collection strip (CQRO: per-jacket warranty UNVERIFIED, JC-11). The existing PDP badge is unchanged.
+- Removed the unsourced "winter is our busiest season and the bench is full" from the PDP accordion (theme). The same phrase is ALSO in all 30 jackets' product descriptionHtml (data, not theme). Sweep needs a Founder yes (L2 bulk write, before-value file first).
