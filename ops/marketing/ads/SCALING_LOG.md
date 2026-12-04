@@ -97,3 +97,11 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - Link /products/clifford-cowboy-hat-faded-black, utm_content=st_hat_notforeveryone_v2. Image checked against the live Faded Black photo (matches).
 - Stock risk: Faded Black 15 total (S 4, M 10, L 1, XL 0). Same SKU also sells in the warm Hats set. Pause this test if stock hits about 5 with no restock.
 - Caveat: Clifford was a WARM winner; this is its first cold test. Total test spend now 5 x Rs 500 = Rs 2,500/day (above the 4-test cap I recommended; Founder sent it as a go).
+
+### Dec 4, TEST #6 launched: Maverick jacket "Cut for you. Not pulled off a rack."
+- Ad set 120256397983170428 (Rs 500/day), ad 120256397987160428, creative 1960107604951456, image hash 5acf81a9a9f13338c9bf632d78ccd8a5, file `downloads/st_jacket_cutforyou_v1.jpg`. Read-back: ACTIVE / IN_PROCESS.
+- Image built by us (PIL) from the live Maverick product photo on a cream canvas; headline + "MADE TO YOUR SIZE" + logo cropped from the hat ad. No price on image.
+- Link /products/maverick-mens-brown-leather-jacket, utm_content=st_jacket_cutforyou_v1. Copy: top-grain sheep leather, about 3 weeks WITH the reason, paid online (card/JazzCash), no COD promise.
+- Why: jackets collection had ~1,270 sessions in 2 weeks and 0 orders (see ops/intel/2026-12-04_growth_study.md). Rs 32K AOV, so a Rs 5-8K CAC still pays.
+- Kill rule for this test: spend about Rs 4,000-5,000 with 0 orders (higher than the Rs 1,500-2,250 for wallets/gloves because of AOV). Read Dec 8.
+- Test lane now 6 ads x Rs 500 = Rs 3,000/day. Gloves "gift" angle is test #7 once the founder sends the image.
