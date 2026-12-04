@@ -80,3 +80,8 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 ## Dec 4 ~16:30 PKT: LAUNCHED test #2 (Founder: "forget about the 5000 allocation for a while... run this now")
 - Ad set 120256397758610428 "KDV | TOF Test | st_vault_digging_v1", Rs 500/day, Prospecting campaign. Ad 120256397760420428 / creative 1497808848956284 / image hash d92c798ba5d7ffa5fb77cf5e9bb44313. Link /products/the-vault-two-tone-leather-bifold-wallet, utm_content=st_vault_digging_v1. Read back: ACTIVE, IN_PROCESS (review).
 - Total daily budget is now ~Rs 5,500 intended (5,000 allocation lifted by Founder to scale; test budgets are additive). Retarget v2 cut NOT needed. Kill rule unchanged (spend >= 1.5x ceiling, 0 Shopify orders).
+
+## Dec 4 ~17:00 PKT: LAUNCHED test #3 (Founder: "enough back stock to replenish in a day's notice, just push it")
+- Ad set 120256397789580428 "KDV | TOF Test | st_gloves_feel_v1", Rs 500/day, Prospecting campaign. Ad 120256397791580428 / creative 1057316850730973 / image hash 18d302deb1e9645afe2a24ed6665a61b. Link /products/durable-mens-leather-gloves-light-brown-kordovan, utm_content=st_gloves_feel_v1. Image verified vs live product photo (strap, buckle, seams).
+- RISK NOTE: Shopify showed totalInventory 14 for gloves at launch; Founder says back stock can be replenished within a day. Ops seat: sync gloves stock on tonight's run; pause the gloves tests if stock hits ~5 and no restock lands.
+- Live tests now: Mocha (…700428), Vault (…758610428), Gloves (…789580428), each Rs 500/day.
