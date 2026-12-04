@@ -52,3 +52,9 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - Per-ad 7d Meta spend: gloves lifestyle 1,129 / 0 orders (kill line 1,500, not hit); executive static 176 / 0; Clifford objection 620 / 0; Retarget v2 7,160 (Meta 11 purchases, Shopify ~4); H1 12,749 (Meta 9); RT-W chaidhaba 3,489 (Meta 3, Shopify ~1-2).
 - New solo ad sets (gloves split, Vault stop-digging) show 0 spend in the 7d read; they were created today and are still in review/learning. Check again tomorrow.
 - No changes. Total Rs 5,000/day unchanged. Next: gloves lifestyle pause at 1,500; RT-W Dec 6 review; Dec 4 read of Retarget cost > 1,400 trigger.
+
+## Dec 4 2026 13:18 PKT daily monitor (REPORT ONLY, 72h lock to Dec 6)
+- Shopify orders Dec 4 so far: #23257 Rs 2,750 (no UTM), #23258 Rs 5,050 (no UTM). Dec 3 total 5 orders / Rs 95,550 (one Rs 84,250 order, to be confirmed by Tahir); Meta Dec 3 spend 4,744, 3 Meta purchases.
+- Gloves lifestyle ad 120256327312140428: 7d spend Rs 1,557.73, 0 purchases = kill line (1,500) crossed. A pause call at ~11:00 PKT was interrupted by the Founder before it ran, so it is NOT paused; spend barely moved since the morning (1,557.49 -> 1,557.73, Meta is starving it), so no money is being lost. Left ACTIVE; asking the Founder for a one-word yes to pause it.
+- New solo sets delivering: gloves split solo 371 spend (1 ATC, 0 purchases), Vault stop-digging solo 363 (CTR 1.97%). RT-W chaidhaba 3,512 / 3 Meta purchases (Shopify ~1); Dec 6 review stands.
+- No budget changes. Total Rs 5,000/day.
