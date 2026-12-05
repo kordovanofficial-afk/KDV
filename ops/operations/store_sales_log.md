@@ -93,3 +93,8 @@ One entry per nightly run (23:30 PKT). Last-read timestamp at the bottom of each
 - WhatsApp last 24h: Ahsan sent STORE SALES 04-Dec (22:03 PKT, 11 lines). Front-desk Worker already replied "Done:" for 3 lines (Gloves Black M -2 now -1; Gloves Dark Red L -1 now 3; Imperial Reversible Belt Black & Brown -2 now -3), so I applied nothing (no double-apply). 8 lines asked back by the Worker, still unanswered: Tp-Hairon Ladies bag, Bella Duff x2 (colour?), TP Eva Clutch Tan, Armour Dual Mobile Crazyhorse w/ Note Pad x2, Long Wallet Gift Box, DT Cow Leather Button Vest Brown, Mocha Mate x1, DT Biker Jacket Tan M. Founder: none in the last 24h.
 - Stock note: Gloves Black M now -1 and Imperial Belt Black & Brown now -3 (stock records were already behind; Founder says not to worry about stock). Mocha Mate "no matching product" is a name mismatch (title differs on the site): Ops should give Ahsan the exact Shopify name.
 - Sent Ahsan the queued Nov 23 message (daily STORE SALES habit + 5-product photos). Tahir queued messages stay WAITING (window closed).
+
+## Nightly run 2026-12-05 23:30 PKT
+- No STORE SALES / NO SALES report from Tahir or Ahsan today; no Worker "Done:" seen. No stock subtractions applied.
+- Tahir 14:41Z sent gloves count (black M13 L7 XL14 S12; brown S9 M16 L15 XL18; women's dark red S1 M3 L4 XL6). Shopify brown gloves now S7 M-1 L1 XL2 2XL0, so these are stock ADDITIONS: NOT applied, waiting Founder yes (confirm variants first).
+- Replied to Tahir (window open): thanked, asked hats restock order status/ETA and daily STORE SALES. Queued Nov 26 items marked in PENDING_WHATSAPP.md.
