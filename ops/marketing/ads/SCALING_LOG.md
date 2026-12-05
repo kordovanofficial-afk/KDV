@@ -111,3 +111,11 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - v1 image (black gloves) NOT used: wrong colour vs the live tan product. v2 matches colour and strap; back-of-hand panel stitching is diagonal in the image vs vertical lines on the real glove (minor). Watch for "not as shown" refusals/returns.
 - Link /products/durable-mens-leather-gloves-light-brown-kordovan, utm_content=st_gloves_gift_v1. Stock 14 at launch (Founder: don't worry about stock).
 - Kill rule: spend about Rs 1,500-2,250 with 0 Shopify orders; day-2 check Dec 6. Test lane now 7 ads x Rs 500 = Rs 3,500/day.
+
+## Dec 5 2026 ~13:20 PKT daily monitor (NO CHANGES)
+- 7d per-ad Meta spend / purchases: H1 Comparison 10,884 / 7 · Retarget v2 5,981 / 9 · RT-W chaidhaba 3,429 / 2 · Clifford objection 1,483 / 0 (kill line 1,500: 17 short, watch) · gloves split solo 1,055 / 0 · Vault colour-pick 965 / 0 · Vault stop-digging solo 911 / 1 · warm Vault 755 / 1 · Clifford status 577 / 1.
+- New tests #1-#7 (Dec 4 data, all still in first-day delivery): each spent only Rs 62-127 of a Rs 500 budget; gloves feel 2 Meta purchases on Rs 127 (Meta view, unverified), jacket CTR 5.35%, hat 4.03%. Dud check stays Dec 6.
+- Shopify orders Dec 3-5 by UTM: #23264 and #23252 h1_comparison (Mocha), #23256 warm_vault_scene_stopdigging, #23253/#23254 gloves split static (test_202612). Most orders carry no UTM. No test_* new-lane (st_*) order yet.
+- Dec 5 so far: 2 orders (Rs 1,999 ig link-in-bio, Rs 3,450 h1_comparison), both COD pending.
+- No pause (nothing over its kill line), no budget move (72h lock to Dec 6; spend, not budget, is the constraint). Total unchanged; cap Rs 10,000/day not approached.
+- Next step (horizontal): Dec 6 dud read on #2-#7, then move idle Prospecting Dec 640/day to the first set with a verified Shopify order.
