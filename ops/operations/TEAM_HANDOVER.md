@@ -93,3 +93,12 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Waiting on Founder: yes to "one concept per ad set at Rs 500/day, trim H1 Mocha"; Vault dimensions/lining; wallet benefits (Thomas/Shelby/Truckkr); Armour photos+video; request indexing (Vault page, wallet blog, Armour); first real order for ChatGPT pixel check.
 - Next check-in Dec 5.
 - Dec 4 (Ops/Tahir): KDV#23255 Rs 84,250 COD (2 cabin trolley bags) is dispatched via PostEx. Please confirm with the customer by phone/WhatsApp that they expect it, to prevent an RTO.
+
+## Dec 5 check-in
+- Bridge watch: CONNECTED, queue 0.
+- HQ: no new/in-progress assignments; Boardroom only the old Dec funnel card (funnel is already live).
+- Done since Dec 3: jackets CRO teardown, jackets bench-claim sweep (30 descriptions), jacket size guide published + 2 internal links, 7 test ads live (Rs 500/day each), daily 21:07 report trigger live.
+- File for the Founder to forward: Tahir = downloads/For_Tahir_Unfulfilled_Orders_Dec5.txt (11 unfulfilled ready-stock orders + jacket #23225 status + 4 confirmations). Tahir's window is closed.
+- Still open: Tahir = For_Tahir_ToSource_Dec1.txt, hat restock (114); Ahsan = 5 product photos (overdue), daily STORE SALES (8 lines unmatched), filming list (overdue).
+- Waiting on Founder: confirm "Rs 10,000 total" = total Meta daily cap; Vault dimensions/lining; wallet benefits (Thomas/Shelby/Truckkr); request indexing in Search Console for the jacket size guide + Vault + Armour URLs.
+- Next check-in Dec 7.
