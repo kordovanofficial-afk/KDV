@@ -8,3 +8,5 @@ NEW: ...a closer fit works. Not sure how to measure? Our <a href="/blogs/jackets
 ## 2. Article top-10-leather-jacket-brands-in-pakistan (gid 590763229424), body
 OLD (end of "Buying for a Pakistani winter" paragraph): ...will not close over a sweater in January.</p>
 NEW: ...will not close over a sweater in January. Our <a href="/blogs/jackets/leather-jacket-size-guide-for-men-in-pakistan">leather jacket size guide</a> shows how to measure for that room.</p>
+
+## Status Dec 5 ~19:40 PKT: both links LIVE and read back (collection editorial metafield + top-10 article body; only the one added sentence changed).
