@@ -15,3 +15,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 ## Wed 2026-12-02 weekly blog #1: Leather Wallet Price in Pakistan (2026) published, read back OK. Number to watch: GSC clicks on /blogs/wallets/leather-wallet-price-in-pakistan after 14 days. Founder: request indexing in Search Console.
 
 ## Thu 2026-12-03 (plan row 3): BASELINE frozen -> ops/marketing/seo/reports/2026-12_baseline.md. GSC 4-30 Nov: 8,231 clicks, 196.6k impr, CTR 4.19%; organic CVR 0.60% (10,004 sessions) vs direct 1.05%. Number to watch: organic CVR (target >=0.8% by 4 Jan).
+
+## Sat 2026-12-05 (plan row 5): jackets collection CRO teardown written -> ops/marketing/seo/cro/jackets_collection_teardown.md. Main finding: 26 checkouts started across collection/Maverick/Shadow Rider, 1 order; the leak is at payment trust, not traffic. Number to watch: jackets collection add-to-cart rate (1.7% now, target >3%).
