@@ -17,7 +17,7 @@ Grep the archives before re-investigating anything. Add new long write-ups to `o
 - NEVER invent reviews, ratings, testimonials, "X sold" or stock counts. A review needs provenance: the customer gave the rating, the words are theirs,
   they know it goes online, someone can say when they were spoken to. Grammar/translation OK. Never offer anything in return. Never publish the machine-generated 76-row file.
 - STANDING AUTHORITY (Founder, Dec 4 2026, replaces "a yes is never standing" ONLY for the items below; revoke = Founder says so):
-  (1) Meta: raise/lower daily budgets and launch/pause ads at will when they meet growth criteria; TOTAL Meta spend never above Rs 10,000/day (hard cap; read it back after every change; 72h lock per ad set, no cuts below Meta min).
+  (1) Meta: raise/lower daily budgets and launch/pause ads at will when they meet growth criteria; TOTAL Meta spend never above Rs 10,000/day (hard cap; CONFIRMED by Founder Dec 5: "Rs 10,000 total" = daily Meta cap, room to add new content; read it back after every change; 72h lock per ad set, no cuts below Meta min).
   (2) Creative: pull product images, make ads/animations, push them ONLY when excellent (matches the real product, CQRO + Alex check passed, on-brand, no policy words).
   (3) Website: push to `kordovan` when it is for the greater good of sales/brand: before-value file, CQRO check, merge only the files changed, live read-back, log, revert if conversion worsens.
   (4) May create rules/SOPs that improve brand and sales and stay inside the Rs 10,000/day cap.

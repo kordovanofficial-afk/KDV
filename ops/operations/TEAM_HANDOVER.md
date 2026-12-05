@@ -102,3 +102,4 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Still open: Tahir = For_Tahir_ToSource_Dec1.txt, hat restock (114); Ahsan = 5 product photos (overdue), daily STORE SALES (8 lines unmatched), filming list (overdue).
 - Waiting on Founder: confirm "Rs 10,000 total" = total Meta daily cap; Vault dimensions/lining; wallet benefits (Thomas/Shelby/Truckkr); request indexing in Search Console for the jacket size guide + Vault + Armour URLs.
 - Next check-in Dec 7.
+- Dec 5: Founder CONFIRMED 'Rs 10,000 total' = total daily Meta cap (room for new content). Closed from the waiting list.
