@@ -13,8 +13,9 @@
       {%- unless p.id == product.id or shown >= limit or p.featured_image == blank or p.available == false -%}
         <a class="kv-pdp__pcard" href="{{ p.url }}">
           <div class="m"><img src="{{ p.featured_image | image_url: width: 600 }}" alt="{{ p.title | escape }}" loading="lazy" width="600" height="750"></div>
-          <div class="n">{{ p.title | truncate: 44 }}</div>
-          <div class="meta"><span class="p">{{ p.price | money }}</span>{%- if p.metafields.reviews.rating != blank -%}<span class="s">★★★★★</span>{%- endif -%}</div>
+          {%- assign kv_tp = p.title | split: ' | ' -%}
+          <div class="n">{%- if kv_tp.size > 1 -%}<span class="kv-pc__nm">{{ kv_tp[0] }}</span><span class="kv-pc__sb">{{ p.title | remove_first: kv_tp[0] | remove_first: ' | ' }}</span>{%- else -%}{{ p.title | truncate: 60 }}{%- endif -%}</div>
+          <div class="meta"><span class="p">{{ p.price | money_without_trailing_zeros }}</span>{%- if p.metafields.reviews.rating != blank -%}<span class="s">★★★★★</span>{%- endif -%}</div>
         </a>
         {%- assign shown = shown | plus: 1 -%}
       {%- endunless -%}

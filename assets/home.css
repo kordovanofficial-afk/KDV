@@ -1167,3 +1167,17 @@
   .kv-coll__mtom__in p{margin:8px 0 0;font-size:12.5px;line-height:1.5;color:var(--walnut);max-width:none;}
   .kv-coll__mtom__in b{color:var(--ink);font-weight:600;}
 }
+
+
+/* Dec 6 journey pass */
+/* footer lost its side padding (.kv-ftr__inner padding shorthand overrode .kv-wrap) */
+.kv-ftr__inner.kv-wrap{padding-left:40px;padding-right:40px;}
+@media(max-width:640px){
+  .kv-ftr__inner.kv-wrap{padding-left:20px;padding-right:20px;}
+  .kv-hero__trust{padding-right:72px;}
+  .kv-pdp .product-atc__add{padding:16px 10px;white-space:nowrap;font-size:13.5px;letter-spacing:.02em;}
+}
+/* name + descriptor on home bestsellers and PDP related cards */
+.kv-card__n .kv-pc__nm,.kv-pdp__pcard .n .kv-pc__nm{font-size:inherit;}
+.kv-card__m,.kv-pdp__pcard .m{border:0;border-radius:12px;background:linear-gradient(180deg,#F3ECE1,#EADFCF);}
+.kv-card__p,.kv-pdp__pcard .p{color:var(--ink);font-weight:600;font-size:15px;}

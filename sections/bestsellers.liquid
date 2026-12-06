@@ -30,10 +30,12 @@
               {%- endif -%}
               <div class="kv-card__atc">Add to Cart</div>
             </div>
-            <div class="kv-card__n">{{ product.title | truncate: 46 }}</div>
+            {%- assign kv_tp = product.title | split: ' | ' -%}
+            <div class="kv-card__n">{%- if kv_tp.size > 1 -%}<span class="kv-pc__nm">{{ kv_tp[0] }}</span><span class="kv-pc__sb">{{ product.title | remove_first: kv_tp[0] | remove_first: ' | ' }}</span>{%- else -%}{{ product.title | truncate: 60 }}{%- endif -%}</div>
             <div class="kv-card__meta">
-              <span class="kv-card__p">{{ product.price | money }}</span>
-              <span class="kv-card__s">★★★★★</span>
+              <span class="kv-card__p">{{ product.price | money_without_trailing_zeros }}</span>
+              {%- comment -%} Dec 6: stars were hardcoded on every card. Only show when the product carries a rating. {%- endcomment -%}
+              {%- if product.metafields.reviews.rating != blank -%}<span class="kv-card__s">★★★★★</span>{%- endif -%}
             </div>
           </a>
         {%- endif -%}
