@@ -1,0 +1,163 @@
+<title>KDV Cartoon Styles</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: gallery of ten 5-second looping style tests, same subject (the wallet) in ten treatments, so the eye compares style only. */
+:root{
+  --bg:#F7F2EA; --fg:#241C16; --muted:#6B5E52; --accent:#A0623A; --card:#FFFFFF; --line:#E2D8C8;
+  --display:'Fraunces',Georgia,serif; --body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#17120E;--fg:#F3EBDD;--muted:#B5A691;--accent:#C98458;--card:#241C16;--line:#3A2F26;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17120E;--fg:#F3EBDD;--muted:#B5A691;--accent:#C98458;--card:#241C16;--line:#3A2F26;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);margin:0;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.8rem,5vw,2.6rem);margin:0 0 .3em;text-wrap:balance}
+.lede{max-width:62ch;color:var(--muted);margin:0 0 1.6rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.tile svg{display:block;width:100%;height:auto;aspect-ratio:4/5}
+.meta{padding:12px 14px 14px;display:flex;flex-direction:column;gap:3px}
+.meta b{font-family:var(--display);font-size:1.02rem}
+.meta span{font-size:.82rem;color:var(--muted)}
+.meta i{font-style:normal;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.note{margin-top:1.8rem;max-width:62ch;color:var(--muted);font-size:.9rem}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:.45rem .9rem;cursor:pointer;margin-bottom:1.2rem}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.paused *{animation-play-state:paused!important}
+
+/* wallet symbol colours come from vars set on each <use> */
+.wb{fill:var(--body);stroke:var(--line2);stroke-width:var(--sw,3);stroke-dasharray:var(--da,none);stroke-linejoin:round}
+.wf{fill:var(--flap);stroke:var(--line2);stroke-width:var(--sw,3);stroke-linejoin:round}
+.ws{fill:none;stroke:var(--stitch);stroke-width:2;stroke-dasharray:5 4;stroke-linecap:round}
+.wt{fill:var(--tag)}
+.txt{font-family:'Fraunces',Georgia,serif;font-weight:600}
+.sm{font-family:'Inter',system-ui,sans-serif;font-weight:600;letter-spacing:.12em}
+
+@keyframes rise{0%{transform:translateY(34px);opacity:0}18%{transform:translateY(0);opacity:1}88%{opacity:1}100%{opacity:0}}
+@keyframes draw{0%{stroke-dashoffset:760}55%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+@keyframes stamp{0%{transform:scale(1.5);opacity:0}14%{transform:scale(1);opacity:1}90%{opacity:1}100%{opacity:0}}
+@keyframes wob{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(3deg)}}
+@keyframes march{to{stroke-dashoffset:-90}}
+@keyframes slideL{0%{transform:translateX(-120px)}22%,100%{transform:translateX(0)}}
+@keyframes slideR{0%{transform:translateX(120px)}22%,100%{transform:translateX(0)}}
+@keyframes pop{0%{transform:scale(.4)}16%{transform:scale(1.12)}26%,100%{transform:scale(1)}}
+@keyframes swing{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes sweep{0%{transform:translateX(-260px) skewX(-20deg)}70%,100%{transform:translateX(280px) skewX(-20deg)}}
+@keyframes fadein{0%,40%{opacity:0}65%,100%{opacity:1}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.a{animation-duration:5s;animation-iteration-count:infinite;animation-timing-function:ease-in-out;transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion: reduce){.a{animation:none!important}}
+</style>
+
+<div class="wrap">
+<h1>KDV Cartoon Styles</h1>
+<p class="lede">Ten five-second style tests. Same wallet, same line of copy, ten different treatments, so you compare the style and nothing else. Real product photos will replace the drawn wallet in the final reels; the cartoon part is the characters, hands, tape measure and diagrams around it.</p>
+<button id="pp" type="button">Pause all</button>
+
+<div class="grid" id="grid">
+
+<!-- 1 -->
+<div class="tile"><svg viewBox="0 0 240 300" role="img" aria-label="Quiet Heritage Flat">
+<rect width="240" height="300" fill="#F7F2EA"/><rect x="20" y="240" width="200" height="2" fill="#A0623A"/>
+<g class="a" style="animation-name:rise"><use href="#w" x="20" y="70" width="200" height="140" style="--body:#A0623A;--flap:#8C5230;--line2:none;--stitch:#F0DCC4;--tag:#241C16"/></g>
+<text class="txt" x="120" y="268" text-anchor="middle" font-size="15" fill="#241C16">Made to last a decade</text></svg>
+<div class="meta"><i>01 · Brand core</i><b>Quiet Heritage Flat</b><span>Flat two-tone shapes, our exact palette, slow rise. Calm and premium.</span></div></div>
+
+<!-- 2 -->
+<div class="tile"><svg viewBox="0 0 240 300" role="img" aria-label="Workshop Blueprint">
+<defs><pattern id="g2" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#F7F2EA" stroke-opacity=".12"/></pattern></defs>
+<rect width="240" height="300" fill="#241C16"/><rect width="240" height="300" fill="url(#g2)"/>
+<g class="a" style="animation-name:draw;stroke-dashoffset:760;--da:760"><use href="#w" x="20" y="70" width="200" height="140" style="--body:none;--flap:none;--line2:#F7F2EA;--sw:2;--stitch:#C98458;--tag:none;--da:760;animation:inherit"/></g>
+<text class="sm" x="120" y="250" text-anchor="middle" font-size="9" fill="#C98458">TOP-GRAIN · HAND STITCHED · 1:1</text>
+<text class="txt" x="120" y="272" text-anchor="middle" font-size="14" fill="#F7F2EA">Drawn before it is cut</text></svg>
+<div class="meta"><i>02 · Explainers</i><b>Workshop Blueprint</b><span>Cream line drawing on espresso grid. Best for size guides and "how it's made".</span></div></div>
+
+<!-- 3 -->
+<div class="tile"><svg viewBox="0 0 240 300" role="img" aria-label="Woodcut Print">
+<defs><pattern id="h3" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#241C16" stroke-width="2"/></pattern></defs>
+<rect width="240" height="300" fill="#EFE5D2"/>
+<g class="a" style="animation-name:stamp"><use href="#w" x="20" y="70" width="200" height="140" style="--body:url(#h3);--flap:#EFE5D2;--line2:#241C16;--sw:5;--stitch:#241C16;--tag:#241C16"/></g>
+<text class="txt" x="120" y="256" text-anchor="middle" font-size="18" fill="#241C16" font-weight="800">GENUINE LEATHER</text></svg>
+<div class="meta"><i>03 · Heritage</i><b>Woodcut Print</b><span>Heavy ink lines and hatching, stamped in. Rugged and old-world.</span></div></div>
+
+<!-- 4 -->
+<div class="tile"><svg viewBox="0 0 240 300" role="img" aria-label="Mid-Century Poster">
+<rect width="240" height="300" fill="#E9DCC3"/><circle cx="120" cy="120" r="82" fill="#A0623A"/>
+<g class="a" style="animation-name:wob"><use href="#w" x="30" y="84" width="200" height="140" style="--body:#241C16;--flap:#3A2F26;--line2:none;--stitch:#E9DCC3;--tag:#A0623A;opacity:.35"/><use href="#w" x="20" y="74" width="200" height="140" style="--body:#F7F2EA;--flap:#E2D8C8;--line2:#241C16;--sw:4;--stitch:#A0623A;--tag:#241C16"/></g>
+<text class="txt" x="120" y="262" text-anchor="middle" font-size="20" fill="#241C16" font-style="italic">Carry it well.</text></svg>
+<div class="meta"><i>04 · Social feed</i><b>Mid-Century Poster</b><span>Big sun shape, offset shadow, gentle wobble. Bold and shareable.</span></div></div>
+
+<!-- 5 -->
+<div class="tile"><svg viewBox="0 0 240 300" role="img" aria-label="Stitch and Thread">
+<rect width="240" height="300" fill="#A0623A"/>
+<g style="stroke-dashoffset:0" class="a" ><use href="#w" x="20" y="70" width="200" height="140" style="--body:#8C5230;--flap:#7A4526;--line2:none;--stitch:#F7F2EA;--tag:#241C16;animation:march 2.5s linear infinite"/></g>
+<text class="txt" x="120" y="256" text-anchor="middle" font-size="15" fill="#F7F2EA">Every stitch counted</text></svg>
+<div class="meta"><i>05 · Craft</i><b>Stitch &amp; Thread</b><span>Leather-tone ground, the stitching marches around the edge. Ties to craftsmanship.</span></div></div>
+
+<!-- 6 -->
+<div class="tile"><svg viewBox="0 0 240 300" role="img" aria-label="Paper Cutout">
+<defs><filter id="sh6" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-opacity=".35"/></filter></defs>
+<rect width="240" height="300" fill="#F7F2EA"/>
+<g filter="url(#sh6)"><rect class="a" style="animation-name:slideL" x="-10" y="150" width="260" height="110" fill="#D9C7A8"/></g>
+<g filter="url(#sh6)"><rect class="a" style="animation-name:slideR" x="-10" y="190" width="260" height="90" fill="#A0623A"/></g>
+<g class="a" style="animation-name:rise;filter:url(#sh6)"><use href="#w" x="20" y="64" width="200" height="140" style="--body:#241C16;--flap:#3A2F26;--line2:none;--stitch:#C98458;--tag:#A0623A"/></g>
+<text class="txt" x="120" y="248" text-anchor="middle" font-size="14" fill="#F7F2EA">Layered, like good leather</text></svg>
+<div class="meta"><i>06 · Reels</i><b>Paper Cutout</b><span>Stacked layers with soft shadows sliding in. Tactile, easy to animate.</span></div></div>
+
+<!-- 7 -->
+<div class="tile"><svg viewBox="0 0 240 300" role="img" aria-label="Halftone Pop">
+<defs><pattern id="d7" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.2" fill="#A0623A"/></pattern></defs>
+<rect width="240" height="300" fill="#F7E9C9"/><rect width="240" height="300" fill="url(#d7)" opacity=".5"/>
+<g class="a" style="animation-name:pop"><use href="#w" x="20" y="70" width="200" height="140" style="--body:#241C16;--flap:#4A3A2C;--line2:#241C16;--sw:5;--stitch:#F7E9C9;--tag:#A0623A"/></g>
+<rect x="38" y="236" width="164" height="34" fill="#F7E9C9" stroke="#241C16" stroke-width="3"/>
+<text class="txt" x="120" y="259" text-anchor="middle" font-size="17" fill="#241C16" font-weight="800">NOT MADE TWICE</text></svg>
+<div class="meta"><i>07 · Ads</i><b>Halftone Pop</b><span>Comic-print dots and a punchy label. Stops the scroll; best for ads.</span></div></div>
+
+<!-- 8 -->
+<div class="tile"><svg viewBox="0 0 240 300" role="img" aria-label="Ink Sketch">
+<rect width="240" height="300" fill="#FBF8F2"/>
+<g class="a" style="animation-name:draw;stroke-dashoffset:760"><use href="#w" x="20" y="70" width="200" height="140" style="--body:none;--flap:none;--line2:#241C16;--sw:2.5;--stitch:#A0623A;--tag:none;--da:760;animation:inherit"/></g>
+<text class="txt" x="120" y="256" text-anchor="middle" font-size="16" fill="#241C16" font-style="italic" style="animation:fadein 5s infinite">Made by hand, line by line</text></svg>
+<div class="meta"><i>08 · Minimal</i><b>Ink Sketch</b><span>One thin line drawing itself on white. Quiet, elegant, very cheap to produce.</span></div></div>
+
+<!-- 9 -->
+<div class="tile"><svg viewBox="0 0 240 300" role="img" aria-label="Frontier Sign">
+<rect width="240" height="300" fill="#3A2A1D"/><rect x="0" y="0" width="240" height="22" fill="#241C16"/>
+<line x1="70" y1="22" x2="70" y2="62" stroke="#C98458" stroke-width="3"/><line x1="170" y1="22" x2="170" y2="62" stroke="#C98458" stroke-width="3"/>
+<g class="a" style="animation-name:swing;transform-origin:120px 62px;transform-box:view-box">
+<rect x="26" y="62" width="188" height="170" rx="10" fill="#E3C79A" stroke="#241C16" stroke-width="5"/>
+<use href="#w" x="50" y="82" width="140" height="98" style="--body:#A0623A;--flap:#8C5230;--line2:#241C16;--sw:4;--stitch:#F0DCC4;--tag:#241C16"/>
+<text class="txt" x="120" y="212" text-anchor="middle" font-size="19" fill="#241C16" font-weight="800">KORDOVAN</text></g>
+<text class="sm" x="120" y="270" text-anchor="middle" font-size="9" fill="#E3C79A">RUGGED LUXURY · MADE IN PAKISTAN</text></svg>
+<div class="meta"><i>09 · Brand voice</i><b>Frontier Sign</b><span>A swinging painted shop sign. Strongest "rugged luxury" feel; good for the intro.</span></div></div>
+
+<!-- 10 -->
+<div class="tile"><svg viewBox="0 0 240 300" role="img" aria-label="Noir Silhouette">
+<defs><clipPath id="c10"><rect x="30" y="70" width="180" height="120" rx="14"/></clipPath>
+<linearGradient id="l10" x1="0" x2="1"><stop offset="0" stop-color="#C98458" stop-opacity="0"/><stop offset=".5" stop-color="#F0C9A0" stop-opacity=".75"/><stop offset="1" stop-color="#C98458" stop-opacity="0"/></linearGradient></defs>
+<rect width="240" height="300" fill="#120E0B"/>
+<use href="#w" x="20" y="64" width="200" height="140" style="--body:#241C16;--flap:#2E241C;--line2:#6B4A33;--sw:2;--stitch:#6B4A33;--tag:#3A2A1D"/>
+<g clip-path="url(#c10)"><rect class="a" style="animation-name:sweep" x="20" y="60" width="60" height="140" fill="url(#l10)"/></g>
+<text class="txt" x="120" y="246" text-anchor="middle" font-size="16" fill="#E8D9C4" style="animation:fadein 5s infinite">Feel the grain.</text></svg>
+<div class="meta"><i>10 · Premium</i><b>Noir Silhouette</b><span>Dark scene, a light sweeps across the leather. Luxury product-reveal mood.</span></div></div>
+
+</div>
+
+<p class="note">Next step: tell me your top two (or a mix, for example Quiet Heritage Flat for the frame and Paper Cutout for the motion). I will then lock one style into a written kit in docs/brand/VIDEO_KIT.md with colours, line weight, character rules and the fixed intro and end card.</p>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="w" viewBox="0 0 200 140" overflow="visible">
+<rect class="wb" x="8" y="14" width="184" height="116" rx="14"/>
+<path class="wf" d="M8 28Q8 14 22 14H178Q192 14 192 28V58H8Z"/>
+<rect class="wt" x="88" y="50" width="24" height="16" rx="4"/>
+<path class="ws" d="M20 24H180M20 120H180M18 30V116M182 30V116" opacity=".9"/>
+</symbol></defs></svg>
+
+<script>
+(function(){
+  var g=document.getElementById('grid'),b=document.getElementById('pp'),p=false;
+  b.addEventListener('click',function(){p=!p;g.classList.toggle('paused',p);b.textContent=p?'Play all':'Pause all';});
+})();
+</script>
