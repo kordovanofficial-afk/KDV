@@ -1,0 +1,25 @@
+# SEO daily log (date | task | result | number to watch)
+- 2026-11-30 (Mon weekly update, before plan start): GSC last 7d (Nov 22-28) 2,138 clicks / 52,843 impr / CTR 4.05% vs prior 7d 1,923 / 49,893 / 3.85% (+11% clicks); avg position slipped to 9.3 on Nov 28 (more impressions on new queries). Shopify 7d: search 2,605 sessions CVR 0.65% (target ~1.0%), social 1.42%, direct 0.88%. Clarity pull NOT run: /root/.config/clarity_token missing (container reset); Founder must re-supply token. Number to watch: organic CVR 0.65%.
+
+## Mon 2026-11-30 weekly update
+GSC Nov 22-28 vs Nov 15-21: clicks 2,138 vs 1,923 (+11%), impressions 52.8k vs 49.9k (+6%), avg position ~7.3 vs ~6.8 (Nov 28 dipped to 9.3 on an impressions spike: watch). Shopify sessions last 7d: search 2,605 (CVR 0.65%), social 2,543 (1.42%), direct 1,364 (0.88%). Organic CVR target 1.0%.
+Clarity 3d (token re-stored by Founder; pulled): mobile 2,670 sessions, quick-back 19.1% (was 21.8%), dead clicks 8.8%, script errors 6.2% (was 7.8%, mostly browser noise), scroll depth 29.3%, active time 40s; PC 479 sessions, dead clicks 22.3%.
+BF wrap (7d ad level): bf_clifford 9,186 spend, 11 Meta purchases (~835); BAGS set 7 ads ~14,990 spend, 3 Meta purchases (~5,000 each, failed; ends tonight); Retarget v2 4,683 spend, 6 purchases (~780, active); old Retarget ad DISAPPROVED, paused; RT-W chai dhaba 3,644 spend, 5 purchases. Not rechecked today: belt-pouch hide in catalogue, Master croc label.
+
+## Tue 2026-12-01 (plan row 1): verify BF revert
+Read-back done: 33 bag/hat products all at regular price with compare-at null (e.g. Clifford 10,500, CEO bag 42,000); stock buffer reverted once (38 of 41 items; 3 belonged to a deleted product); negatives: Clifford Rustic Brown L -3, Executive Briefcase Black -1 (to-source file for Tahir). Sale used price/compare-at only, no sale text in seo.description was edited. Homepage hero + announcement are time-locked and off after Nov 30 23:59 PKT. Watch: price-revert delay of ~7h into Dec 1 (trigger interrupted by session restarts).
+
+## Wed 2026-12-02 (plan row 2): 30-URL cleanup RUN
+29 handles renamed with 301s (0 errors, all 29 redirects read back). Number to watch: GSC indexed clean URLs / crawl of old paths over 2 weeks; Clifford Faded Black ad link now redirects (watch Dec 4).
+
+## Wed 2026-12-02 weekly blog #1: Leather Wallet Price in Pakistan (2026) published, read back OK. Number to watch: GSC clicks on /blogs/wallets/leather-wallet-price-in-pakistan after 14 days. Founder: request indexing in Search Console.
+
+## Thu 2026-12-03 (plan row 3): BASELINE frozen -> ops/marketing/seo/reports/2026-12_baseline.md. GSC 4-30 Nov: 8,231 clicks, 196.6k impr, CTR 4.19%; organic CVR 0.60% (10,004 sessions) vs direct 1.05%. Number to watch: organic CVR (target >=0.8% by 4 Jan).
+
+## Sat 2026-12-05 (plan row 5): jackets collection CRO teardown written -> ops/marketing/seo/cro/jackets_collection_teardown.md. Main finding: 26 checkouts started across collection/Maverick/Shadow Rider, 1 order; the leak is at payment trust, not traffic. Number to watch: jackets collection add-to-cart rate (1.7% now, target >3%).
+
+## Sat 2026-12-05 BLOG: published jacket size guide (jackets blog, article 600001380592). Number to watch: GSC clicks on the URL at 14 days; zero sizing queries today, so judge it by jacket add-to-cart from blog sessions.
+## Sun 2026-12-06 (plan row 6): jacket PDP size-confidence block mockup -> docs/mockups/pdp-jacket-size-confidence.html; queued in WEEKLY_APPROVALS.md for the Founder (theme change, nothing live). Number to watch: jacket add-to-cart rate.
+
+## Sun 2026-12-06 BLOG ideation: brief written for 'Leather Jacket Price in Pakistan (2026): What Each Price Band Buys' (jackets blog). Publish Dec 7. Number to watch later: GSC clicks on the URL at 14 days; query 'leather jacket price in pakistan' 2,672 impr @5.1.
+- Dec 6: size-confidence block LIVE on jacket PDPs (see ops/seats/store-cro/LOG.md). Re-read Dec 13.

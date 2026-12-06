@@ -21,3 +21,85 @@ Every morning run adds to this and lists what is still open. Files live in `down
 | Nov 11 | Ahsan | `downloads/Ahsan_Filming_List_December.md` | Film workshop clips + a patina before/after + comment-reply clips on his phone | open, due Nov 28 |
 Still open from before: Ahsan's photo shoot (7 products) · jacket call-list results · Ahsan's Kodo Vertical shop count (asked Nov 8, read, no reply) · Blessed Friday carousel v2 (Founder, due Nov 18).
 | Nov 11 | Team (WhatsApp) | `downloads/Team_Brief_Blessed_Friday.txt` | Blessed Friday plan + why + who does what | sent to Founder |
+
+### Nov 13 check-in
+| Nov 13 | Founder | `downloads/Kordovan_Content_Pack_Nov16-29.pdf` | One 40-min office shoot (26 shots) Sat 15 Nov; make 3 carousels in GPT; schedule posts | open, shoot Nov 15 |
+| Nov 13 | Ahsan | (via Founder) | Pack one Mocha Mate parcel the normal way + 3–4 Blessed Friday bags for the Founder's desk shoot | open |
+- `downloads/Ahsan_Filming_List_December.md` is SUPERSEDED (no workshop footage exists; Founder Nov 12). Closed.
+- Price-in-Pakistan pages: DONE (published Nov 13).
+Still open: Ahsan's photo shoot (7 products) · jacket call-list results · Kodo Vertical count · Blessed Friday creatives (Founder, due Nov 18) · Always-on December prompts (Founder, due Nov 30).
+
+### Nov 15 check-in
+| Date | Who | File | What | Status |
+|---|---|---|---|---|
+| Nov 15 | Mr. Tahir | `downloads/Team_Messages_Nov15.txt` | KDV#22799 shipped 3×; claim Rs 11,627 PostEx tax withholding; real cost per shoe style | open |
+| Nov 15 | Ahsan | `downloads/Team_Messages_Nov15.txt` | 2 daylight phone photos of the Truckkr (closed + open) for the true-colour ad | open |
+Still open: Ahsan's 7-product photo shoot · jacket call-list results · Kodo Vertical count · Blessed Friday carousel files (Founder, Nov 18) · Founder office shoot (Nov 15) · Always-on December prompts (Nov 30). ⚠️ `downloads/Ahsan_Filming_List_December.md` asks for WORKSHOP clips, which can't exist (supplier makes our products, Nov 12): replace those shots before it's used.
+
+### Nov 21 check-in (after the Nov 17–20 outage)
+Still open: Ahsan — wallet count (60 lines, sent Nov 15 on WhatsApp) + Truckkr/7-product photos · Mr. Tahir — KDV#22799 triple shipment, PostEx tax claim (Rs 11,627), shoe costs per style · Founder — Blessed Friday carousel files (were due Nov 18), reply on the Nov 17 Instagram reel, Truckkr comparison-ad pause decision.
+In progress (Claude): Blessed Friday homepage mockup + time-locked code (for Founder yes) · Blessed Friday price/stock-buffer batches (prep only, live from Nov 27 00:00 after the Nov 23 scheduled tasks).
+
+## Nov 21 (late) — Corporate gifting (Founder: supplier can do bulk + logo)
+- Mr. Tahir: call KDV#22714 buyer (11 Maverik, Rs 247,775, D.I. Khan) Sun Nov 22 11am–1pm with the offer in `downloads/Corporate_Gifting_Offer_and_Call_Script.md` (sent on WhatsApp). Reply format: `GIFT CALL KDV#22714: ...`. Tiers 10/15/20% off normal price, logo free 10+, logo orders paid in advance by bank transfer; Claude floor-checks every quote.
+- Stories: `downloads/Blessed_Friday_10_Story_Prompts.pdf` (Founder makes images; Claude schedules/prepares posting sheet).
+
+## Nov 22 — Ahsan: photos for 5 no-image products (Founder approved)
+File: `downloads/For_Ahsan_Photo_List_Nov22.txt` (sent to Founder to forward; Ahsan outside 24h WA window). Due Tue Nov 24. Includes measurements request (bag dimensions + laptop fit). When photos arrive: upload to products + alt text, then add real dimensions to the 5 descriptions.
+
+## Nov 23 check-in — cancel reasons (COO)
+| Nov 23 | Mr. Tahir + Ahsan | `downloads/For_Team_Cancel_Reasons_Nov23.txt` | Write a 1-line reason on every cancelled order; check KDV#23124/23125 (prank?) | open |
+Finding: of 5 cancelled H1 Mocha orders (Nov 12–22): 1 refused at door after WA confirm (Karachi, RTO), 1 cancelled by customer on WA within a minute (Kasur), 2 confirmed then cancelled with no note (Multan, Khanewal), 1 no WA reply → held + cancelled (Islamabad). 2 of 5 outside the 9 cities (all before the Nov 21 home-only targeting). Only 1 of 5 cost us shipping. Bridge status check: blocked this run (permission) — not verified.
+Still open: Ahsan 5-product photos (due Nov 24) · Mr. Tahir gift call KDV#22714 + 3 stock answers · Founder Stallion boot material · December always-on prompts (due Nov 30).
+
+## Nov 25 check-in
+| Nov 25 | Ahsan | `downloads/For_Ahsan_Reminder_Nov25.txt` | Daily STORE SALES line, 5-product photos (moved to Nov 27), cancel reasons | open |
+Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour / gloves S qty, gift call KDV#22714, Forester/Rastov colours, Extendable count, hats vendor lead time · Founder: Retarget ad review (Meta), BF carousel go (Nov 26 eve), Dec 1 funnel questions (cmo-always-on-funnel-dec in Boardroom: budget 5,000, merge campaigns, Mocha restock, review clearing).
+
+- Nov 26 — For Mr. Tahir: downloads/For_Tahir_Unfulfilled_Orders_Nov26.txt (3 undispatched orders). Sent to Founder to forward (Tahir's WhatsApp window closed).
+- Nov 26: Privacy policy Clarity paragraph ready: downloads/Privacy_Policy_Clarity_Paragraph_Nov26.txt (Founder pastes; I did not retype the full legal text to avoid corrupting it).
+- Nov 26: shopPolicyUpdate blocked (no write_legal_policies scope). Privacy Clarity paragraph is a PLAIN-TEXT file for the Founder: downloads/Privacy_Policy_Clarity_PLAIN_Nov26.txt (the HTML version pasted badly into the rich editor).
+- Nov 26: hat restock order file for Tahir: downloads/For_Tahir_Hat_Restock_Nov26.txt
+- Nov 26 HATS: stock shown 10/size on 3 hats as pre-orders (7-10 day wait, PDP notice). Pause hats ad if vendor date slips or cancels >15%. Record ops/revenue/hat_restock_2026-11-26/.
+
+## Nov 27 check-in
+- No new HQ assignments. Boardroom: only the Dec funnel card (`cmo-always-on-funnel-dec`, from Nov 11) is still WAITING on the Founder; Dec 1 is 4 days away.
+- Bridge watch: the status fetch was blocked by the permission classifier (URL carries a key), so the customer WhatsApp bridge is UNCHECKED today. Founder to say if curl to the bridge status URL may be allowed, or check the page himself.
+- Open files for the Founder to forward: Tahir (unfulfilled orders #23169/#23170/#23181 + hat restock order) · Ahsan (5 product photos due today, daily STORE SALES).
+- Next check-in Nov 29.
+
+## Nov 29 check-in
+- Today's plan rows: BF live (day 3, report only), Ahsan filming list due Nov 28 (not received), Founder Dec prompts due Nov 30 (v2 pack done, 7 images received Nov 28).
+- Done since Nov 27: v2 ad pack + images received; Meta structure research; scaling playbook + monitor trigger; Clarity decision; Nov 30 19:00 draft-build reminder.
+- Bridge watch: UNCHECKED again (status URL carries a key, curl blocked). Founder to check the status page himself.
+- Still open, Founder to forward (windows closed): Tahir = unfulfilled orders #23169/#23170/#23181 + hat restock (114 hats) · Ahsan = 5 product photos (overdue), daily STORE SALES, filming list (overdue).
+- Waiting on Founder: wallet benefits (Armour/Thomas/Shelby/Truckkr); Dec 1 go-live yes (asked Nov 30 evening); Boardroom card cmo-always-on-funnel-dec.
+- Next check-in Dec 1.
+
+## Dec 1: BF revert done, to-source file `downloads/For_Tahir_ToSource_Dec1.txt` (Clifford Rustic Brown L -3, Executive Briefcase Black -1). Founder forwards (Tahir's window is closed).
+
+## Dec 1 check-in
+- Done: BF read logged in CREATIVE_PLAYBOOK (Clifford hat CPA ~790 won; Venture/Gridle 7.7k with 0 orders). Dec funnel confirmed live, BAGS ONLY paused. The Vault listing created as DRAFT (Founder approved Rs 3,200, 15 per colour), waiting on his images.
+- Bridge watch: UNCHECKED (status URL carries a key, curl blocked); Founder to check.
+- Still open for the Founder to forward: Tahir = For_Tahir_ToSource_Dec1.txt + hat restock + unfulfilled orders; Ahsan = 5 product photos (overdue), daily STORE SALES, filming list (overdue).
+- Waiting on Founder: Vault images + dimensions + lining; Armour PDP phone-size yes (WEEKLY_APPROVALS.md); wallet benefits for Thomas/Shelby/Truckkr.
+- Next check-in Dec 3.
+
+## Dec 3 check-in
+- Bridge watch: CONNECTED (curl works now). 564 sent since restart, 0 failed, 2 queued, uptime 497h, last sent 06:21Z today.
+- HQ: no new/in-progress assignments. Nothing waiting from the Founder in Boardroom.
+- Done: SEO baseline frozen (ops/marketing/seo/reports/2026-12_baseline.md); Vault test ad set live (SCALING_LOG).
+- Still open, Founder to forward (windows closed): Tahir = For_Tahir_ToSource_Dec1.txt + hat restock (114) + unfulfilled orders (#23245, #23248, #23250-52); Ahsan = 5 product photos (overdue), daily STORE SALES, filming list (overdue).
+- Waiting on Founder: yes to "one concept per ad set at Rs 500/day, trim H1 Mocha"; Vault dimensions/lining; wallet benefits (Thomas/Shelby/Truckkr); Armour photos+video; request indexing (Vault page, wallet blog, Armour); first real order for ChatGPT pixel check.
+- Next check-in Dec 5.
+- Dec 4 (Ops/Tahir): KDV#23255 Rs 84,250 COD (2 cabin trolley bags) is dispatched via PostEx. Please confirm with the customer by phone/WhatsApp that they expect it, to prevent an RTO.
+
+## Dec 5 check-in
+- Bridge watch: CONNECTED, queue 0.
+- HQ: no new/in-progress assignments; Boardroom only the old Dec funnel card (funnel is already live).
+- Done since Dec 3: jackets CRO teardown, jackets bench-claim sweep (30 descriptions), jacket size guide published + 2 internal links, 7 test ads live (Rs 500/day each), daily 21:07 report trigger live.
+- File for the Founder to forward: Tahir = downloads/For_Tahir_Unfulfilled_Orders_Dec5.txt (11 unfulfilled ready-stock orders + jacket #23225 status + 4 confirmations). Tahir's window is closed.
+- Still open: Tahir = For_Tahir_ToSource_Dec1.txt, hat restock (114); Ahsan = 5 product photos (overdue), daily STORE SALES (8 lines unmatched), filming list (overdue).
+- Waiting on Founder: confirm "Rs 10,000 total" = total Meta daily cap; Vault dimensions/lining; wallet benefits (Thomas/Shelby/Truckkr); request indexing in Search Console for the jacket size guide + Vault + Armour URLs.
+- Next check-in Dec 7.
+- Dec 5: Founder CONFIRMED 'Rs 10,000 total' = total daily Meta cap (room for new content). Closed from the waiting list.

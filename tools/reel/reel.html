@@ -1,0 +1,54 @@
+<!doctype html><meta charset="utf-8"><style>
+@import url(assets/fonts.css);
+html,body{margin:0;background:#241C16;overflow:hidden}#st{width:1080px;height:1920px}svg{display:block}
+</style>
+<div id="st"><svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#F7F2EA" stroke-opacity=".08" stroke-width="2"/></pattern>
+<clipPath id="pc"><circle id="pcc" cx="540" cy="960" r="0"/></clipPath><clipPath id="ph"><rect x="240" y="560" width="600" height="750" rx="26"/></clipPath></defs>
+<g id="bp"><rect width="1080" height="1920" fill="#241C16"/><rect width="1080" height="1920" fill="url(#grid)"/>
+<g id="hook"></g><g id="pts"></g><g id="dots"></g></g>
+<g id="sg"><rect width="1080" height="1920" fill="#3A2A1D"/><rect width="1080" height="330" fill="#241C16"/>
+<g id="sw"><line x1="300" y1="0" x2="300" y2="620" stroke="#C98458" stroke-width="8"/><line x1="780" y1="0" x2="780" y2="620" stroke="#C98458" stroke-width="8"/>
+<rect x="130" y="620" width="820" height="560" rx="34" fill="#E3C79A" stroke="#241C16" stroke-width="14"/><rect x="165" y="655" width="750" height="490" rx="20" fill="none" stroke="#A0623A" stroke-width="5"/>
+<text x="540" y="875" text-anchor="middle" font-family="Fraunces" font-size="108" font-weight="800" fill="#241C16">KORDOVAN</text>
+<text x="540" y="965" text-anchor="middle" font-family="Inter" font-size="40" font-weight="700" fill="#A0623A" letter-spacing="9">RUGGED LUXURY</text>
+<text x="540" y="1060" text-anchor="middle" font-family="Inter" font-size="32" font-weight="700" fill="#241C16" letter-spacing="6">HANDCRAFTED IN PAKISTAN</text></g></g>
+<g id="po" clip-path="url(#pc)"><rect width="1080" height="1920" fill="#E9DCC3"/><circle cx="540" cy="935" r="420" fill="#A0623A"/>
+<g id="p1"></g><g id="p2"></g><rect x="268" y="590" width="600" height="750" rx="26" fill="#241C16"/>
+<g id="pimg"><image id="pim" x="240" y="560" width="600" height="750" preserveAspectRatio="xMidYMid slice" clip-path="url(#ph)"/><rect x="240" y="560" width="600" height="750" rx="26" fill="none" stroke="#241C16" stroke-width="10"/></g>
+<text id="pcap" x="540" y="1395" text-anchor="middle" font-family="Fraunces" font-size="40" font-style="italic" font-weight="600" fill="#241C16"></text>
+<g id="cta"><rect x="150" y="1450" width="780" height="104" rx="52" fill="#241C16"/><text id="ctat" x="540" y="1518" text-anchor="middle" font-family="Inter" font-size="38" font-weight="700" fill="#F7F2EA" letter-spacing="3"></text></g>
+<text x="540" y="1600" text-anchor="middle" font-family="Inter" font-size="30" font-weight="700" fill="#6B5E52" letter-spacing="6">KORDOVAN · HANDCRAFTED IN PAKISTAN</text></g>
+</svg></div>
+<script>
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id),E=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3),P=(t,a,b)=>Math.max(0,Math.min(1,(t-a)/(b-a)));
+function T(parent,lines,o){const g=document.createElementNS(NS,'g');lines.split('|').forEach((ln,i)=>{const e=document.createElementNS(NS,'text');e.setAttribute('x',540);e.setAttribute('y',o.y+i*o.lh);e.setAttribute('text-anchor','middle');e.setAttribute('font-family',o.f);e.setAttribute('font-size',o.s);e.setAttribute('font-weight',o.w||600);e.setAttribute('fill',o.c);if(o.it)e.setAttribute('font-style','italic');if(o.ls)e.setAttribute('letter-spacing',o.ls);e.textContent=ln;g.appendChild(e)});parent.appendChild(g);return g}
+let SP,TL,built=false,pts=[],dots=[],hookEls={};
+function build(){SP=window.SPEC;TL=window.TL;
+ hookEls.h1=T($('hook'),SP.hook.h1,{y:640,lh:104,s:92,f:'Fraunces',w:800,c:'#F7F2EA'});
+ const n=SP.hook.h1.split('|').length;hookEls.h2=T($('hook'),SP.hook.h2,{y:640+(n-1)*104+110,lh:70,s:56,f:'Fraunces',it:1,c:'#C98458'});
+ const ln=document.createElementNS(NS,'path');ln.setAttribute('d',`M200 ${640+(n-1)*104+40} H880`);ln.setAttribute('stroke','#C98458');ln.setAttribute('stroke-width',6);ln.setAttribute('pathLength',1);ln.setAttribute('fill','none');$('hook').appendChild(ln);hookEls.ln=ln;
+ SP.points.forEach((p,i)=>{const g=document.createElementNS(NS,'g');$('pts').appendChild(g);
+  const c=document.createElementNS(NS,'circle');c.setAttribute('cx',540);c.setAttribute('cy',680);c.setAttribute('r',84);c.setAttribute('fill','none');c.setAttribute('stroke','#C98458');c.setAttribute('stroke-width',7);g.appendChild(c);
+  T(g,String(i+1),{y:710,lh:0,s:92,f:'Fraunces',w:800,c:'#C98458'});
+  T(g,p.title,{y:900,lh:84,s:70,f:'Fraunces',w:800,c:'#F7F2EA'});
+  const tl=p.title.split('|').length;const by=900+(tl-1)*84+150;
+  if(p.big)T(g,p.big,{y:by,lh:0,s:p.bigSize||110,f:'Fraunces',w:800,c:'#C98458'});
+  if(p.sub)T(g,p.sub,{y:by+(p.big?90:20),lh:58,s:44,f:'Inter',w:500,c:'#E8D9C4'});
+  pts.push(g)});
+ SP.points.forEach((p,i)=>{const c=document.createElementNS(NS,'circle');c.setAttribute('cx',540-(SP.points.length-1)*25+i*50);c.setAttribute('cy',1530);c.setAttribute('r',11);c.setAttribute('fill','#F7F2EA');$('dots').appendChild(c);dots.push(c)});
+ T($('p1'),SP.end.h1,{y:360,lh:84,s:SP.end.h1Size||80,f:'Fraunces',w:800,c:'#241C16'});T($('p2'),SP.end.h2,{y:512,lh:0,s:56,f:'Fraunces',it:1,c:'#A0623A'});
+ $('pim').setAttribute('href',SP.end.imageFile);$('pcap').textContent=SP.end.caption;$('ctat').textContent=SP.end.cta;built=true}
+window.setT=function(t){if(!built)build();
+ const sp=P(t,0,.55),sw=Math.sin(t*5.2)*9*Math.exp(-t);$('sw').setAttribute('transform',`translate(0,${-700*(1-E(sp))}) rotate(${sw} 540 0)`);
+ $('sg').setAttribute('opacity',t<1.75?1:Math.max(0,1-P(t,1.75,2)));$('bp').setAttribute('opacity',t<1.75?0:1);
+ const hs=TL.hook[0],he=TL.hook[1],hp=E(P(t,hs,hs+.4));
+ $('hook').setAttribute('opacity',hp*(t<TL.pts[0][0]-.1?1:1-P(t,TL.pts[0][0]-.1,TL.pts[0][0]+.2)));$('hook').setAttribute('transform',`translate(0,${30*(1-hp)})`);hookEls.ln.style.strokeDasharray=1;hookEls.ln.style.strokeDashoffset=1-E(P(t,hs+.2,hs+1));
+ const last=TL.pts.length-1;pts.forEach((g,i)=>{const s=TL.pts[i][0]-.1,e=(i<last?TL.pts[i+1][0]:TL.end[0])-.1;const a=E(P(t,s,s+.35)),b=P(t,e-.25,e);
+  g.setAttribute('opacity',Math.max(0,a-b));g.setAttribute('transform',`translate(${(1-a)*140-b*140},0)`)});
+ const act=TL.pts.findIndex((x,i)=>t>=x[0]-.1&&t<(i<last?TL.pts[i+1][0]:TL.end[0])-.1);dots.forEach((c,i)=>c.setAttribute('opacity',(act>=0&&i<=act)?1:.25));$('dots').setAttribute('opacity',act>=0?1:0);
+ const ps=TL.end[0]-.15,pp=E(P(t,ps,ps+.55));$('pcc').setAttribute('r',pp*1400);
+ const q1=E(P(t,ps+.2,ps+.6)),q2=E(P(t,ps+.45,ps+.85)),qi=E(P(t,ps+.3,ps+.85)),qc=E(P(t,ps+.8,ps+1.2));
+ $('p1').setAttribute('opacity',q1);$('p1').setAttribute('transform',`translate(0,${30*(1-q1)})`);$('p2').setAttribute('opacity',q2);$('p2').setAttribute('transform',`translate(0,${30*(1-q2)})`);
+ $('pimg').setAttribute('transform',`translate(${-18*qi},${-18*qi})`);$('pimg').setAttribute('opacity',qi);$('cta').setAttribute('opacity',qc);$('cta').setAttribute('transform',`translate(0,${(1-qc)*40+(t>ps+1.4?Math.sin((t-ps)*4)*3:0)})`)};
+</script>

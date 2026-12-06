@@ -46,3 +46,23 @@ Sale-to-date Nov 8–11, active ads. Shopify = live orders whose last visit carr
 *catalogue clicks often arrive as Facebook_UA/untagged.
 Totals: spend ≈ 25,449 incl. S3 971; Shopify 46 live orders since Nov 8 00:00, ≈ PKR 152.9k subtotal.
 Recommendation for the Founder's yes: S4 ad set 1,000 → 2,000/day until the sale ends (total back to 8,000). Everything else unchanged.
+
+## Nov 12 12:48 PKT: final-day check (REPORT ONLY)
+Sale-to-date Nov 8–12 morning (active ads, Meta): Retarget 7,031 / 11 purch (639) · H1 Mocha 5,871 / 6 (979) · S4 carousel 5,178 / 7 (740) · S1 4,374 / 3 (1,458) · S2 4,335 / 5 (867) · W01 gloves 2,860 / 1 (2,860). Plus S3 971 and W-RT1 ~1,756 (both paused). Total ≈ PKR 32.4k.
+Shopify: 54 live orders since Nov 8 00:00.
+FLAG for the Founder: W01 gloves in the sale window ≈ 2,860 for ~2 Shopify orders (~1,430 each), above the 1,000 gloves line. It sits in the approved ≈3,000/day bridge budget; recommend a decision at the Nov 13 check-in (lifetime ~1,000 per order, so borderline). No changes made. The sale ends tonight; the 11.11 OVER task resets.
+
+## Nov 13 ~04:30 PKT — 11.11 closed, funnel live (run delayed by usage limit; prices partly on sale until ~04:00 PKT)
+- Prices: revert_1..6 applied, 0 userErrors; store-wide check: no compare-at left; Mocha Mate 3,200.
+- SALE-1111 campaign 120255969486070428: ad sets ended 23:59 (0 spend Nov 13); campaign also PAUSED.
+- Published: TOF `120256055924930428` / ad set `120256055941820428` (W01 ad 120256055946350428 ACTIVE); MOF `120256055925770428` / `120256055942050428` 500 (Ordered vs Arrived 120256055946470428 ACTIVE).
+- ⚠️ H1 Mocha ad 120256055946060428 would NOT publish (stays staged, no error, 3 tries). Fallback: OLD H1 ad set 120255717721520428 re-activated at 1,300; TOF ad set cut 1,700 → 500.
+- Paused: TOF-W campaign 120255846370500428, RT-W ad set 120255846373980428.
+- BOF = Retarget 120228534676850428 renamed "KDV | BOF | Close (catalogue)", 800/day (verified).
+- LIVE TOTAL: TOF 500 + H1 1,300 + MOF 500 + BOF 800 = 3,100/day.
+- Sale read (Shopify, incl. ~9 test orders on Nov 12): Nov 8–12 71 orders / net 203.8k vs Nov 3–7 34 / 200.5k. Real ≈ 62 orders (+80%), revenue flat → smaller baskets (wallet-heavy, no big jacket orders). Survival/RTO to read once delivered.
+- Nov 14: stuck H1 draft ad 120256055946060428 DISCARDED (Founder asked; preview listed only that never-published ad). TOF W01 + old H1 ad set verified ACTIVE after.
+- Nov 15: W01 gloves ad `120256055946350428` (TOF) PAUSED (Founder). Diagnosis: decline began Nov 3, before the move, not the creative (CTR steady ~1.5–1.6%) and not placement (AN/WA/Threads ~5 PKR). Shopify W01 orders: 7 of 9 on Nov 1–4, 1 on Nov 7, 0 since. Causes: (1) narrow LLA-only pool with A+A OFF burned out in 4 days (CPM fell 260→151, ATC/view 6%→0%); (2) the gloves warm follow-up was switched off (RT-W paused Nov 11; new TOF excludes all visitors), though wrt1/wrt2 had produced ~4 orders; (3) back to full price 1,950 after 11.11, plus a new ad set restarting learning. Plan offered: RT-W v2 (gloves viewers/ATC 30D, FB+IG, 500/day, W01 + W03) now; cold relaunch with a fresh image in ~7 days.
+- Nov 15 (Founder "yes to both"): (1) H1 Mocha ad set `120255717721520428` 1,300 → **1,560/day** (+20%), verified live. (2) **RT-W v2** gloves follow-up LIVE: campaign TOF-W `120255846370500428` re-activated at 500/day (CBO, was 600); old cold ad set `120255846373560428` PAUSED first so it can't revive; new ad set `120256111259690428` = audience "KV — Gloves page viewers 30D" `120256104608660428` (URL contains leather-gloves), excl. refusers + purchasers 180D, FB+IG only, A+A off (custom-audience only). Ads: `120256111319660428` rtw_gloves_comparison_warm_studio_v2 (W01 image) · `120256111332320428` rtw_gloves_chaidhaba_warm_lifestyle_v2 (W03 image). UTM campaign rtw_gloves_nov26. Ceiling 1,000/order. Total ≈ 3,660/day.
+- Nov 21 catch-up read (Meta Nov 15–20, Shopify utm): spend ≈ 25,000 (~4,170/day). Retarget 5,031 / 11 Meta purch (CPA 457) ✅ · H1 Mocha 9,285 / 8 Meta, 6 Shopify-tagged live (+ untagged Mocha) ~1,160–1,550 vs ceiling ~1,460 → hold · MOF trust 3,024 / 2 Meta (1,512) → watch · RT-W v2 gloves 2,906 / 3 Shopify-tagged (CPA ~970 ≤ 1,000) ✅ · Truckkr TEST: comparison 4,016 spent, 0 surviving Shopify Truckkr orders (one tagged order was a cancelled Mocha) → past the 2,800 stop line, PAUSE proposed to Founder; patina 562 (CTR 3.0%) keep; zip 205 (CTR 0.79%). Shopify Nov 16–20: 30 live orders, Rs 128,449, 6 cancelled.
+- Nov 21: Truckkr comparison ad `120256098368420428` PAUSED (Founder). Patina + zip keep running in the test ad set. Blessed Friday homepage design APPROVED (Founder); merge to kordovan still needs its own yes before Nov 27.

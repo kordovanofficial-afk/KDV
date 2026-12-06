@@ -1,0 +1,121 @@
+
+## Dec 1 2026 ~07:00 PKT: DECEMBER LIVE (Founder yes Nov 30; run delayed ~7h by session restarts)
+Pre-check: price revert completed first (see BF README). Actions: PAUSED bf_clifford (120256204418990428, sale wording). Hats ad set 120256204345990428: end_time removed, 700/day, renamed 'KDV | WARM | Hats | Dec', published 2 new Clifford ads. TOF Prospecting 120256055941820428: 640/day, renamed, 2 ads published. New TEST ad set 120256327307520428 500/day + 1 ad published. Bags BF ad set PAUSED. Unchanged: H1 1,860 / Retarget 800 / RT-W 500. Total = 5,000/day. New ads show IN_PROCESS (Meta review) at read-back.
+
+## 2026-12-01 verification read (13:xx PKT)
+Live ad sets (budgets read back): H1 1,860 · Retarget 800 · RT-W 500 · Hats 700 · Prospecting 640 · Test 500 = 5,000/day. BAGS BF ad set paused. All 5 new ads ACTIVE (passed review). bf_clifford not active. Nov 30 Meta spend 8,728 (11 Meta purchases); Shopify Nov 30: 14 orders, Rs 86,810 net.
+
+## Dec 1 13:43 PKT: new-ads check (report only)
+All 5 new ads ACTIVE, none disapproved (no review queue). Spend so far today / purchases: clifford status v2 37 / 0 · clifford objection v1 184 / 0 · gloves lifestyle problem v1 134 / 0 · executive static value v1 138 / 0 · gloves split comparison v1 184 / 0 (all too early to judge; kill rule needs 1,000 spend).
+Ad sets: H1 1,860 · Hats 700 · Prospecting 640 · Test 500 live (spend today 930 / 220 / 272 / 183). Retarget and RT-W are campaign-budget (no ad set budget in the read; spend 384 / 235). BF BAGS ONLY PAUSED. Next read: first monitor Dec 4.
+
+## Dec 1 ~15:00 PKT: The Vault ads LIVE (Founder yes)
+tof_vault_split_comparison_v1 ad 120256341360510428 (creative 1556078029697950, image hash e86caa5dbf96e3c56655a650a8fa448a) -> TOF Prospecting ad set 120256055941820428. warm_vault_scene_stopdigging_v1 ad 120256341360860428 (creative 1949801196007493, hash 4be0aba2071bd30f2cd0a1fb036d75ba) -> Hats WARM ad set 120256204345990428. "Two colours. One Vault." held back (no upload). utm_campaign=vault_dec26. No budget change; no AI-disclosure set. Status ACTIVE / IN_PROCESS (Meta review), no errors. Read at Rs 1,000 spend each; ceiling ~1,460 per Shopify order + refusal rate. Product: stock 15 navy / 13 tan at launch.
+
+## Dec 1 ~15:40 PKT: Batch 1 drafts built (NOT live, waiting for Founder yes)
+- tof_vault_colourpick_v1: ad 120256341525320428 (creative 1626565265389842, hash fe104fe7b0535c3fd94662e8cb7c254b) -> TEST ad set 120256327307520428 (cold LLA, 500/day). Founder image was 1092x1440 (3:4); mirror-padded 30 px each side to 1152x1440 (4:5) so Meta does not crop the header/buttons.
+- warm_belt_scene_standards_v1: ad 120256341525700428 (creative 1380421634031825, hash 47df80e75f95326e7fff72ef6646713f) -> Hats WARM ad set 120256204345990428 (warm audience = bag+hat viewers + All Visitors 180D + Purchasers 180D; belt is in All Visitors). Link /products/natural-grain-double-stich-leather-belt, utm_campaign belt_dec26.
+- Both DRAFT, active_errors none, no AI-disclosure set. Publish = activate each ad with publish_as_active (ads only).
+
+## Dec 1 ~16:00 PKT: Batch 1 ads LIVE (Founder yes)
+tof_vault_colourpick_v1 (120256341525320428, TEST lane) and warm_belt_scene_standards_v1 (120256341525700428, Hats WARM) published ACTIVE / IN_PROCESS (Meta review), no errors. No budget change. 7-day test lane read per CREATIVE_BATCH_PLAN_2026-12.md; first monitor Dec 4. Armour still waits on the phone-size yes.
+
+## Dec 1 18:31 PKT: Vault + belt ads 4-hour check (report only)
+All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purchases: warm_vault_scene_stopdigging_v1 108 / 67 / 5 / 0 · tof_vault_split_comparison_v1 10 / 7 / 0 / 0 · tof_vault_colourpick_v1 4 / 4 / 1 / 0 · warm_belt_scene_standards_v1 29 / 10 / 2 / 0. Hats set today: Clifford objection v1 319 (632 impr), Clifford status v2 95, Vault lamp 108, belt 29 (the old BF Clifford ad is paused). No Vault Shopify orders yet; stock unchanged 15 navy / 13 tan. Early learning: Meta is shifting spend toward the Clifford objection ad in the hats set and the older gloves/executive ads in Prospecting (Vault split got 7 impressions): watch at Dec 4 whether new ads get a fair share; Meta's usual one-ad-takes-all pattern, no change made.
+
+## Dec 2 2026 — Vault test ad set built (Founder: "yes make the Vault test ad set")
+- NEW ad set `120256362822780428` "KDV | TEST | Vault lane | Cold LLA | 4-core", Rs 500/day, in TOF campaign `120256055924930428`. Targeting copied from TEST ad set (LLA 1%+3%, 9 cities, home+frequently_in, 4-core placements, same 6 exclusions incl. COD Refusers).
+- 3 ads recreated from existing creatives (no new creative): comparison `120256362831540428` (creative 1556078029697950), stop-digging `120256362836410428` (1949801196007493; renamed tof_ — utm_content still warm_vault_scene_stopdigging_v1), colour-pick `120256362840300428` (1626565265389842).
+- Funding: H1 Mocha ad set `120255717721520428` 1,860 → 1,360 (-500) so total stays Rs 5,000/day. Founder not told the exact cut before; report to him.
+- Published; status IN_PROCESS (Meta review). ads_duplicate_entity unavailable; budgets in this tool use x100 minor units.
+- TODO: when the 3 new ads go ACTIVE, PAUSE the 3 originals (ads 120256341360510428, 120256341360860428, 120256341525320428). Do NOT pause before — the lamp ad has 6.97% CTR.
+- Read: Rs 1,000-3,000 spend per ad, Vault ceiling ~1,460/order.
+
+## Dec 3 2026 05:46 PKT — Vault check
+- New test-lane ads now delivering but tiny (lifetime): comparison Rs 1.3/6 imps, stop-digging Rs 3.7/11 imps, colour-pick Rs 10.9/37 imps. Meta is starving them again even in their own set.
+- Original lamp ad `120256341360860428` (Hats WARM) = Rs 350, 375 imps, 6.13% CTR, **1 purchase** (first Vault order, ~Rs 350 CPA). DECISION: NOT paused (it is the Vault winner so far). Originals comparison (Rs 19) and colour-pick (Rs 14) are starved too; left on, no loss.
+- Next: Founder's yes on "one concept per ad set, Rs 500/day" (WhatsApp Dec 2 night). Dec 4 monitor reads again.
+
+## Dec 3 2026 ~13:00 PKT: deep ad read + one-concept-per-ad-set (Founder "yes to everything")
+- Done: NEW ad set 120256377708240428 "KDV | TEST | Vault stop-digging | Cold LLA | 4-core" Rs 500/day (same targeting as Vault lane) + ad 120256377708680428 (creative 1949801196007493). H1 Mocha 1,360 -> 860 (read back). PAUSED duplicate cold stop-digging ad 120256362836410428 in Vault lane set. Total = 5,000 (500+500+700+640+860+500+800 Retarget+500 RT-W).
+- 7d read (Shopify-confirmed by utm_content): H1 9 orders / 12,749 = ~1,416 (0.97x ceiling) but last 3d only 2 orders / 5,328 = 2,664 (1.8x). Retarget v2 4 orders / 7,160 = ~1,790 (1.2x; >1,400 trigger). RT-W chaidhaba ~1 Shopify order / 3,489 (Meta 3). Hats warm (3d): 3 orders, Rs 19,250 on 2,796 = ~6.9x. Gloves split test: 2 orders / 1,002 = ~500 (graduate). Gloves lifestyle 1,129 / 0 orders (kill line 1,500). Executive 176 / 0. Half of Shopify orders carry no UTM, so these CPAs are upper bounds.
+- Proposed, waiting on Founder yes: Hats 700->840 (+20%); Retarget 800->640 (-20%); gloves split own ad set; kill gloves lifestyle at 1,500 spend w/ 0 orders; RT-W review Dec 6.
+
+## Dec 3 2026 ~14:00 PKT: all 5 proposals APPLIED (Founder: "skip only what Alex says to skip" = none skipped; Alex agreed with all)
+- Hats 700 -> 840 · Retarget campaign 800 -> 640 · RT-W campaign 500 -> 400 · NEW ad set 120256377917770428 "KDV | TEST | Gloves split | Cold LLA | 4-core" Rs 620 + ad 120256377921790428 (creative 1191705139960283, same utm_content) · old Test set 120256327307520428 PAUSED (its gloves split ad now lives solo; vault colourpick duplicate still in Vault lane set).
+- Budgets read back: Vault lane 500, Hats 840, Prospecting 640, H1 860, Vault stop-digging 500, Gloves split 620 (in review), Retarget 640, RT-W 400 = 5,000.
+- Standing rule: gloves lifestyle ad (120256327312140428) pause at Rs 1,500 spend with 0 orders. RT-W: pause Dec 6 if no new order.
+- FOUNDER: "keep working on our ads every single day" -> scaling monitor trig_01U3DPy6Fet1FxzGYzKhYUHG changed from every 3 days to DAILY 13:17 PKT. Playbook rules apply daily (max 1 change per ad set / 72h).
+
+## Dec 3 2026 13:18 PKT daily monitor (REPORT ONLY: every ad set was edited today, 72h lock)
+- Shopify orders since Dec 2: 8 on Dec 2, 3 so far Dec 3 (23252-23254). By utm_content: gloves split comparison 3 (Dec 1 + 2 today, ~Rs 2,200 each) -> graduate confirmed; H1 Mocha 2 (23243, 23252); Hats warm 2 Clifford status (23245 10,750 + 23250 5,050) + 1 Vault lamp (23249 3,450); RT-W chaidhaba 1 (23244). 5 of 14 carry no UTM.
+- Per-ad 7d Meta spend: gloves lifestyle 1,129 / 0 orders (kill line 1,500, not hit); executive static 176 / 0; Clifford objection 620 / 0; Retarget v2 7,160 (Meta 11 purchases, Shopify ~4); H1 12,749 (Meta 9); RT-W chaidhaba 3,489 (Meta 3, Shopify ~1-2).
+- New solo ad sets (gloves split, Vault stop-digging) show 0 spend in the 7d read; they were created today and are still in review/learning. Check again tomorrow.
+- No changes. Total Rs 5,000/day unchanged. Next: gloves lifestyle pause at 1,500; RT-W Dec 6 review; Dec 4 read of Retarget cost > 1,400 trigger.
+
+## Dec 4 2026 13:18 PKT daily monitor (REPORT ONLY, 72h lock to Dec 6)
+- Shopify orders Dec 4 so far: #23257 Rs 2,750 (no UTM), #23258 Rs 5,050 (no UTM). Dec 3 total 5 orders / Rs 95,550 (one Rs 84,250 order, to be confirmed by Tahir); Meta Dec 3 spend 4,744, 3 Meta purchases.
+- Gloves lifestyle ad 120256327312140428: 7d spend Rs 1,557.73, 0 purchases = kill line (1,500) crossed. A pause call at ~11:00 PKT was interrupted by the Founder before it ran, so it is NOT paused; spend barely moved since the morning (1,557.49 -> 1,557.73, Meta is starving it), so no money is being lost. Left ACTIVE; asking the Founder for a one-word yes to pause it.
+- New solo sets delivering: gloves split solo 371 spend (1 ATC, 0 purchases), Vault stop-digging solo 363 (CTR 1.97%). RT-W chaidhaba 3,512 / 3 Meta purchases (Shopify ~1); Dec 6 review stands.
+- No budget changes. Total Rs 5,000/day.
+
+## Dec 4 2026 ~14:00 PKT: gloves lifestyle PAUSED (Founder "pause it") + 14-day deep check
+- Paused ad 120256327312140428 (7d/14d spend 1,557.73, 0 orders, kill line 1,500). Read back: status PAUSED.
+- Side effect to watch: the Prospecting ad set (120256055941820428, 640/day) now holds only executive static (194 spend, CTR 0.76%, 0 orders) and the ORIGINAL vault split comparison (19.88, starved duplicate of the Vault-lane copy). Meta will push the 640/day onto those two. No receiver ad set can be edited before Dec 6 (72h lock / new sets), so no budget move now.
+- 14d per-ad (Meta spend / purchases): H1 Comparison 23,893 / 20 (Shopify ~1,416 7d, last 3d weak) · Retarget v2 7,824 / 11 (Shopify ~4, ~1,950) · RT-W chaidhaba 5,802 / 6 (Shopify ~1-2) · Clifford objection 993 / 0 · Vault lamp 537 / 1 · Clifford status 415 / 1 · gloves split solo 372 / 0 · Vault stop-digging solo 363 / 0 · Vault colour-pick 304 / 0 · belt 154 / 0 (1 ATC) · executive 195 / 0 · Vault split dup 20 / 0.
+- PROPOSED for Dec 6 (needs Founder yes): re-use the Prospecting 640 on whichever new solo set has an order by then, and pause executive static + the Vault split duplicate there.
+
+## Dec 4 ~15:00 PKT: Prospecting duds paused + Ads Library read
+- Paused (read back PAUSED): tof_executive_static_value_studio_v1 (120256327312170428), tof_vault_split_comparison_v1 (120256341360510428). Prospecting ad set 120256055941820428 (Rs 640/day) now has no active ads: money idle. 72h lock blocks moving budget until Dec 6; plan: first new static (downloads/Static_Ad_Prompts_Dec4.md) goes there after Founder yes to activate.
+- Ads Library (PK, active) gives titles/dates only, no images or performance. Pattern: Jagro = price in headline + free card holder + "check first, pay later" + 50K customers; Herdon = 10+ near-identical ad copies; Hilyah = catalogue-style; Lockzy = belt colour variants. Nobody leads with a comparison or leather-proof hook. Prompts built on that gap.
+- Dec 4: Founder set TEST-lane rule (1 ad per ad set, Rs 500/day, replace each closed test with a new researched angle). Written to SCALING_PLAYBOOK.
+
+## Dec 4 ~16:00 PKT: LAUNCHED test #1 (Founder yes)
+- Ad set 120256397640700428 "KDV | TOF Test | st_mocha_twowallets_v1", Rs 500/day, campaign 120256055924930428 (Prospecting). Same audience as Prospecting (LLA 1% + 3%, 9 cities, 6 exclusions incl. COD Refusers 120253660257910428), A+A on, Advantage+ placements.
+- Ad 120256397646090428 / creative 1805619894065754 / image hash 411639620e87c0fa0dba3fa2633ca19a. Link kordovanleather.com/products/mocha-mate, utm_content=st_mocha_twowallets_v1, utm_campaign=tof_test_dec26. Read back: ACTIVE, IN_PROCESS (in Meta review).
+- Gotcha: budgets go in x100 units (Rs 500 = 50000). First draft was Rs 5; corrected before publish.
+- Read plan: day-2 (Dec 6) dud check only; kill at spend >= ~Rs 1,500-2,250 with 0 Shopify orders; winner => scaling campaign. Old Prospecting ad set 120256055941820428 (Rs 640) stays empty; move its budget Dec 6.
+- Dec 4: Test #2 creative READY, not launched: st_vault_digging_v1 (downloads/st_vault_digging_v1.jpg). Subline changed from "TWELVE SLOTS. ONE WALLET." to "EVERY CARD HAS ITS PLACE." (image shows ~6 slots). Launch Dec 6 at Rs 500/day own ad set, funded by cutting Retarget v2 once the 72h lock ends (Founder yes at that time).
+
+## Dec 4 ~16:30 PKT: LAUNCHED test #2 (Founder: "forget about the 5000 allocation for a while... run this now")
+- Ad set 120256397758610428 "KDV | TOF Test | st_vault_digging_v1", Rs 500/day, Prospecting campaign. Ad 120256397760420428 / creative 1497808848956284 / image hash d92c798ba5d7ffa5fb77cf5e9bb44313. Link /products/the-vault-two-tone-leather-bifold-wallet, utm_content=st_vault_digging_v1. Read back: ACTIVE, IN_PROCESS (review).
+- Total daily budget is now ~Rs 5,500 intended (5,000 allocation lifted by Founder to scale; test budgets are additive). Retarget v2 cut NOT needed. Kill rule unchanged (spend >= 1.5x ceiling, 0 Shopify orders).
+
+## Dec 4 ~17:00 PKT: LAUNCHED test #3 (Founder: "enough back stock to replenish in a day's notice, just push it")
+- Ad set 120256397789580428 "KDV | TOF Test | st_gloves_feel_v1", Rs 500/day, Prospecting campaign. Ad 120256397791580428 / creative 1057316850730973 / image hash 18d302deb1e9645afe2a24ed6665a61b. Link /products/durable-mens-leather-gloves-light-brown-kordovan, utm_content=st_gloves_feel_v1. Image verified vs live product photo (strap, buckle, seams).
+- RISK NOTE: Shopify showed totalInventory 14 for gloves at launch; Founder says back stock can be replenished within a day. Ops seat: sync gloves stock on tonight's run; pause the gloves tests if stock hits ~5 and no restock lands.
+- Live tests now: Mocha (…700428), Vault (…758610428), Gloves (…789580428), each Rs 500/day.
+
+### Dec 4, TEST #4 launched: Saffire belt "A belt should outlast three trends."
+- Ad set 120256397828320428 (Rs 500/day), ad 120256397837030428, creative 1181575657670631, image hash 2e18264edfbffdd3b240aab019c79603, file `downloads/st_belt_tenyears_v1.jpg`.
+- Link /products/the-saffire-belt, utm_content=st_belt_tenyears_v1. Read-back: ACTIVE / IN_PROCESS (review).
+- Founder go: "its the sapphire belt in brown and it shows stok". Saffire is NOT inventory-tracked (tracksInventory false, policy CONTINUE), so a 0 count is meaningless and it always sells. Image shows the brown belt; note the stitching colour differs slightly from the live Brown photo.
+- Test spend now 4 x Rs 500 = Rs 2,000/day. Recommend capping at 4 concurrent tests until one shows a real Shopify CPA at or under its ceiling.
+
+### Dec 4, TEST #5 launched: Clifford hat (Faded Black) "Not for everyone. That's the point."
+- Ad set 120256397898760428 (Rs 500/day), ad 120256397900300428, creative 1460345399019561, image hash a08964b8e2c35afe122b03e65e457b57, file `downloads/st_hat_notforeveryone_v2.jpg`. Read-back: ACTIVE / IN_PROCESS.
+- Link /products/clifford-cowboy-hat-faded-black, utm_content=st_hat_notforeveryone_v2. Image checked against the live Faded Black photo (matches).
+- Stock risk: Faded Black 15 total (S 4, M 10, L 1, XL 0). Same SKU also sells in the warm Hats set. Pause this test if stock hits about 5 with no restock.
+- Caveat: Clifford was a WARM winner; this is its first cold test. Total test spend now 5 x Rs 500 = Rs 2,500/day (above the 4-test cap I recommended; Founder sent it as a go).
+
+### Dec 4, TEST #6 launched: Maverick jacket "Cut for you. Not pulled off a rack."
+- Ad set 120256397983170428 (Rs 500/day), ad 120256397987160428, creative 1960107604951456, image hash 5acf81a9a9f13338c9bf632d78ccd8a5, file `downloads/st_jacket_cutforyou_v1.jpg`. Read-back: ACTIVE / IN_PROCESS.
+- Image built by us (PIL) from the live Maverick product photo on a cream canvas; headline + "MADE TO YOUR SIZE" + logo cropped from the hat ad. No price on image.
+- Link /products/maverick-mens-brown-leather-jacket, utm_content=st_jacket_cutforyou_v1. Copy: top-grain sheep leather, about 3 weeks WITH the reason, paid online (card/JazzCash), no COD promise.
+- Why: jackets collection had ~1,270 sessions in 2 weeks and 0 orders (see ops/intel/2026-12-04_growth_study.md). Rs 32K AOV, so a Rs 5-8K CAC still pays.
+- Kill rule for this test: spend about Rs 4,000-5,000 with 0 orders (higher than the Rs 1,500-2,250 for wallets/gloves because of AOV). Read Dec 8.
+- Test lane now 6 ads x Rs 500 = Rs 3,000/day. Gloves "gift" angle is test #7 once the founder sends the image.
+
+### Dec 4, TEST #7 launched: Gloves "gift" angle "He'll wear these every day. A winter gift that lasts."
+- Ad set 120256398363500428 (Rs 500/day), ad 120256398364220428, creative 2776709972723535, image hash 5466cf8a96da5d964aa6efd683ba3880, file `downloads/st_gloves_gift_v2.jpg`. Read-back: ACTIVE / IN_PROCESS (review).
+- v1 image (black gloves) NOT used: wrong colour vs the live tan product. v2 matches colour and strap; back-of-hand panel stitching is diagonal in the image vs vertical lines on the real glove (minor). Watch for "not as shown" refusals/returns.
+- Link /products/durable-mens-leather-gloves-light-brown-kordovan, utm_content=st_gloves_gift_v1. Stock 14 at launch (Founder: don't worry about stock).
+- Kill rule: spend about Rs 1,500-2,250 with 0 Shopify orders; day-2 check Dec 6. Test lane now 7 ads x Rs 500 = Rs 3,500/day.
+
+## Dec 5 2026 ~13:20 PKT daily monitor (NO CHANGES)
+- 7d per-ad Meta spend / purchases: H1 Comparison 10,884 / 7 · Retarget v2 5,981 / 9 · RT-W chaidhaba 3,429 / 2 · Clifford objection 1,483 / 0 (kill line 1,500: 17 short, watch) · gloves split solo 1,055 / 0 · Vault colour-pick 965 / 0 · Vault stop-digging solo 911 / 1 · warm Vault 755 / 1 · Clifford status 577 / 1.
+- New tests #1-#7 (Dec 4 data, all still in first-day delivery): each spent only Rs 62-127 of a Rs 500 budget; gloves feel 2 Meta purchases on Rs 127 (Meta view, unverified), jacket CTR 5.35%, hat 4.03%. Dud check stays Dec 6.
+- Shopify orders Dec 3-5 by UTM: #23264 and #23252 h1_comparison (Mocha), #23256 warm_vault_scene_stopdigging, #23253/#23254 gloves split static (test_202612). Most orders carry no UTM. No test_* new-lane (st_*) order yet.
+- Dec 5 so far: 2 orders (Rs 1,999 ig link-in-bio, Rs 3,450 h1_comparison), both COD pending.
+- No pause (nothing over its kill line), no budget move (72h lock to Dec 6; spend, not budget, is the constraint). Total unchanged; cap Rs 10,000/day not approached.
+- Next step (horizontal): Dec 6 dud read on #2-#7, then move idle Prospecting Dec 640/day to the first set with a verified Shopify order.

@@ -1,5 +1,5 @@
 /**
- * KORDOVAN WhatsApp BRIDGE  v1.1
+ * KORDOVAN WhatsApp BRIDGE  v1.2 (Baileys 7, LID-aware)
  * ============================================================================
  * Runs on a small always-on cloud VM (NOT the office laptop). Holds the
  * WhatsApp session and does two things:
@@ -21,12 +21,16 @@
 const express = require('express');
 const pino = require('pino');
 const QR = require('qrcode');
-const {
-  default: makeWASocket,
-  useMultiFileAuthState,
-  DisconnectReason,
-  fetchLatestBaileysVersion,
-} = require('@whiskeysockets/baileys');
+// v1.2 (Nov 12 2026): Baileys 7. Version 6 cannot address WhatsApp's new hidden
+// "LID" chat IDs, so a reply sent after the customer wrote in ("CONFIRM",
+// "CANCEL") showed "Waiting for this message" or never arrived. Baileys 7 maps
+// phone numbers ⇄ LIDs itself. It is ESM-only, hence the dynamic import.
+let makeWASocket, useMultiFileAuthState, DisconnectReason, fetchLatestBaileysVersion;
+async function loadBaileys() {
+  const B = await import('baileys');
+  makeWASocket = B.makeWASocket || B.default;
+  ({ useMultiFileAuthState, DisconnectReason, fetchLatestBaileysVersion } = B);
+}
 
 // ─── Config (set in .env, never in this file) ────────────────────────────────
 const PORT           = process.env.PORT || 8787;
@@ -42,6 +46,51 @@ const JITTER_MAX_MS  = 10000;
 if (!BRIDGE_SECRET || !ADMIN_KEY) {
   console.error('FATAL: BRIDGE_SECRET and ADMIN_KEY must both be set in .env. See README.');
   process.exit(1);
+}
+
+// ─── Resend support (Nov 12 2026 fix) ─────────────────────────────────────────
+// When a recipient's phone cannot decrypt a message (new linked device, changed
+// keys) it asks us to resend. Baileys can only do that if it can look the message
+// up again via getMessage(). Without this the customer sees "Waiting for this
+// message. This may take a while." forever. Kept in memory AND on disk so a
+// restart does not lose the last messages.
+const fs = require('fs');
+const STORE_FILE = process.env.SENT_STORE || './sent-store.json';
+const STORE_MAX  = 2000;
+const sentStore = new Map();
+try { for (const [k, v] of JSON.parse(fs.readFileSync(STORE_FILE, 'utf8'))) sentStore.set(k, v); } catch (_) {}
+let storeDirty = false;
+function remember(msg) {
+  if (!msg?.key?.id || !msg.message) return;
+  sentStore.set(msg.key.id, msg.message);
+  while (sentStore.size > STORE_MAX) sentStore.delete(sentStore.keys().next().value);
+  storeDirty = true;
+}
+setInterval(() => {
+  if (!storeDirty) return;
+  storeDirty = false;
+  fs.writeFile(STORE_FILE, JSON.stringify([...sentStore]), () => {});
+}, 10000);
+// Minimal cache Baileys uses to count resend attempts per message.
+const retryMap = new Map();
+const msgRetryCounterCache = {
+  get: k => retryMap.get(k), set: (k, v) => { retryMap.set(k, v); return true; },
+  del: k => retryMap.delete(k), flushAll: () => retryMap.clear(),
+};
+
+// ─── Reply-to address (Nov 12 2026 fix) ──────────────────────────────────────
+// WhatsApp now moves 1:1 chats to hidden "LID" addresses (<id>@lid). Once a
+// customer has written to us, their chat lives on that address; sending to their
+// phone-number address afterwards lands in a different session and shows
+// "Waiting for this message" or never arrives. So we remember the address each
+// customer last wrote from and always reply there.
+const LID_FILE = process.env.LID_MAP || './lid-map.json';
+const lidMap = new Map();
+try { for (const [k, v] of JSON.parse(fs.readFileSync(LID_FILE, 'utf8'))) lidMap.set(k, v); } catch (_) {}
+function rememberLid(phone, jid) {
+  if (!phone || !jid || !jid.endsWith('@lid') || lidMap.get(phone) === jid) return;
+  lidMap.set(phone, jid);
+  fs.writeFile(LID_FILE, JSON.stringify([...lidMap]), () => {});
 }
 
 let sock = null;
@@ -106,7 +155,8 @@ async function drain() {
     const job = queue.shift();
     try {
       await sleep(job.prio === 0 ? fastJitter() : jitter());
-      await sock.sendMessage(job.jid, { text: job.text });
+      const sentMsg = await sock.sendMessage(job.jid, { text: job.text });
+      remember(sentMsg);
       stats.sent++; stats.lastSent = { ref: job.ref, at: new Date().toISOString() };
       console.log(`[sent] ${job.ref || ''} → ${job.jid}`);
     } catch (e) {
@@ -129,6 +179,8 @@ async function connect() {
     logger: pino({ level: 'silent' }),
     markOnlineOnConnect: false,   // don't steal "online" from the team's phone
     syncFullHistory: false,
+    msgRetryCounterCache,
+    getMessage: async (key) => sentStore.get(key.id),   // answers resend requests
   });
 
   sock.ev.on('creds.update', saveCreds);
@@ -146,8 +198,17 @@ async function connect() {
       connected = false;
       const code = lastDisconnect?.error?.output?.statusCode;
       const loggedOut = code === DisconnectReason.loggedOut;
-      console.log(`[wa] disconnected (${code}) — ${loggedOut ? 'LOGGED OUT: delete auth folder and re-scan' : 'reconnecting in 5s'}`);
-      if (!loggedOut) setTimeout(connect, 5000);
+      currentQR = null;   // never show a stale QR: a dead code can't be scanned
+      console.log(`[wa] disconnected (${code}) — ${loggedOut ? 'LOGGED OUT: clearing session, fresh QR in 3s' : 'reconnecting in 5s'}`);
+      if (loggedOut) {
+        // Nov 2026 fix: before, a logout stopped the bridge for good and the /qr page kept
+        // showing the last (dead) code, so re-scanning could never work. Now we wipe the
+        // old session and start a fresh pairing automatically.
+        try { require('fs').rmSync(AUTH_DIR, { recursive: true, force: true }); } catch (_) {}
+        setTimeout(connect, 3000);
+      } else {
+        setTimeout(connect, 5000);
+      }
     }
   });
 
@@ -194,6 +255,7 @@ async function connect() {
           continue;
         }
 
+        rememberLid(from, jid);
         stats.lastInbound = { from, at: new Date().toISOString() };
         await fetch(WORKER_INBOUND, {
           method: 'POST',
@@ -287,9 +349,14 @@ app.post('/send', (req, res, next) => {
   // is a ban signal — and the "not on WhatsApp" answer is exactly what tells the
   // Worker to flag the order for a phone call instead.
   try {
-    const [found] = await sock.onWhatsApp(num);
-    if (!found?.exists) return res.json({ ok: true, sent: false, reason: 'not_on_whatsapp' });
-    const job = { jid: found.jid, text, ref, kind: kind === 'mktg' ? 'mktg' : 'txn', prio: Number(prio) || 0 };
+    const lid = lidMap.get(num);   // they've written to us → reply where they wrote from
+    let target = lid;
+    if (!target) {
+      const [found] = await sock.onWhatsApp(num);
+      if (!found?.exists) return res.json({ ok: true, sent: false, reason: 'not_on_whatsapp' });
+      target = found.jid;
+    }
+    const job = { jid: target, text, ref, kind: kind === 'mktg' ? 'mktg' : 'txn', prio: Number(prio) || 0 };
     // Priority 0 (confirm/cancel asks and replies in a live conversation) goes
     // to the FRONT — it must not sit behind a batch of delivery notices.
     if (job.prio === 0) queue.unshift(job); else queue.push(job);
@@ -301,4 +368,4 @@ app.post('/send', (req, res, next) => {
 });
 
 app.listen(PORT, () => console.log(`[http] bridge listening on :${PORT}`));
-connect().catch(e => { console.error('FATAL', e); process.exit(1); });
+loadBaileys().then(connect).catch(e => { console.error('FATAL', e); process.exit(1); });

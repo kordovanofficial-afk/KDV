@@ -9,6 +9,7 @@
  *   GOOGLE_SA_PRIVATE_KEY  — the "private_key" value from the service-account JSON (paste as-is; \n handled)
  *   MCP_SECRET             — a random hard-to-guess string; becomes part of the connector URL
  *   GSC_SITE               — default property, e.g. "sc-domain:kordovanleather.com"
+ *   GA4_PROPERTY_ID        — (optional, v1.1) GA4 numeric property id, e.g. 422976817
  *
  * Connector URL to add in claude.ai:  https://<worker-subdomain>.workers.dev/mcp/<MCP_SECRET>
  */
@@ -16,7 +17,8 @@
 const GOOGLE_TOKEN_URL = "https://oauth2.googleapis.com/token";
 const GSC_BASE = "https://searchconsole.googleapis.com/webmasters/v3";
 const GSC_INSPECT = "https://searchconsole.googleapis.com/v1/urlInspection/index:inspect";
-const SCOPE = "https://www.googleapis.com/auth/webmasters.readonly";
+const SCOPE = "https://www.googleapis.com/auth/webmasters.readonly https://www.googleapis.com/auth/analytics.readonly";
+const GA_BASE = "https://analyticsdata.googleapis.com/v1beta";
 const PROTOCOL_VERSION = "2024-11-05";
 
 let _token = { value: null, exp: 0 }; // in-isolate cache
@@ -146,6 +148,35 @@ const TOOLS = [
     },
   },
   {
+    name: "ga4_report",
+    description:
+      "Google Analytics 4 report (read-only). Pick dimensions (e.g. sessionDefaultChannelGroup, sessionSourceMedium, landingPage, deviceCategory, date, city) and metrics (e.g. sessions, totalUsers, addToCarts, checkouts, transactions, purchaseRevenue, engagementRate, bounceRate). Default: last 28 days.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        startDate: { type: "string", description: "YYYY-MM-DD or NdaysAgo (default 28daysAgo)" },
+        endDate: { type: "string", description: "YYYY-MM-DD, yesterday or today (default yesterday)" },
+        dimensions: { type: "array", items: { type: "string" }, description: 'e.g. ["sessionDefaultChannelGroup"]' },
+        metrics: { type: "array", items: { type: "string" }, description: 'e.g. ["sessions","transactions","purchaseRevenue"]' },
+        limit: { type: "number", description: "max rows (default 25)" },
+        orderByMetric: { type: "string", description: "metric to sort descending (default first metric)" },
+        propertyId: { type: "string", description: "override default GA4 property id" },
+      },
+    },
+  },
+  {
+    name: "ga4_realtime",
+    description: "Google Analytics 4 realtime report (last 30 minutes): active users by country, device or page.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        dimensions: { type: "array", items: { type: "string" }, description: 'e.g. ["country"], ["unifiedScreenName"]' },
+        metrics: { type: "array", items: { type: "string" }, description: 'default ["activeUsers"]' },
+        propertyId: { type: "string" },
+      },
+    },
+  },
+  {
     name: "gsc_debug",
     description: "Diagnostics: shows the identity/env the Worker is actually using (never reveals secret material) and live-tests the Google token exchange.",
     inputSchema: { type: "object", properties: {} },
@@ -185,6 +216,7 @@ async function debugInfo(env) {
     key_starts_with_begin: key.trimStart().startsWith("-----BEGIN"),
     key_ends_with_end: key.trimEnd().endsWith("-----"),
     gsc_site: env.GSC_SITE || "(unset)",
+    ga4_property_id: env.GA4_PROPERTY_ID || "(unset)",
     token_test: tokenTest,
   };
 }
@@ -194,6 +226,26 @@ async function runTool(env, name, args) {
   const site = args.siteUrl || env.GSC_SITE;
   if (name === "gsc_debug") {
     return await debugInfo(env);
+  }
+  if (name === "ga4_report" || name === "ga4_realtime") {
+    const pid = args.propertyId || env.GA4_PROPERTY_ID;
+    if (!pid) throw new Error("GA4_PROPERTY_ID is not set");
+    const dims = (args.dimensions || []).map((d) => ({ name: d }));
+    if (name === "ga4_realtime") {
+      const m = (args.metrics && args.metrics.length ? args.metrics : ["activeUsers"]).map((x) => ({ name: x }));
+      return await gscFetch(env, `${GA_BASE}/properties/${pid}:runRealtimeReport`, {
+        method: "POST", body: JSON.stringify({ dimensions: dims, metrics: m }),
+      });
+    }
+    const metricNames = args.metrics && args.metrics.length ? args.metrics : ["sessions"];
+    const body = {
+      dateRanges: [{ startDate: args.startDate || "28daysAgo", endDate: args.endDate || "yesterday" }],
+      dimensions: dims,
+      metrics: metricNames.map((x) => ({ name: x })),
+      limit: args.limit || 25,
+      orderBys: [{ metric: { metricName: args.orderByMetric || metricNames[0] }, desc: true }],
+    };
+    return await gscFetch(env, `${GA_BASE}/properties/${pid}:runReport`, { method: "POST", body: JSON.stringify(body) });
   }
   if (name === "gsc_list_sites") {
     return await gscFetch(env, `${GSC_BASE}/sites`);
@@ -241,7 +293,7 @@ async function handleRpc(env, msg) {
     return rpcResult(id, {
       protocolVersion: (params && params.protocolVersion) || PROTOCOL_VERSION,
       capabilities: { tools: {} },
-      serverInfo: { name: "kordovan-gsc", version: "1.0.0" },
+      serverInfo: { name: "kordovan-gsc", version: "1.1.0-ga4" },
     });
   }
   if (method === "notifications/initialized" || method === "notifications/cancelled") {
