@@ -859,6 +859,21 @@
 .kv-pc__sw i{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.15);display:block;}
 .kv-pc__sw span{font-size:11px;color:var(--stone);margin-left:2px;}
 .kv-pc--out .kv-pc__m img{opacity:.55;}
+/* Dec 6 premium card pass: name + small descriptor, quieter frame, lighter button, whole-rupee price */
+.kv-pc__m{border:0;border-radius:12px;background:linear-gradient(180deg,#F3ECE1,#EADFCF);}
+.kv-pc__n{display:block;margin-top:16px;}
+.kv-pc__nm{display:block;font-family:var(--kv-heading);font-size:19px;font-weight:500;line-height:1.2;color:var(--ink);letter-spacing:-.005em;}
+.kv-pc__sb{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:5px;font-family:var(--kv-body);font-size:10.5px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;line-height:1.5;color:var(--stone);}
+.kv-pc__meta{margin-top:9px;}
+.kv-pc__p{color:var(--ink);font-weight:600;font-size:15px;}
+.kv-pc__p .was{font-weight:400;}
+@media(max-width:560px){
+  .kv-pc__m>a,.kv-pc__m img,.kv-pc__ph{border-radius:12px;}
+  .kv-pc__quick,.kv-pc__choose{background:transparent;color:var(--ink);border:1px solid var(--walnut);font-size:10.5px;letter-spacing:.12em;padding:10px;border-radius:99px;bottom:-44px;}
+  .kv-pc__quick:hover,.kv-pc__choose:hover,.kv-pc__quick:active,.kv-pc__choose:active{background:var(--ink);color:var(--canvas);}
+  .kv-pc__m{margin-bottom:46px;}
+  .kv-pc__nm{font-size:17px;}
+}
 
 .kv-coll__more{text-align:center;padding:24px 0 90px;}
 .kv-coll__more .pct{font-size:12px;color:var(--stone);margin-bottom:16px;}

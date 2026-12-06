@@ -64,9 +64,14 @@
     {%- endif -%}
   </div>
 
-  <a href="{{ product.url }}" class="kv-pc__n">{{ product.title | truncate: 46 }}</a>
+  {%- comment -%} Dec 6: "Name | descriptor" titles split into a short name + small descriptor (no more mid-word "..." cuts). {%- endcomment -%}
+  {%- assign kv_tp = product.title | split: ' | ' -%}
+  <a href="{{ product.url }}" class="kv-pc__n">
+    {%- if kv_tp.size > 1 -%}<span class="kv-pc__nm">{{ kv_tp[0] }}</span><span class="kv-pc__sb">{{ product.title | remove_first: kv_tp[0] | remove_first: ' | ' }}</span>
+    {%- else -%}<span class="kv-pc__nm">{{ product.title | truncate: 60 }}</span>{%- endif -%}
+  </a>
   <div class="kv-pc__meta">
-    <span class="kv-pc__p">{{ v.price | money }}{% if on_sale %}<span class="was">{{ v.compare_at_price | money }}</span>{% endif %}</span>
+    <span class="kv-pc__p">{{ v.price | money_without_trailing_zeros }}{% if on_sale %}<span class="was">{{ v.compare_at_price | money_without_trailing_zeros }}</span>{% endif %}</span>
     {%- if product.metafields.reviews.rating != blank -%}<span class="stars">★★★★★</span>{%- endif -%}
   </div>
 
