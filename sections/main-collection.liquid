@@ -25,7 +25,7 @@
 <div class="kv-coll">
 
   <!-- HERO (compact, no big banner) -->
-  <div class="kv-wrap kv-coll__hero">
+  <div class="kv-wrap kv-coll__hero{% if collection.handle contains 'jacket' and current_tags == blank %} kv-coll__hero--img{% endif %}">
     <div class="kv-coll__crumb"><a href="{{ routes.root_url }}">Home</a> / <a href="{{ collection.url }}">{{ collection.title }}</a>{%- if current_tags -%} / {{ tag_label }}{%- endif -%}</div>
     <div class="kv-coll__hrow">
       <div>
