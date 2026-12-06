@@ -119,3 +119,8 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - Dec 5 so far: 2 orders (Rs 1,999 ig link-in-bio, Rs 3,450 h1_comparison), both COD pending.
 - No pause (nothing over its kill line), no budget move (72h lock to Dec 6; spend, not budget, is the constraint). Total unchanged; cap Rs 10,000/day not approached.
 - Next step (horizontal): Dec 6 dud read on #2-#7, then move idle Prospecting Dec 640/day to the first set with a verified Shopify order.
+
+## Dec 6 (Founder): lock cut 72h -> 48h; 5 ads paused on weak ATC/IC/CTR/CPC
+Paused (ad ids): 120256111332320428 rtw_gloves_chaidhaba (Rs 2,264, 1 sale, ROAS 0.97) | 120256327312000428 warm_clifford_objection (Rs 1,934, 0 sales) | 120256362840300428 tof_vault_colourpick (Rs 1,579, 0 ATC) | 120256397837030428 st_belt_tenyears (Rs 908, 0 ATC, CTR 1.16%) | 120256377921790428 test_gloves_split_solo (Rs 1,748, CTR 1.09%, 0 sales). Revert = activate.
+Watch (48h clock): st_gloves_gift_v1, st_mocha_twowallets_v1, st_vault_digging_v1, vault_stopdigging_solo_v1.
+Competitor scan (Ad Library, PK, Dec 6): titles only; they lean on discounts, free shipping, star ratings.
