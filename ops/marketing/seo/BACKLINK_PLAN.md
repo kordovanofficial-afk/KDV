@@ -17,3 +17,5 @@ Quora, Reddit (r/pakistan, r/malefashionadvice style threads), Facebook groups: 
 
 ## 5. Weekly cadence
 Ideation task adds each new article's link angle here. Monday scorecard counts new referring domains (GSC Links report, manual export by Founder monthly). Target: 5 new quality referring domains per month, then raise.
+
+- Dec 6: 'Pakistan Leather Jacket Price Bands 2026' (live Kordovan prices + method note). Pitch to Pakistani fashion/finance bloggers and Reddit r/pakistan style threads; human outreach only, Founder approves.
