@@ -32,3 +32,4 @@ File: snippets/pdp-main.liquid only (+ id="size-guide" on the size guide section
 - assets/home.css (max-width:560px): "Choose Options"/"Quick Add" sits BELOW the photo (was covering the jacket). Desktop hover overlay unchanged.
 - sections/main-collection.liquid: intro = first two sentences (was truncatewords:40, cut mid-sentence). Jackets MTO sentence now only in the 3 trust boxes below.
 - Before-value = previous commit of each file. Read-back done on live mobile view. Revert if CVR on collection pages drops.
+- Dec 6 (later) LIVE b060459: jackets collection on phones = products first. Intro 1 sentence (rest hidden <=560px), breadcrumb/eyebrow hidden, MTO 3 boxes -> one slim line "Cut to your size after you order - about 3 weeks to your door" that opens to the same 3 explanations (reason kept). Desktop unchanged. First jacket now ~360px from top (was ~800+). Revert = previous commit of the two files. Read CVR/ATC on collection page in GA4 by Dec 13.
