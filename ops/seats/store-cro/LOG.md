@@ -23,3 +23,6 @@ Needs: Founder deploy yes (one deploy), CQRO check.
 - Before/after files: `ops/marketing/seo/jackets_bench_sweep_2026-12-04/before.json` and `after.json`.
 - Read-back: 4 products (rebel, maverick, durham, shadow-rider) read from Shopify show the new text; live Maverick PDP has 0 matches for "bench is full". Shopify text search still lists 14 handles for the phrase = stale search index, not content (direct reads are clean).
 - Revert: write `before.json` descriptionHtml back via productUpdate.
+
+## 2026-12-06 Jacket PDP size-confidence block LIVE (Founder yes Dec 6; kordovan commit 498e382)
+File: snippets/pdp-main.liquid only (+ id="size-guide" on the size guide section). Before-value: ops/seats/store-cro/before/pdp-main.liquid.before_2026-12-06_size-block. Live read-back OK on The Iconic PDP (block + anchor present); gloves PDP unchanged. Watch: jacket add-to-cart rate and jackets checkouts vs baseline (26 checkouts / 1 order Nov 28-Dec 5). Re-read Dec 13; revert (restore before file, push kordovan) if add-to-cart or conversion is worse.
