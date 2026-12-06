@@ -43,7 +43,7 @@ sh("ffmpeg","-loglevel","error","-y","-framerate","30","-i",os.path.join(out,"fr
 sh("ffmpeg","-loglevel","error","-y","-i",v9,"-vf","crop=1080:1350:0:285","-c:v","libx264","-pix_fmt","yuv420p","-crf","19","-c:a","copy","-movflags","+faststart",v4)
 shutil.rmtree(os.path.join(out,"frames"))
 for f in os.listdir(out):
-    if f.startswith(("n_","v_")) or f=="audio.wav":os.remove(os.path.join(out,f))
+    if f.startswith("v_") or f=="audio.wav":os.remove(os.path.join(out,f))
 # captions
 u=spec["article_url"]; ig=spec["caption"]
 credit='Music: "Perspective (Lofi Hip Hop)" by Sappheiros, via Wikimedia Commons, CC BY 3.0.'
