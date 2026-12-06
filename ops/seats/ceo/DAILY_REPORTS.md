@@ -13,3 +13,9 @@
 - Changes made to Meta: NONE (72h lock on the new sets; total committed ~Rs 8,500/day of the Rs 10,000 cap).
 - Store/content: jacket size guide published and linked from the jackets collection + top-10 brands article (both read back live); jackets CRO teardown filed; Tahir unfulfilled-orders file made (11 orders).
 - Tomorrow Dec 6: day-2 dud check on tests #2-#7; move idle Prospecting Dec Rs 640/day to the best test set (likely gloves feel or vault digging) once locks allow; RT-W chaidhaba review. Dec 8: jackets test read.
+
+## 2026-12-06 wrap-up
+- st_gloves_feel_v1 ad set 120256397789580428: Rs500 -> Rs600/day (5 purchases / Rs21,750 on Rs1,193 spend; 48h lock expired). Read back live: 600. Next change not before Dec 8.
+- KDV | TOF | Prospecting Dec 120256055941820428: Rs640 -> Rs500/day (idle; Meta min is Rs494.17, so 400 was rejected). Read back live: 500.
+- Net -Rs40/day, total about Rs9,710/day, under the Rs10,000 cap. Comparison held at Rs860. 4 new ads read at 48h (~Dec 8 evening).
+- Also: full branded order-confirmation email drafted at ops/marketing/site/ORDER_CONFIRMATION_EMAIL_FULL_2026-12-06.html (Founder pastes into Shopify notifications after preview test).

@@ -1,0 +1,213 @@
+{% comment %} KORDOVAN order confirmation. Paste over the ENTIRE existing template (Settings > Notifications > Order confirmation > Edit code). Subject line is set separately. {% endcomment %}
+{% assign has_mto = false %}
+{% for line in subtotal_line_items %}
+  {% assign ptype = line.product.type | downcase %}
+  {% if line.product.metafields.custom.made_to_order.value == true or ptype contains 'jacket' or ptype contains 'shoe' or ptype contains 'footwear' or ptype contains 'boot' or ptype contains 'loafer' %}
+    {% assign has_mto = true %}
+  {% endif %}
+{% endfor %}
+{% assign paid_online = false %}
+{% for transaction in transactions %}
+  {% if transaction.status == "success" and transaction.kind != "authorization" and transaction.kind != "void" and transaction.kind != "refund" %}
+    {% assign paid_online = true %}
+  {% endif %}
+{% endfor %}
+{% capture email_title %}Order confirmed. Thank you, {{ customer.first_name | default: 'friend' }}.{% endcapture %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>{{ email_title }}</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body{margin:0;padding:0;background:#F7F2EA;-webkit-text-size-adjust:100%}
+  table{border-collapse:collapse}
+  img{border:0;max-width:100%;height:auto}
+  .wrap{width:100%;background:#F7F2EA}
+  .card{width:100%;max-width:600px;margin:0 auto;background:#FFFFFF}
+  .serif{font-family:Georgia,'Times New Roman',serif;color:#241C16}
+  .sans{font-family:Helvetica,Arial,sans-serif;color:#241C16}
+  .eyebrow{font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#A0623A}
+  .btn{display:inline-block;background:#241C16;color:#F7F2EA !important;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:15px 30px}
+  a{color:#A0623A}
+  .rule{border-top:1px solid #E6DCCB;font-size:0;line-height:0;height:1px}
+  @media (max-width:520px){.pad{padding-left:22px !important;padding-right:22px !important}.h1{font-size:26px !important}}
+</style>
+</head>
+<body>
+<table class="wrap" role="presentation" width="100%"><tr><td align="center" style="padding:24px 12px">
+<table class="card" role="presentation" width="600">
+
+  <!-- Brand bar -->
+  <tr><td align="center" style="background:#241C16;padding:26px 20px">
+    {% if shop.email_logo_url %}
+      <img src="{{ shop.email_logo_url }}" alt="{{ shop.name }}" width="{{ shop.email_logo_width | default: 150 }}">
+    {% else %}
+      <div class="serif" style="font-size:24px;letter-spacing:.38em;color:#F7F2EA;text-transform:uppercase">{{ shop.name }}</div>
+    {% endif %}
+    <div class="sans" style="font-size:10px;letter-spacing:.3em;color:#C9B79C;margin-top:8px;text-transform:uppercase">Handcrafted leather. Made in Pakistan.</div>
+  </td></tr>
+
+  <!-- Greeting -->
+  <tr><td class="pad" style="padding:40px 40px 8px 40px" align="center">
+    <div class="eyebrow">Order {{ order_name }}</div>
+    <h1 class="serif h1" style="font-size:32px;line-height:1.2;font-weight:normal;margin:14px 0 14px 0">Thank you, {{ customer.first_name | default: 'friend' }}.<br>Your order is in.</h1>
+    <p class="sans" style="font-size:15px;line-height:1.7;margin:0;color:#4A3D33">
+      {% if requires_shipping %}
+        {% case delivery_method %}
+          {% when 'pick-up' %}We will email you the moment your order is ready for pickup.
+          {% when 'local' %}We are getting your order ready for delivery.
+          {% else %}We have received your order and our team is checking every detail before it leaves for you. We will message you as soon as it is on its way.
+        {% endcase %}
+      {% else %}
+        We have received your order. Everything you need is below.
+      {% endif %}
+    </p>
+  </td></tr>
+
+  <!-- What happens next -->
+  {% if requires_shipping and delivery_method != 'pick-up' and delivery_method != 'local' %}
+  <tr><td class="pad" style="padding:24px 40px 8px 40px">
+    <table role="presentation" width="100%" style="background:#F7F2EA"><tr><td style="padding:22px 24px">
+      <div class="eyebrow" style="margin-bottom:12px">What happens next</div>
+      <table role="presentation" width="100%" class="sans" style="font-size:14px;line-height:1.6;color:#4A3D33">
+        <tr><td valign="top" width="26" style="color:#A0623A;font-weight:bold">1</td><td style="padding-bottom:8px">We confirm and prepare your order.</td></tr>
+        <tr><td valign="top" style="color:#A0623A;font-weight:bold">2</td><td style="padding-bottom:8px">You get a message with tracking when it ships.</td></tr>
+        <tr><td valign="top" style="color:#A0623A;font-weight:bold">3</td><td>It reaches your door. Main cities usually in about 3 working days, other areas in 7 to 10 working days.</td></tr>
+      </table>
+    </td></tr></table>
+  </td></tr>
+  {% endif %}
+
+  <!-- Made to order note (only if cart has a made-to-order item) -->
+  {% if has_mto %}
+  <tr><td class="pad" style="padding:16px 40px 8px 40px">
+    <table role="presentation" width="100%" style="border:1px solid #A0623A"><tr><td style="padding:22px 24px">
+      <div class="eyebrow" style="margin-bottom:10px">Made to your size</div>
+      <p class="serif" style="font-size:17px;line-height:1.5;margin:0 0 10px 0">Your jacket or footwear is cut and crafted after you order, so it fits you and no one else.</p>
+      <p class="sans" style="font-size:14px;line-height:1.7;margin:0;color:#4A3D33">That is why it takes about 3 weeks to reach your door. Good leather is not rushed. Items in your order that are in stock may arrive sooner. We will message you with updates along the way, and you can reply to this email anytime with your sizing questions.</p>
+    </td></tr></table>
+  </td></tr>
+  {% endif %}
+
+  <!-- Cash on delivery note -->
+  {% if paid_online == false and requires_shipping %}
+  <tr><td class="pad" style="padding:16px 40px 8px 40px">
+    <p class="sans" style="font-size:14px;line-height:1.7;margin:0;color:#4A3D33;background:#F7F2EA;padding:16px 20px"><strong>Paying on delivery?</strong> Please keep the exact amount ready for the rider. Our team may call or message you on WhatsApp to confirm your address before dispatch.</p>
+  </td></tr>
+  {% endif %}
+
+  {% if delivery_instructions != blank %}
+  <tr><td class="pad" style="padding:8px 40px 0 40px"><p class="sans" style="font-size:14px;margin:0"><strong>Delivery note:</strong> {{ delivery_instructions }}</p></td></tr>
+  {% endif %}
+
+  <!-- Button -->
+  <tr><td align="center" style="padding:30px 40px 10px 40px">
+    {% if order_status_url %}
+      <a href="{{ order_status_url }}" class="btn">View your order</a>
+      <div class="sans" style="font-size:13px;margin-top:16px"><a href="{{ shop.url }}">or keep browsing</a></div>
+    {% else %}
+      <a href="{{ shop.url }}" class="btn">Visit the store</a>
+    {% endif %}
+  </td></tr>
+
+  <tr><td class="pad" style="padding:26px 40px 0 40px"><div class="rule">&nbsp;</div></td></tr>
+
+  <!-- Gift cards -->
+  {% assign gift_card_line_item = line_items | where: "gift_card" %}
+  {% if gift_card_line_item.first %}
+  <tr><td class="pad" style="padding:20px 40px 0 40px"><p class="sans" style="font-size:14px;margin:0">You will receive separate emails for any gift cards.</p></td></tr>
+  {% endif %}
+
+  <!-- Order summary -->
+  <tr><td class="pad" style="padding:26px 40px 6px 40px"><div class="eyebrow">Your order</div></td></tr>
+  <tr><td class="pad" style="padding:6px 40px 0 40px">
+    <table role="presentation" width="100%">
+    {% for line in subtotal_line_items %}
+      <tr><td style="padding:14px 0;border-bottom:1px solid #EFE7D9">
+        <table role="presentation" width="100%"><tr>
+          <td width="76" valign="top">{% if line.image %}<img src="{{ line | img_url: '160x160', crop: 'center' }}" width="64" height="64" alt="" style="display:block">{% endif %}</td>
+          <td valign="top" class="sans" style="font-size:14px;line-height:1.5">
+            <div class="serif" style="font-size:16px">{{ line.product.title | default: line.title }}</div>
+            {% if line.variant.title != 'Default Title' %}<div style="color:#7A6B5C">{{ line.variant.title }}</div>{% endif %}
+            <div style="color:#7A6B5C">Qty {{ line.quantity }}</div>
+            {% if line.refunded_quantity > 0 %}<div style="color:#A0623A">Refunded</div>{% endif %}
+            {% for discount_allocation in line.discount_allocations %}
+              {% if discount_allocation.discount_application.target_selection != 'all' %}
+                <div style="color:#A0623A;font-size:12px">{{ discount_allocation.discount_application.title | upcase }} (-{{ discount_allocation.amount | money }})</div>
+              {% endif %}
+            {% endfor %}
+          </td>
+          <td valign="top" align="right" class="sans" style="font-size:14px;white-space:nowrap">
+            {% if line.original_line_price != line.final_line_price %}<del style="color:#9A8C7C">{{ line.original_line_price | money }}</del><br>{% endif %}
+            {% if line.final_line_price > 0 %}{{ line.final_line_price | money }}{% else %}Free{% endif %}
+          </td>
+        </tr></table>
+      </td></tr>
+    {% endfor %}
+    </table>
+  </td></tr>
+
+  <!-- Totals -->
+  <tr><td class="pad" style="padding:14px 40px 0 40px">
+    <table role="presentation" width="100%" class="sans" style="font-size:14px;line-height:2">
+      {% for discount_application in discount_applications %}
+        {% if discount_application.target_selection == 'all' %}
+        <tr><td>Discount{% if discount_application.title %} ({{ discount_application.title | upcase }}){% endif %}</td><td align="right">-{{ discount_application.total_allocated_amount | money }}</td></tr>
+        {% endif %}
+      {% endfor %}
+      <tr><td>Subtotal</td><td align="right">{{ subtotal_price | money }}</td></tr>
+      <tr><td>{% if delivery_method == 'pick-up' %}Pickup{% else %}Delivery{% endif %}</td><td align="right">{% if shipping_price > 0 %}{{ shipping_price | money }}{% else %}Free{% endif %}</td></tr>
+      {% if tax_price > 0 %}<tr><td>Taxes</td><td align="right">{{ tax_price | money }}</td></tr>{% endif %}
+      {% if total_tip and total_tip > 0 %}<tr><td>Tip</td><td align="right">{{ total_tip | money }}</td></tr>{% endif %}
+      <tr><td colspan="2" class="rule">&nbsp;</td></tr>
+      <tr><td class="serif" style="font-size:18px">Total</td><td align="right" class="serif" style="font-size:18px">{{ total_price | money_with_currency }}</td></tr>
+    </table>
+    {% if total_discounts > 0 %}<p class="sans" style="font-size:13px;color:#A0623A;margin:8px 0 0 0">You saved {{ total_discounts | money }}</p>{% endif %}
+  </td></tr>
+
+  <!-- Customer info -->
+  <tr><td class="pad" style="padding:30px 40px 0 40px"><div class="rule">&nbsp;</div></td></tr>
+  <tr><td class="pad" style="padding:22px 40px 0 40px">
+    <table role="presentation" width="100%"><tr>
+      {% if requires_shipping and shipping_address %}
+      <td valign="top" width="50%" class="sans" style="font-size:14px;line-height:1.6;padding-right:12px">
+        <div class="eyebrow" style="margin-bottom:8px">Delivering to</div>
+        {{ shipping_address | format_address }}
+        {% if shipping_method.title %}<div style="color:#7A6B5C;margin-top:6px">{{ shipping_method.title }}</div>{% endif %}
+      </td>
+      {% endif %}
+      <td valign="top" width="50%" class="sans" style="font-size:14px;line-height:1.6">
+        <div class="eyebrow" style="margin-bottom:8px">Payment</div>
+        {% if paid_online %}
+          {% for transaction in transactions %}
+            {% if transaction.status == "success" and transaction.kind != "authorization" and transaction.kind != "void" and transaction.kind != "refund" %}
+              <div>{% if transaction.payment_details.credit_card_company %}{{ transaction.payment_details.credit_card_company }} ending {{ transaction.payment_details.credit_card_last_four_digits }}{% else %}{{ transaction.gateway_display_name }}{% endif %}</div>
+            {% endif %}
+          {% endfor %}
+        {% else %}
+          <div>Cash on delivery</div>
+        {% endif %}
+        {% if billing_address %}<div style="color:#7A6B5C;margin-top:6px">Billing: {{ billing_address.name }}</div>{% endif %}
+      </td>
+    </tr></table>
+  </td></tr>
+
+  <!-- Promise strip -->
+  <tr><td class="pad" style="padding:34px 40px 10px 40px" align="center">
+    <div class="serif" style="font-size:18px;line-height:1.5;font-style:italic;color:#241C16">Real leather. Handcrafted in Pakistan. Built to be worn for years.</div>
+  </td></tr>
+
+  <!-- Support -->
+  <tr><td class="pad" style="padding:10px 40px 36px 40px" align="center">
+    <p class="sans" style="font-size:13px;line-height:1.7;color:#7A6B5C;margin:0">Questions about sizing, delivery or your order? Just reply to this email{% if shop.email %} or write to <a href="mailto:{{ shop.email }}">{{ shop.email }}</a>{% endif %}. A real person will answer.</p>
+  </td></tr>
+
+  <tr><td align="center" style="background:#241C16;padding:20px">
+    <div class="sans" style="font-size:11px;letter-spacing:.2em;color:#C9B79C;text-transform:uppercase">{{ shop.name }} &middot; <a href="{{ shop.url }}" style="color:#C9B79C">{{ shop.domain }}</a></div>
+  </td></tr>
+
+</table>
+</td></tr></table>
+</body>
+</html>

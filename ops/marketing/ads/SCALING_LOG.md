@@ -135,3 +135,6 @@ Campaign KDV | TOF | Prospecting 120256055924930428. All ACTIVE, status PENDING_
 | st_gloves_coldmorning_v1 | 120256431193090428 | same | 1643751387438111 | 108b2159d368ffd51f12cdd87f3d7684 | st_gloves_coldmorning_v1 |
 Budget read-back: +Rs 1,250/day. Sum of active ad-set budgets seen (7,460) + campaign-level (BOF 640, TOF-W 400) + new 1,250 = ~Rs 9,750/day, under the Rs 10,000 cap. Little headroom: no new spend without a pause.
 Judge at 48h (Dec 8 ~evening): ATC, IC, CTR, CPC; sales at ~Rs 1,500-2,000 gloves / Rs 4,000 jacket. Revert = pause ads.
+
+### Dec 6 evening
+gloves_feel_v1 500 -> 600 (read back 600). Prospecting Dec 640 -> 500 (read back 500; 400 rejected, below Meta minimum). Total about Rs9,710/day. 48h lock from now.
