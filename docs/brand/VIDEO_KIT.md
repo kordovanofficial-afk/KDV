@@ -1,0 +1,22 @@
+# KORDOVAN Video Kit (DRAFT v1, Dec 6 2026). Founder picked: Mid-Century Poster + Workshop Blueprint + Frontier Sign.
+Previews: ops/marketing/video/cartoon_styles_2026-12-06/index.html
+
+## Three styles, three jobs (every reel uses all three in this order)
+1. INTRO (0-1.5s) Frontier Sign: espresso 3A2A1D ground, painted sign swings in, "KORDOVAN", small line "Rugged luxury - made in Pakistan". Same every reel.
+2. BODY (about 15-22s) Workshop Blueprint: espresso 241C16 ground, faint cream grid, cream F7F2EA line drawing that draws itself, Cognac C98458 accent for labels/measurements. Used for size guides, how-to, how-it's-made, comparisons.
+3. PAYOFF + END CARD (3-4s) Mid-Century Poster: alabaster/sand ground, big Cognac A0623A sun circle, flat offset-shadow product (REAL product photo cut out, never a drawing), one italic Fraunces line, then "Read the guide: link in bio".
+Static posts/covers: Mid-Century Poster only.
+
+## Rules
+- Palette only: Alabaster F7F2EA, Espresso 241C16, Cognac A0623A (C98458 on dark), sand E9DCC3. Fraunces headlines, Inter small caps labels.
+- Line weight: blueprint 2px at 240-wide frame; poster outline 4px. Characters: simple, masculine, no faces beyond a profile; hands and tape measures preferred.
+- Product shown = real photo only. Cartoon = hands, tape, diagrams, backgrounds.
+- Formats: 9:16 and 4:5, all on-screen text inside both safe frames. 25-35s total.
+- Hard rules still apply: no Karachi, no coins, no policy words, no invented claims/numbers/reviews.
+- Every reel links to its article with UTM: utm_source=ig_reel|fb_reel&utm_campaign=<article-slug>. IG: link in bio + pinned comment; FB: link in caption.
+- Free tools only (HyperFrames/Remotion render, Kokoro voice).
+
+## STILL OPEN (Founder decisions)
+- Sound: allow synthesised voice (Kokoro) and licensed music/SFX? Current CLAUDE.md rule says no synthesised music/SFX. Do not change until Founder says.
+- Narration language: English, Roman Urdu on-screen, or both versions. Voice: calm male (default) or other.
+- Sound effects: real recorded/licensed only (leather creak, zip, tape click).
