@@ -19,3 +19,4 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 ## Sat 2026-12-05 (plan row 5): jackets collection CRO teardown written -> ops/marketing/seo/cro/jackets_collection_teardown.md. Main finding: 26 checkouts started across collection/Maverick/Shadow Rider, 1 order; the leak is at payment trust, not traffic. Number to watch: jackets collection add-to-cart rate (1.7% now, target >3%).
 
 ## Sat 2026-12-05 BLOG: published jacket size guide (jackets blog, article 600001380592). Number to watch: GSC clicks on the URL at 14 days; zero sizing queries today, so judge it by jacket add-to-cart from blog sessions.
+## Sun 2026-12-06 (plan row 6): jacket PDP size-confidence block mockup -> docs/mockups/pdp-jacket-size-confidence.html; queued in WEEKLY_APPROVALS.md for the Founder (theme change, nothing live). Number to watch: jacket add-to-cart rate.
