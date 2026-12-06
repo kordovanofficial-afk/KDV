@@ -32,7 +32,7 @@
         <span class="eyebrow">{% if current_tags %}{{ collection.title }}{% else %}The Collection{% endif %}</span>
         <h1>{% if current_tags %}{{ tag_label }}{% else %}{{ collection.title }}{% endif %}</h1>
         {%- if collection.description != blank -%}
-          {%- assign kv_d = collection.description | strip_html | strip_newlines -%}
+          {%- assign kv_d = collection.description | replace: '</p>', '</p> ' | strip_html | strip_newlines | strip -%}
           {%- assign kv_s = kv_d | split: '. ' -%}
           <p>{%- if kv_s.size > 2 -%}{{ kv_s[0] }}. {{ kv_s[1] }}.{%- else -%}{{ kv_d }}{%- endif -%}</p>
         {%- else -%}
