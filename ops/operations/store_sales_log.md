@@ -98,3 +98,4 @@ One entry per nightly run (23:30 PKT). Last-read timestamp at the bottom of each
 - No STORE SALES / NO SALES report from Tahir or Ahsan today; no Worker "Done:" seen. No stock subtractions applied.
 - Tahir 14:41Z sent gloves count (black M13 L7 XL14 S12; brown S9 M16 L15 XL18; women's dark red S1 M3 L4 XL6). Shopify brown gloves now S7 M-1 L1 XL2 2XL0, so these are stock ADDITIONS: NOT applied, waiting Founder yes (confirm variants first).
 - Replied to Tahir (window open): thanked, asked hats restock order status/ETA and daily STORE SALES. Queued Nov 26 items marked in PENDING_WHATSAPP.md.
+- 2026-12-06: Gloves stock set to Tahir's Dec 5 count after Founder yes; read back matches (details: gloves_stock_2026-12-06.md).
