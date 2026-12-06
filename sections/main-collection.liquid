@@ -34,7 +34,7 @@
         {%- if collection.description != blank -%}
           {%- assign kv_d = collection.description | replace: '</p>', '</p> ' | strip_html | strip_newlines | strip -%}
           {%- assign kv_s = kv_d | split: '. ' -%}
-          <p>{%- if kv_s.size > 2 -%}{{ kv_s[0] }}. {{ kv_s[1] }}.{%- else -%}{{ kv_d }}{%- endif -%}</p>
+          <p>{%- if kv_s.size > 2 -%}{{ kv_s[0] }}.<span class="kv-coll__more"> {{ kv_s[1] }}.</span>{%- else -%}{{ kv_d }}{%- endif -%}</p>
         {%- else -%}
           <p>Genuine leather, handcrafted in Pakistan to age beautifully and last a lifetime.</p>
         {%- endif -%}
@@ -45,7 +45,17 @@
 
   {%- comment -%} Dec 4 trust draft: jackets are made to order. Say how it works BEFORE the click. Facts match the PDP exactly. {%- endcomment -%}
   {%- if collection.handle contains 'jacket' and current_tags == blank -%}
-    <div class="kv-wrap"><div class="kv-coll__mto">
+    <div class="kv-wrap">
+    {%- comment -%} Dec 6: phones get ONE slim line (same facts, same reason) that opens to the 3 boxes; desktop keeps the 3 boxes. {%- endcomment -%}
+    <details class="kv-coll__mtom">
+      <summary><span><b>Cut to your size after you order</b> &middot; about 3 weeks to your door</span><i aria-hidden="true"></i></summary>
+      <div class="kv-coll__mtom__in">
+        <p><b>Cut for you, not pulled off a rack.</b> Every jacket is cut and stitched after you order, to your size.</p>
+        <p><b>About 3 weeks to your door.</b> Made by skilled leather artisans in Pakistan. Free delivery over PKR 5,500.</p>
+        <p><b>Paid online, and here is why.</b> Card or JazzCash, because each one is made for a single customer.</p>
+      </div>
+    </details>
+    <div class="kv-coll__mto">
       <div><b>Cut for you, not pulled off a rack</b>Every jacket is cut and stitched after you order, to your size.</div>
       <div><b>About 3 weeks to your door</b>Made by skilled leather artisans in Pakistan. Free delivery over PKR 5,500.</div>
       <div><b>Paid online, and here is why</b>Card or JazzCash, because each one is made for a single customer.</div>
