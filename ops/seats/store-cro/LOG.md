@@ -26,3 +26,9 @@ Needs: Founder deploy yes (one deploy), CQRO check.
 
 ## 2026-12-06 Jacket PDP size-confidence block LIVE (Founder yes Dec 6; kordovan commit 498e382)
 File: snippets/pdp-main.liquid only (+ id="size-guide" on the size guide section). Before-value: ops/seats/store-cro/before/pdp-main.liquid.before_2026-12-06_size-block. Live read-back OK on The Iconic PDP (block + anchor present); gloves PDP unchanged. Watch: jacket add-to-cart rate and jackets checkouts vs baseline (26 checkouts / 1 order Nov 28-Dec 5). Re-read Dec 13; revert (restore before file, push kordovan) if add-to-cart or conversion is worse.
+
+## Dec 6 2026: mobile collection fixes (Founder screenshot) - LIVE on kordovan (b9e5b6d, 18e8e3b, 10c3455)
+- assets/home.css: closed .cart-drawer box-shadow leaked a dark band on the right edge of every phone page. Shadow now only when .is-open.
+- assets/home.css (max-width:560px): "Choose Options"/"Quick Add" sits BELOW the photo (was covering the jacket). Desktop hover overlay unchanged.
+- sections/main-collection.liquid: intro = first two sentences (was truncatewords:40, cut mid-sentence). Jackets MTO sentence now only in the 3 trust boxes below.
+- Before-value = previous commit of each file. Read-back done on live mobile view. Revert if CVR on collection pages drops.
