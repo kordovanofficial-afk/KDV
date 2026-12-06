@@ -124,3 +124,14 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 Paused (ad ids): 120256111332320428 rtw_gloves_chaidhaba (Rs 2,264, 1 sale, ROAS 0.97) | 120256327312000428 warm_clifford_objection (Rs 1,934, 0 sales) | 120256362840300428 tof_vault_colourpick (Rs 1,579, 0 ATC) | 120256397837030428 st_belt_tenyears (Rs 908, 0 ATC, CTR 1.16%) | 120256377921790428 test_gloves_split_solo (Rs 1,748, CTR 1.09%, 0 sales). Revert = activate.
 Watch (48h clock): st_gloves_gift_v1, st_mocha_twowallets_v1, st_vault_digging_v1, vault_stopdigging_solo_v1.
 Competitor scan (Ad Library, PK, Dec 6): titles only; they lean on discounts, free shipping, star ratings.
+
+## Dec 6 2026 (later): 4 new ads PUSHED (Founder: "push all four")
+Campaign KDV | TOF | Prospecting 120256055924930428. All ACTIVE, status PENDING_REVIEW / IN_PROCESS at read-back. Drafts empty after publish.
+| Ad | Ad id | Ad set | Creative | Image hash | UTM content |
+|---|---|---|---|---|---|
+| st_jacket_size10s_v1 | 120256431192760428 | 120256429704280428 (Rs 500/day) | 1100527786358916 | 201075e7db19a4a9fcbcbe0de768802d | st_jacket_size10s_v1 |
+| st_gloves_notallleather_v1 | 120256431193000428 | 120256431188750428 "Gloves creative lane (Dec 6)" (Rs 750/day) | 1640196000462742 | 9aa308a24f33da8739d572058e90a5bf | st_gloves_notallleather_v1 |
+| st_gloves_feeltexture_v1 | 120256431193070428 | same | 1182586844456847 | 5655519d0badbce98b84c0f634607c7d | st_gloves_feeltexture_v1 |
+| st_gloves_coldmorning_v1 | 120256431193090428 | same | 1643751387438111 | 108b2159d368ffd51f12cdd87f3d7684 | st_gloves_coldmorning_v1 |
+Budget read-back: +Rs 1,250/day. Sum of active ad-set budgets seen (7,460) + campaign-level (BOF 640, TOF-W 400) + new 1,250 = ~Rs 9,750/day, under the Rs 10,000 cap. Little headroom: no new spend without a pause.
+Judge at 48h (Dec 8 ~evening): ATC, IC, CTR, CPC; sales at ~Rs 1,500-2,000 gloves / Rs 4,000 jacket. Revert = pause ads.
