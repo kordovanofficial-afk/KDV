@@ -24,3 +24,10 @@ Static posts/covers: Mid-Century Poster only.
 ## DECISIONS Dec 6
 - Music genre: LO-FI workshop (Founder). Need a real licensed/free-commercial lo-fi track; log licence here.
 - Voice: NOT decided. Kokoro (all), Piper (7) rejected-ish; testing Chatterbox (MIT, CPU works, can clone a consented reference voice).
+
+## LO-FI CANDIDATES (sources: Wikimedia Commons, licence shown on each file page; checked Dec 6)
+- Loyalty Freak Music - "Softly" (CC0, no credit needed): https://commons.wikimedia.org/wiki/File:Loyalty_Freak_Music_-_06_-_Softly.ogg
+- Sappheiros - "Perspective (Lofi Hip Hop)" (CC BY 3.0, credit required): https://commons.wikimedia.org/wiki/File:Sappheiros_-_Perspective_(Lofi_Hip_Hop).ogg
+- Raspberrymusic - "Lofi Hip Hop Upbeat" (CC BY 4.0, credit required): https://commons.wikimedia.org/wiki/File:Raspberrymusic_-_Lofi_Hip_Hop_Upbeat.ogg
+- Rejected: Purrple Cat and similar NC/SA licences. Credit line for CC BY goes in the reel caption.
+- Voice: Chatterbox sample 1 (calm) is close; Founder to refine.
