@@ -100,3 +100,8 @@ One entry per nightly run (23:30 PKT). Last-read timestamp at the bottom of each
 - Replied to Tahir (window open): thanked, asked hats restock order status/ETA and daily STORE SALES. Queued Nov 26 items marked in PENDING_WHATSAPP.md.
 - 2026-12-06: Gloves stock set to Tahir's Dec 5 count after Founder yes; read back matches (details: gloves_stock_2026-12-06.md).
 - 2026-12-06 ~10:35 PKT: Tahir replied (Dec 5 night): cowboy hats restock "by the end of next week" (inshaAllah). At 09:42 PKT he wrote: answer already given, don't ask the same question again and again. Sent a polite apology + only the daily STORE SALES ask. NO further nudges today. Founder to decide how to handle friction (one consolidated message/day max).
+
+## Nightly run 2026-12-06 23:30 PKT
+- WhatsApp last 24h: only Tahir (05:39Z / ~10:39 PKT "Ok", reply to my apology + STORE SALES ask). No STORE SALES / NO SALES from Tahir or Ahsan; no Worker "Done:" seen; nothing applied to stock. Ahsan and Founder: no inbound.
+- No reply sent (his "Ok" needs none; he asked not to be nudged repeatedly). No WAITING queue items for Tahir/Ahsan left (Nov 26 items SUPERSEDED/SENT).
+- Note for Founder: still no daily STORE SALES from the store team (3rd day running); stock may drift. Ads side: gloves_feel_v1 raised to Rs600, Prospecting Dec trimmed to Rs500 today.
