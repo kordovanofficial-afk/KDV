@@ -20,3 +20,7 @@ Static posts/covers: Mid-Century Poster only.
 - Sound: allow synthesised voice (Kokoro) and licensed music/SFX? Current CLAUDE.md rule says no synthesised music/SFX. Do not change until Founder says.
 - Narration language: English, Roman Urdu on-screen, or both versions. Voice: calm male (default) or other.
 - Sound effects: real recorded/licensed only (leather creak, zip, tape click).
+
+## DECISIONS Dec 6
+- Music genre: LO-FI workshop (Founder). Need a real licensed/free-commercial lo-fi track; log licence here.
+- Voice: NOT decided. Kokoro (all), Piper (7) rejected-ish; testing Chatterbox (MIT, CPU works, can clone a consented reference voice).
