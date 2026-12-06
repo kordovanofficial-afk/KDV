@@ -904,7 +904,10 @@
   .kv-coll .kv-wrap{padding:0 18px;}
   .kv-coll__pills{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;}
   .kv-coll__pills::-webkit-scrollbar{display:none;}
-  .kv-pc__quick,.kv-pc__choose{opacity:1;transform:none;font-size:11px;padding:11px;}
+  /* Dec 6: button sits BELOW the photo on phones (was covering the jacket) */
+  .kv-pc__m{overflow:visible;margin-bottom:50px;}
+  .kv-pc__m>a,.kv-pc__m img,.kv-pc__ph{border-radius:9px;}
+  .kv-pc__quick,.kv-pc__choose{opacity:1;transform:none;font-size:11px;padding:11px;left:0;right:0;bottom:-46px;}
   .kv-pc__wish{opacity:1;}
 }
 
