@@ -19,6 +19,12 @@
       assign announce_mto = true
     endif
   endif
+  comment
+    Dec 6: the jackets collection is all made-to-order too; don't say COD nationwide above it.
+  endcomment
+  if template.name == 'collection' and collection.handle contains 'jacket'
+    assign announce_mto = true
+  endif
 -%}
 {%- comment -%}
   11.11 line (Nov 8 00:00 → Nov 12 23:59 PKT = 1794078000 → 1794510000), same

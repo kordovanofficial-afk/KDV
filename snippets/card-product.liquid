@@ -70,6 +70,8 @@
     {%- if kv_tp.size > 1 -%}<span class="kv-pc__nm">{{ kv_tp[0] }}</span><span class="kv-pc__sb">{{ product.title | remove_first: kv_tp[0] | remove_first: ' | ' }}</span>
     {%- else -%}<span class="kv-pc__nm">{{ product.title | truncate: 60 }}</span>{%- endif -%}
   </a>
+  {%- comment -%} Dec 6: made-to-order tag. Same test as the header announcement. Wording = reason first, then the timeline. {%- endcomment -%}
+  {%- if product.metafields.custom.made_to_order.value == true or product.type contains 'Jacket' -%}<span class="kv-pc__mto">Made to your size &middot; about 3 weeks</span>{%- endif -%}
   <div class="kv-pc__meta">
     <span class="kv-pc__p">{{ v.price | money_without_trailing_zeros }}{% if on_sale %}<span class="was">{{ v.compare_at_price | money_without_trailing_zeros }}</span>{% endif %}</span>
     {%- if product.metafields.reviews.rating != blank -%}<span class="stars">★★★★★</span>{%- endif -%}

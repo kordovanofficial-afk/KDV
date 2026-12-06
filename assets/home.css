@@ -865,6 +865,7 @@
 .kv-pc__nm{display:block;font-family:var(--kv-heading);font-size:19px;font-weight:500;line-height:1.2;color:var(--ink);letter-spacing:-.005em;}
 .kv-pc__sb{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:5px;font-family:var(--kv-body);font-size:10.5px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;line-height:1.5;color:var(--stone);}
 .kv-pc__meta{margin-top:9px;}
+.kv-pc__mto{display:inline-block;margin-top:8px;font-size:9.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--cognac);border:1px solid rgba(160,98,58,.45);border-radius:99px;padding:4px 9px;line-height:1.2;}
 .kv-pc__p{color:var(--ink);font-weight:600;font-size:15px;}
 .kv-pc__p .was{font-weight:400;}
 @media(max-width:560px){
