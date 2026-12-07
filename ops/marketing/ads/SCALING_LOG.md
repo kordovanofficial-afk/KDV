@@ -138,3 +138,6 @@ Judge at 48h (Dec 8 ~evening): ATC, IC, CTR, CPC; sales at ~Rs 1,500-2,000 glove
 
 ### Dec 6 evening
 gloves_feel_v1 500 -> 600 (read back 600). Prospecting Dec 640 -> 500 (read back 500; 400 rejected, below Meta minimum). Total about Rs9,710/day. 48h lock from now.
+
+### Dec 7 14:45 PKT check, st_gloves_feel_v1 (no change)
+Last 3 days: 2 purchases/day (Rs 11,200 / 8,100 / 4,650), spend Rs 128 / 566 / 647, CTR 2.2-3.0%, CPA about Rs 320. Passing. Did NOT raise 500 -> 1,000: already raised to 600 on Dec 6 evening, so the 48h raise lock runs to Dec 8 evening and the SOP caps a step at +20%. Reminder set Dec 8 20:30 PKT for 600 -> 720.

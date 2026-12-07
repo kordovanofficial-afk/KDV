@@ -24,3 +24,4 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 ## Sun 2026-12-06 BLOG ideation: brief written for 'Leather Jacket Price in Pakistan (2026): What Each Price Band Buys' (jackets blog). Publish Dec 7. Number to watch later: GSC clicks on the URL at 14 days; query 'leather jacket price in pakistan' 2,672 impr @5.1.
 - Dec 6: size-confidence block LIVE on jacket PDPs (see ops/seats/store-cro/LOG.md). Re-read Dec 13.
 ## Mon 2026-12-07 (plan row 7): weekly read done -> reports/weekly_2026-12-07.md. Organic sessions +7%, add-to-cart rate 4.2% -> 2.3%, jackets collection CTR 2.5% -> 1.9%. Number to watch: organic add-to-cart rate (Dec 13 re-read).
+## Mon 2026-12-07 jackets 2-week read -> reports/jackets_2wk_read_2026-12-07.md (report only; revert candidates Spy/Iconic/Ace, decide Dec 13).
