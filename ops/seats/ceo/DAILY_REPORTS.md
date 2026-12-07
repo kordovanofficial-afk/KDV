@@ -19,3 +19,8 @@
 - KDV | TOF | Prospecting Dec 120256055941820428: Rs640 -> Rs500/day (idle; Meta min is Rs494.17, so 400 was rejected). Read back live: 500.
 - Net -Rs40/day, total about Rs9,710/day, under the Rs10,000 cap. Comparison held at Rs860. 4 new ads read at 48h (~Dec 8 evening).
 - Also: full branded order-confirmation email drafted at ops/marketing/site/ORDER_CONFIRMATION_EMAIL_FULL_2026-12-06.html (Founder pastes into Shopify notifications after preview test).
+
+## Dec 7 2026 wrap-up
+- Meta: no budget changes today (vault tests left alone per Founder; gloves_feel held at Rs600, raise reminder Dec 8 20:30 PKT). Read-back: ad-set budgets sum Rs8,670 + two campaign-level (Retarget, RT-W v2) ~= Rs9,710/day total, under the Rs10,000 cap.
+- Today: Comparison Rs634 spend, 0 purchases (7d ~4.3x, watch); gloves_feel Rs601, CTR 2.54%, 1 purchase; Retarget v2 1 purchase Rs5,300; vault_digging 1; clifford 1 (Rs10,500). vault_split_comparison CTR 1.48% 0 ATC, vault_stopdigging_solo CTR 1.00% 0 ATC: both held per Founder.
+- Content: jackets price-band article live (600049287408), logged; reel (Dec 6 build) sent. Watch GSC clicks Dec 21.
