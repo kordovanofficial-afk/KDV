@@ -24,3 +24,8 @@
 - Meta: no budget changes today (vault tests left alone per Founder; gloves_feel held at Rs600, raise reminder Dec 8 20:30 PKT). Read-back: ad-set budgets sum Rs8,670 + two campaign-level (Retarget, RT-W v2) ~= Rs9,710/day total, under the Rs10,000 cap.
 - Today: Comparison Rs634 spend, 0 purchases (7d ~4.3x, watch); gloves_feel Rs601, CTR 2.54%, 1 purchase; Retarget v2 1 purchase Rs5,300; vault_digging 1; clifford 1 (Rs10,500). vault_split_comparison CTR 1.48% 0 ATC, vault_stopdigging_solo CTR 1.00% 0 ATC: both held per Founder.
 - Content: jackets price-band article live (600049287408), logged; reel (Dec 6 build) sent. Watch GSC clicks Dec 21.
+
+## Dec 8 2026 wrap-up
+Numbers: 10 Shopify orders (PKT day), Rs 43.8K gross, net Rs 29.7K; 1 card link expired. Meta spend about Rs 6.4K (by 21:07 PKT), Meta-reported 4 purchases / Rs 12.7K. Blended Shopify CPA about Rs 715 (ceiling 1,400-2,200).
+Actions: CRO audit written (ops/seats/store-cro/CRO_AUDIT_2026-12-08.md); duplicate-line test (no bug); live theme fixes: cart-drawer footer follows cart contents (no false COD/7-day returns on MTO), MTO size gate (no silent size S), cart-page banner; ads: paused mocha_twowallets, paused idle Prospecting set, raised gloves_gift 500->600, held gloves_feel at 600.
+Open: Founder to answer why orders arrive with 2-3 lines of one product; check hold rule on unconfirmed orders (answered: phone-confirmed). Tomorrow: Dec 9 blog publish day (gloves guide + reel), gloves_feel re-read, stopdigging/coldmorning kill lines, returns split by product (brown vs black gloves).
