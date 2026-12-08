@@ -50,3 +50,10 @@ File: snippets/pdp-main.liquid only (+ id="size-guide" on the size guide section
 - Before-values: ops/seats/store-cro/before/2026-12-08b/ (theme.js, pdp-main.liquid). Revert = restore those two files on kordovan.
 - Watch: jackets PDP ATC rate and checkout-to-order (baseline 1 order from 26 checkouts, 90d; Maverick ATC 2.4%). Revert the size gate if jackets ATC falls below 1.5% over 7 days (Dec 15); keep the drawer fix regardless (it removes a false promise).
 - Not fixed, flagged: cart-page announcement bar still reads "COD nationwide" while an MTO piece is in cart (bar text comes from section settings); price shown as "Rs.25,600.00" in the sticky bar vs "PKR 25,600" in the drawer; 24 collection images without alt (alt text must respect policy words).
+
+## Dec 8 (night): cart-page top banner (live, commit 725e02a)
+- Bug: cart page with a made-to-order jacket showed "CASH ON DELIVERY NATIONWIDE" in the top bar above a card/JazzCash-only cart.
+- Fix: sections/site-header.liquid sets announce_mto on the cart template when any cart item is MTO (same test as cart-drawer.liquid). Existing wording "Made to order · paid online"; no new copy. CQRO APPROVED (note: bar wording omits the reason; the cart lines already carry it; add the reason on the next copy pass).
+- Read-back live: empty cart and wallet-only cart keep "Cash on delivery nationwide"; jacket+wallet cart shows "Made to order · paid online"; home page unchanged.
+- Before-value: ops/seats/store-cro/before/2026-12-08c/site-header.liquid. Revert = restore that file on kordovan.
+- Deliberately left: home/collection pages still say COD nationwide when the cart has an MTO piece (a wallet shopper may still want COD for a separate order).

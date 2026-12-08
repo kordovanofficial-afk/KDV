@@ -25,6 +25,18 @@
   if template.name == 'collection' and collection.handle contains 'jacket'
     assign announce_mto = true
   endif
+  comment
+    Dec 8: on the cart page, a cart holding any made-to-order piece is paid online only
+    (same test as sections/cart-drawer.liquid). Don't say COD nationwide above it.
+  endcomment
+  if template.name == 'cart'
+    for it in cart.items
+      if it.product.metafields.custom.made_to_order.value == true or it.product.type contains 'Jacket'
+        assign announce_mto = true
+        break
+      endif
+    endfor
+  endif
 -%}
 {%- comment -%}
   11.11 line (Nov 8 00:00 → Nov 12 23:59 PKT = 1794078000 → 1794510000), same
