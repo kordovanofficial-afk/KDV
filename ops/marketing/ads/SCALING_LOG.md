@@ -150,3 +150,14 @@ Total Meta budget unchanged (~Rs 9,710/day, cap 10,000).
 ## Dec 8 evening (Founder yes: "pause both if still no ATC")
 - PAUSED tof_vault_split_comparison_v1 (ad 120256362831540428): lifetime Rs 1,141, 0 ATC, CTR 0.90%, 10 LPV; today Rs 332, CTR 0.60%. Only active ad in the "Vault lane" ad set (other 2 ads already paused), so that ad set (Rs 500/day) now spends nothing. Read-back: status PAUSED (effective_status IN_PROCESS, transient). Budget total now ~Rs 9,210/day of live spend, under the Rs 10,000 cap.
 - NOT paused: tof_vault_scene_stopdigging_solo_v1 (120256377708680428): condition not met, it HAS ATC lifetime: Rs 2,836, 5 ATC, 3 purchases (CPA ~945, under the Vault ceiling ~1,460), CTR 1.70%. No ATC in the last ~2 days only. Hold; re-read at the 24h scorecard Dec 9, pause if still 0 ATC at Rs ~1,500 more spend.
+
+## Dec 8 20:30 PKT: st_gloves_feel_v1 (120256397789580428) raise check, DECISION: HOLD at 600
+48h lock from the Dec 6 raise expired. Per-day read (account 995683712074843):
+| Day | Spend | CTR | CPC | LPV | ATC | IC | Purchases | CPA |
+|---|---|---|---|---|---|---|---|---|
+| Dec 7 | 709.96 | 2.67% | 6.4 | 83/84 clicks | 2 | 3 | 1 (Rs 2,450) | 709.96 |
+| Dec 8 (to 20:30) | 561.93 | 2.37% | 6.18 | 60/68 | 1 | 0 | 0 | none |
+- Dec 7 passes CPA (710 < 770) with 1 purchase, but ATC is 2 on 83 LPV (about 2.4% vs 6% green) and it is one purchase.
+- Last 24h (mostly Dec 8) has 0 purchases. Two-day combined: Rs 1,272 spent for 1 purchase = CPA 1,272 > 770 break-even. SOP SCALE needs 5-6 greens on 2 days AND a purchase; not met.
+- Decision: no raise. Budget stays 600. No lock change. Re-read Dec 9 evening (24h); raise only if the day shows a purchase and CPA under 770.
+- Budgets read back (active ad sets with an ad-set budget): sum 8,670/day; the two retarget sets (CBO) carry campaign-level budgets not read in this check. No change made, so the Rs 10,000 cap is unaffected.
