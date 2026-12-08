@@ -26,3 +26,4 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 ## Mon 2026-12-07 (plan row 7): weekly read done -> reports/weekly_2026-12-07.md. Organic sessions +7%, add-to-cart rate 4.2% -> 2.3%, jackets collection CTR 2.5% -> 1.9%. Number to watch: organic add-to-cart rate (Dec 13 re-read).
 ## Mon 2026-12-07 jackets 2-week read -> reports/jackets_2wk_read_2026-12-07.md (report only; revert candidates Spy/Iconic/Ace, decide Dec 13).
 ## Mon 2026-12-07 BLOG publish: jackets price-band article live (article 600049287408). Number to watch: GSC clicks at 14 days (Dec 21). Manual: request indexing in GSC.
+## Tue 2026-12-08 (plan row 8): 3 jacket decisions sent to Founder in one message (downloads/Founder_Jacket_Decisions_Dec8.md). Item 1 already live Dec 6. Number to watch: jackets collection add-to-cart rate (1.7% now, target >3%).
