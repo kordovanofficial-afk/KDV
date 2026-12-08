@@ -21,3 +21,5 @@ Ideation task adds each new article's link angle here. Monday scorecard counts n
 - Dec 6: 'Pakistan Leather Jacket Price Bands 2026' (live Kordovan prices + method note). Pitch to Pakistani fashion/finance bloggers and Reddit r/pakistan style threads; human outreach only, Founder approves.
 
 - Dec 7: price-band article is live; the table with its method note is the citable asset for the Dec 6 outreach angle above.
+
+- Dec 8: "Pakistan Leather Glove Size Chart + Price Bands 2026" (printable palm-measure chart, method note, dated bands). Pitch to bike/driving communities and winter-gear roundups; human outreach only, Founder approves.

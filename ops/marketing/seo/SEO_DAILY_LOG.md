@@ -27,3 +27,4 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 ## Mon 2026-12-07 jackets 2-week read -> reports/jackets_2wk_read_2026-12-07.md (report only; revert candidates Spy/Iconic/Ace, decide Dec 13).
 ## Mon 2026-12-07 BLOG publish: jackets price-band article live (article 600049287408). Number to watch: GSC clicks at 14 days (Dec 21). Manual: request indexing in GSC.
 ## Tue 2026-12-08 (plan row 8): 3 jacket decisions sent to Founder in one message (downloads/Founder_Jacket_Decisions_Dec8.md). Item 1 already live Dec 6. Number to watch: jackets collection add-to-cart rate (1.7% now, target >3%).
+## Tue 2026-12-08 BLOG ideation: brief written for gloves article (news blog). Publish Dec 9. Number to watch: GSC clicks on the URL at 14 days; "leather gloves for men" 410 impr @5.1.
