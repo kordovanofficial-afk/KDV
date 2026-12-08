@@ -1,0 +1,242 @@
+{%- comment -%}
+  Collection / category page — Quiet Heritage design (docs/mockups/collection.html).
+  Cards via snippets/card-product.liquid (reuses theme.js quick-add hook).
+  Native Shopify sort + storefront filters (drawer + active chips). Load More
+  appends the next paginated page. CollectionPage + ItemList JSON-LD for SEO.
+{%- endcomment -%}
+{%- assign ppp = section.settings.products_per_page | default: 24 -%}
+{%- assign sb = collection.sort_by | default: collection.default_sort_by -%}
+
+{%- comment -%}
+  Tag-filtered URLs (/collections/<coll>/<tag>) render through this same section, and
+  one of them is a Google sitelink for the brand query. Without this the breadcrumb, H1
+  and editorial heading all print the raw slug — "genuine-leather-products". Build the
+  same human label the <title> in layout/theme.liquid uses, so the page reads the same
+  way in the search result and on the page itself.
+{%- endcomment -%}
+{%- if current_tags -%}
+  {%- capture tag_label -%}
+    {%- assign tag_words = current_tags | join: ' ' | replace: '-', ' ' | split: ' ' -%}
+    {%- for w in tag_words -%}{{ w | capitalize }}{%- unless forloop.last %} {% endunless -%}{%- endfor -%}
+  {%- endcapture -%}
+  {%- assign tag_label = tag_label | strip -%}
+{%- endif -%}
+
+<div class="kv-coll">
+
+  <!-- HERO (compact, no big banner) -->
+  <div class="kv-wrap kv-coll__hero{% if collection.handle contains 'jacket' and current_tags == blank %} kv-coll__hero--img{% endif %}">
+    <div class="kv-coll__crumb"><a href="{{ routes.root_url }}">Home</a> / <a href="{{ collection.url }}">{{ collection.title }}</a>{%- if current_tags -%} / {{ tag_label }}{%- endif -%}</div>
+    <div class="kv-coll__hrow">
+      <div>
+        <span class="eyebrow">{% if current_tags %}{{ collection.title }}{% else %}The Collection{% endif %}</span>
+        <h1>{% if current_tags %}{{ tag_label }}{% else %}{{ collection.title }}{% endif %}</h1>
+        {%- if collection.description != blank -%}
+          {%- assign kv_d = collection.description | replace: '</p>', '</p> ' | strip_html | strip_newlines | strip -%}
+          {%- assign kv_s = kv_d | split: '. ' -%}
+          <p>{%- if kv_s.size > 2 -%}{{ kv_s[0] }}.<span class="kv-coll__more"> {{ kv_s[1] }}.</span>{%- else -%}{{ kv_d }}{%- endif -%}</p>
+        {%- else -%}
+          <p>Genuine leather, handcrafted in Pakistan to age beautifully and last a lifetime.</p>
+        {%- endif -%}
+      </div>
+      <div class="kv-coll__count">{{ collection.products_count }} {{ collection.products_count | pluralize: 'product', 'products' }}</div>
+    </div>
+  </div>
+
+  {%- comment -%} Dec 4 trust draft: jackets are made to order. Say how it works BEFORE the click. Facts match the PDP exactly. {%- endcomment -%}
+  {%- if collection.handle contains 'jacket' and current_tags == blank -%}
+    <div class="kv-wrap">
+    {%- comment -%} Dec 6: phones get ONE slim line (same facts, same reason) that opens to the 3 boxes; desktop keeps the 3 boxes. {%- endcomment -%}
+    <details class="kv-coll__mtom">
+      <summary><span><b>Cut to your size after you order</b> &middot; about 3 weeks to your door</span><i aria-hidden="true"></i></summary>
+      <div class="kv-coll__mtom__in">
+        <p><b>Cut for you, not pulled off a rack.</b> Every jacket is cut and stitched after you order, to your size.</p>
+        <p><b>About 3 weeks to your door.</b> Made by skilled leather artisans in Pakistan. Free delivery over PKR 5,500.</p>
+        <p><b>Paid online, and here is why.</b> Card or JazzCash, because each one is made for a single customer.</p>
+      </div>
+    </details>
+    <div class="kv-coll__mto">
+      <div><b>Cut for you, not pulled off a rack</b>Every jacket is cut and stitched after you order, to your size.</div>
+      <div><b>About 3 weeks to your door</b>Made by skilled leather artisans in Pakistan. Free delivery over PKR 5,500.</div>
+      <div><b>Paid online, and here is why</b>Card or JazzCash, because each one is made for a single customer. Lifetime warranty.</div>
+    </div></div>
+  {%- endif -%}
+
+  <!-- TOOLBAR -->
+  <div class="kv-coll__bar"><div class="kv-wrap kv-coll__barin">
+    <div class="kv-coll__pills">
+      <a class="kv-coll__pill" href="{{ collection.url }}">All</a>
+      {%- if collection.filters.size > 0 -%}
+        {%- assign pill_filter = collection.filters.first -%}
+        {%- if pill_filter.type == 'list' -%}
+          {%- for val in pill_filter.values limit: 6 -%}
+            <a class="kv-coll__pill{% if val.active %} active{% endif %}" href="{% if val.active %}{{ val.url_to_remove }}{% else %}{{ val.url_to_add }}{% endif %}">{{ val.label }}</a>
+          {%- endfor -%}
+        {%- endif -%}
+      {%- endif -%}
+    </div>
+    <div class="kv-coll__tools">
+      {%- if collection.filters.size > 0 -%}
+        <button class="kv-coll__fbtn" type="button" onclick="document.getElementById('kv-filters').classList.add('open');document.getElementById('kv-filters-ov').classList.add('open');"><svg viewBox="0 0 24 24"><path d="M3 5h18M6 12h12M10 19h4"/></svg>Filters</button>
+      {%- endif -%}
+      <div class="kv-coll__sort">
+        <select aria-label="Sort by" onchange="(function(v){var u=new URL(window.location.href);u.searchParams.set('sort_by',v);u.searchParams.delete('page');window.location.href=u.toString();})(this.value)">
+          <option value="best-selling"{% if sb == 'best-selling' %} selected{% endif %}>Best Selling</option>
+          <option value="created-descending"{% if sb == 'created-descending' %} selected{% endif %}>Newest</option>
+          <option value="price-ascending"{% if sb == 'price-ascending' %} selected{% endif %}>Price: Low to High</option>
+          <option value="price-descending"{% if sb == 'price-descending' %} selected{% endif %}>Price: High to Low</option>
+          <option value="title-ascending"{% if sb == 'title-ascending' %} selected{% endif %}>A–Z</option>
+        </select>
+        <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+    </div>
+  </div></div>
+
+  <!-- ACTIVE FILTER CHIPS -->
+  {%- assign active_count = 0 -%}
+  {%- for f in collection.filters -%}{%- assign active_count = active_count | plus: f.active_values.size -%}{%- endfor -%}
+  {%- if active_count > 0 -%}
+    <div class="kv-wrap"><div class="kv-coll__chips">
+      {%- for f in collection.filters -%}
+        {%- for val in f.active_values -%}
+          <span class="kv-coll__chip">{{ val.label }} <a href="{{ val.url_to_remove }}" aria-label="Remove">×</a></span>
+        {%- endfor -%}
+      {%- endfor -%}
+      <span class="kv-coll__chip" style="background:none;border:none"><a href="{{ collection.url }}?sort_by={{ sb }}">Clear all</a></span>
+    </div></div>
+  {%- endif -%}
+
+  <!-- GRID -->
+  {%- paginate collection.products by ppp -%}
+    {%- if collection.products.size > 0 -%}
+      <div class="kv-wrap"><div class="kv-grid" id="kv-grid">
+        {%- for product in collection.products -%}
+          {% render 'card-product', product: product %}
+        {%- endfor -%}
+      </div></div>
+
+      <div class="kv-wrap kv-coll__more">
+        {%- assign shown = paginate.current_offset | plus: paginate.page_size -%}
+        {%- if shown > paginate.items -%}{%- assign shown = paginate.items -%}{%- endif -%}
+        <div class="pct" style="display:none">Showing <b id="kv-shown">{{ shown }}</b> of <b>{{ paginate.items }}</b> products</div>
+        <div class="track"><div class="fill" id="kv-fill" style="width:{{ shown | times: 100 | divided_by: paginate.items }}%"></div></div>
+        {%- if paginate.next -%}
+          <a class="btn" id="kv-more" href="{{ paginate.next.url }}" data-total="{{ paginate.items }}">Load More</a>
+        {%- endif -%}
+      </div>
+    {%- else -%}
+      <div class="kv-wrap kv-coll__empty"><p>No products here yet — check back soon, or <a href="{{ routes.all_products_collection_url }}" style="color:var(--cognac);text-decoration:underline">browse everything</a>.</p></div>
+    {%- endif -%}
+
+    <!-- FILTER DRAWER -->
+    {%- if collection.filters.size > 0 -%}
+      <div class="kv-fd-ov" id="kv-filters-ov" onclick="this.classList.remove('open');document.getElementById('kv-filters').classList.remove('open');"></div>
+      <form class="kv-fd" id="kv-filters" method="get">
+        <div class="kv-fd__top"><h3>Filters</h3><button class="kv-fd__close" type="button" onclick="document.getElementById('kv-filters').classList.remove('open');document.getElementById('kv-filters-ov').classList.remove('open');">&times;</button></div>
+        <div class="kv-fd__body">
+          {%- if sb != blank -%}<input type="hidden" name="sort_by" value="{{ sb }}">{%- endif -%}
+          {%- for f in collection.filters -%}
+            <div class="kv-fd__g">
+              <h4>{{ f.label }}</h4>
+              {%- case f.type -%}
+                {%- when 'list', 'boolean' -%}
+                  {%- for val in f.values -%}
+                    <label><input type="checkbox" name="{{ val.param_name }}" value="{{ val.value }}"{% if val.active %} checked{% endif %}> {{ val.label }} ({{ val.count }})</label>
+                  {%- endfor -%}
+                {%- when 'price_range' -%}
+                  <div style="display:flex;gap:10px;align-items:center">
+                    <input type="number" name="{{ f.min_value.param_name }}" value="{{ f.min_value.value }}" placeholder="Min" style="width:50%;padding:10px;border:1px solid var(--border);border-radius:6px">
+                    <input type="number" name="{{ f.max_value.param_name }}" value="{{ f.max_value.value }}" placeholder="Max" style="width:50%;padding:10px;border:1px solid var(--border);border-radius:6px">
+                  </div>
+              {%- endcase -%}
+            </div>
+          {%- endfor -%}
+        </div>
+        <div class="kv-fd__foot">
+          <a class="kv-fd__clear" href="{{ collection.url }}?sort_by={{ sb }}">Clear</a>
+          <button class="kv-fd__apply" type="submit">Apply</button>
+        </div>
+      </form>
+    {%- endif -%}
+  {%- endpaginate -%}
+
+  <!-- EDITORIAL / SEO (below grid) -->
+  <section class="kv-coll__edit"><div class="kv-coll__editin">
+    {%- if collection.metafields.custom.editorial != blank -%}
+      {{ collection.metafields.custom.editorial }}
+    {%- else -%}
+      <h2>{% if current_tags %}{{ tag_label }}{% else %}Genuine Leather {{ collection.title }}{% endif %}, Made in Pakistan</h2>
+      <p>Every Kordovan piece is cut and hand-stitched from genuine leather chosen for how it wears — leathers that resist daily use, breathe, and develop a rich personal patina the longer you carry them.</p>
+      {%- comment -%}
+        This fallback renders on EVERY collection, including jackets and
+        footwear where cash on delivery is not offered. Keep the payment
+        sentence true of the whole catalogue rather than making it conditional —
+        a mixed collection would otherwise pick the wrong branch.
+      {%- endcomment -%}
+      <p>Hand-finished seams, burnished edges and reinforced stress points come standard, not as premium add-ons. Free delivery over PKR 5,500 and a lifetime craftsmanship warranty on everything we make. Cash on delivery is available on ready-made pieces; made-to-order jackets and footwear are paid online at checkout.</p>
+    {%- endif -%}
+  </div></section>
+</div>
+
+{%- comment -%} Structured data for SEO {%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": {% if current_tags %}{{ tag_label | json }}{% else %}{{ collection.title | json }}{% endif %},
+  "description": {{ collection.description | default: collection.title | strip_html | truncatewords: 40 | json }},
+  {%- comment -%} On a tag page collection.url drops the tag, so the JSON-LD would claim
+  a different URL than the one being viewed. request.path keeps them in agreement. {%- endcomment -%}
+  "url": {{ request.origin | append: request.path | json }},
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": {{ collection.products_count }},
+    "itemListElement": [
+      {%- for product in collection.products limit: 24 -%}
+      {
+        "@type": "ListItem",
+        "position": {{ forloop.index }},
+        "url": {{ request.origin | append: product.url | json }},
+        "name": {{ product.title | json }}
+      }{%- unless forloop.last -%},{%- endunless -%}
+      {%- endfor -%}
+    ]
+  }
+}
+</script>
+
+<script>
+(function(){
+  var btn=document.getElementById('kv-more');
+  if(!btn) return;
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var url=btn.getAttribute('href');
+    btn.textContent='Loading…';
+    fetch(url).then(function(r){return r.text();}).then(function(html){
+      var doc=new DOMParser().parseFromString(html,'text/html');
+      var newGrid=doc.getElementById('kv-grid'), grid=document.getElementById('kv-grid');
+      // .children is a LIVE HTMLCollection: appendChild moves the node out of it,
+      // shifting every later index down, so iterating it directly skipped every
+      // other product ("Showing 27 of 30"). Snapshot to a static array first.
+      if(newGrid&&grid){ Array.prototype.slice.call(newGrid.children).forEach(function(c){grid.appendChild(c);}); }
+      var newBtn=doc.getElementById('kv-more');
+      var shownEl=document.getElementById('kv-shown'), fill=document.getElementById('kv-fill');
+      var total=parseInt(btn.getAttribute('data-total'))||0;
+      if(grid&&shownEl){ shownEl.textContent=grid.children.length; if(fill&&total){fill.style.width=Math.min(100,Math.round(grid.children.length*100/total))+'%';} }
+      if(newBtn){ btn.setAttribute('href',newBtn.getAttribute('href')); btn.textContent='Load More'; }
+      else{ btn.remove(); }
+    }).catch(function(){ window.location.href=url; });
+  });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Collection",
+  "settings": [
+    { "type": "range", "id": "products_per_page", "label": "Products per page", "min": 12, "max": 48, "step": 4, "default": 24 }
+  ],
+  "presets": [{ "name": "Collection" }]
+}
+{% endschema %}
