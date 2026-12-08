@@ -1,0 +1,3 @@
+Removed from descriptionHtml (Founder Dec 8: "remove the 4.7 rating"). Revert = re-add as a <p> after the "Who it is for" paragraph.
+durable-mens-leather-gloves-black-kordovan (7471350087920): <p>Rated 4.7 stars by 6 verified buyers.</p>
+durable-mens-leather-gloves-light-brown-kordovan (7471350350064): <p>Rated 4.8 stars by 10 verified buyers.</p>
