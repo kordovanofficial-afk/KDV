@@ -284,12 +284,16 @@ class VariantSelector {
   }
 
   init() {
+    // A size counts as chosen if the shopper tapped one, or arrived on a ?variant= link.
+    if (new URL(window.location.href).searchParams.get('variant')) this.form.dataset.sizeChosen = '1';
     this.variantButtons.forEach(btn => {
       btn.addEventListener('click', () => this.handleVariantClick(btn));
     });
   }
 
   handleVariantClick(btn) {
+    this.form.dataset.sizeChosen = '1';
+    this.form.querySelector('.kv-size-warn')?.remove();
     const group = btn.closest('.product-variants__options');
     group?.querySelectorAll('.variant-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
@@ -413,6 +417,23 @@ class AddToCart {
     const variantId = this.form.querySelector('input[name="id"]')?.value;
     const qty = parseInt(this.qtyInput?.value || 1);
     if (!variantId) return;
+
+    // Made-to-order pieces are cut to the size picked: never add one the shopper did not choose.
+    if (this.form.dataset.requireSize === '1' && this.form.dataset.sizeChosen !== '1') {
+      const group = this.form.querySelector('.product-variants');
+      if (group) {
+        if (!group.querySelector('.kv-size-warn')) {
+          const warn = document.createElement('div');
+          warn.className = 'kv-size-warn';
+          warn.setAttribute('role', 'alert');
+          warn.style.cssText = 'margin:8px 0 0;padding:8px 12px;border-radius:8px;background:#F3E3D6;color:#7A3F1C;font-size:14px;font-weight:600';
+          warn.textContent = 'Please choose your size first. Each piece is cut to the size you pick.';
+          group.appendChild(warn);
+        }
+        group.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+    }
 
     const originalText = this.btn.textContent;
     this.btn.classList.add('loading');
@@ -544,6 +565,29 @@ class CartDrawer {
     this.itemsContainer.querySelectorAll('.cart-item__qty-btn').forEach(btn => {
       btn.addEventListener('click', () => this.updateQty(btn.dataset.key, btn.dataset.action));
     });
+
+    this.syncFooter();
+  }
+
+  // The footer terms (COD + 7-day returns, or paid-online + lifetime warranty) are
+  // decided server-side from the cart contents in sections/cart-drawer.liquid, but that
+  // markup was only rendered once at page load. After an AJAX add of a made-to-order
+  // piece the drawer kept saying "Cash on delivery available" and "7-day returns",
+  // which checkout then contradicts. Re-fetch the section and swap in the fresh footer.
+  async syncFooter() {
+    try {
+      const res = await fetch('/?sections=cart-drawer', { credentials: 'same-origin' });
+      if (!res.ok) return;
+      const json = await res.json();
+      const html = json['cart-drawer'];
+      if (!html) return;
+      const doc = new DOMParser().parseFromString(html, 'text/html');
+      ['.cd__fine', '.cd__trust', '.cd__pay'].forEach(sel => {
+        const fresh = doc.querySelector(sel);
+        const current = this.el.querySelector(sel);
+        if (fresh && current) current.innerHTML = fresh.innerHTML;
+      });
+    } catch {}
   }
 
   renderShip(cart) {

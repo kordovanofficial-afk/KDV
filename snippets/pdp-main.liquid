@@ -165,7 +165,20 @@
       </ul>
 
       <!-- FORM (theme.js hooks preserved) -->
-      <form class="product-form" action="{{ routes.cart_add_url }}" method="post" enctype="multipart/form-data">
+      {%- comment -%}
+        Dec 8: made-to-order pieces with a Size option must not silently add the first size.
+        Found live: Add to Cart with no size tapped put size S (chest 36-38) in the cart.
+        theme.js (AddToCart.submit) asks for a size first when data-require-size is set.
+        Revert: ops/seats/store-cro/before/2026-12-08b/
+      {%- endcomment -%}
+      {%- assign kv_req_size = false -%}
+      {%- if product.metafields.custom.made_to_order.value == true or product.type contains 'Jacket' -%}
+        {%- for option in product.options_with_values -%}
+          {%- assign kv_opt = option.name | downcase -%}
+          {%- if kv_opt == 'size' and option.values.size > 1 -%}{%- assign kv_req_size = true -%}{%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+      <form class="product-form" action="{{ routes.cart_add_url }}" method="post" enctype="multipart/form-data"{% if kv_req_size %} data-require-size="1"{% endif %}>
         <input type="hidden" name="id" value="{{ v.id }}">
         <script type="application/json" data-product-variants>{{ product.variants | json }}</script>
 
