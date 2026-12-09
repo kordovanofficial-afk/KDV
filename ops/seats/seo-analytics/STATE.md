@@ -4,3 +4,7 @@
 - Blog #1 live Dec 2 (wallet price in Pakistan); next Wed Dec 9. Founder to request indexing in Search Console.
 - Watch: organic CVR (target >= 0.8% by Jan 4); 29 renamed handles' redirects (Dec 2) over 2 weeks; Clifford Faded Black ad link redirect (Dec 4).
 - Open finding: GA4 "Unassigned" = 6,652 sessions / 83 orders / 434k. Needs an owner decision: ask Paid Media to check Meta UTMs.
+
+## 2026-12-09 PRIORITY CAMPAIGN (Founder): be #1 on Google for leather jackets in Pakistan
+Plan: ops/marketing/seo/JACKETS_PAKISTAN_NO1_PLAN.md. Tracker: RANK_TRACKER.md. Executor task: "Jackets #1 Pakistan" Mon+Thu 12:23 PKT. This outranks other SEO rows (wallet/bag/etc.) until the Jan 8 review.
+Next 3 actions: (1) PDP-to-collection links + anchor audit, (2) read Dec 11 price-title test, (3) link-target research and outreach pack for team.
