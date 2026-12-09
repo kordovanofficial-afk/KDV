@@ -36,3 +36,7 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 - Titles/meta on jacket PDPs and collections already carry price (set earlier); NOT touched, Dec 11 CTR check is running and edits would confound it.
 - Fixed: CTA block on jackets/wallets guides (see store-cro LOG).
 - Open, not fixable from here: GA4 "(not set)" source = 6,670 sessions at 5.9% engagement but 85 purchases (tracking attribution artifact, not real traffic loss); "Lifetime warranty" appears in jacket SEO descriptions with no sourced claim (Founder-only decision); blog <title> ignores SEO metafield.
+
+## 2026-12-09 blog SEO title/meta fix
+- Finding: the theme already honours `global.title_tag/description_tag` (live read-back on 5 articles). Real gap = 8 articles had no title and/or description, so Google got the long article title or a raw body excerpt.
+- Set via metafieldsSet: titles for top-10 wallet brands, top leather brands, laptop bags, handbag cleaning, dress shoes, women's wallets, leather care; descriptions for the same three guides plus the jacket price guide. Jacket price TITLE left unchanged (Dec 11 CTR check). Old 2024 sale/intro posts untouched. Before value: all were null.
