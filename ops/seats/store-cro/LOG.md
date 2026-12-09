@@ -57,3 +57,6 @@ File: snippets/pdp-main.liquid only (+ id="size-guide" on the size guide section
 - Read-back live: empty cart and wallet-only cart keep "Cash on delivery nationwide"; jacket+wallet cart shows "Made to order · paid online"; home page unchanged.
 - Before-value: ops/seats/store-cro/before/2026-12-08c/site-header.liquid. Revert = restore that file on kordovan.
 - Deliberately left: home/collection pages still say COD nationwide when the cart has an MTO piece (a wallet shopper may still want COD for a separate order).
+
+## 2026-12-09 jackets "Why this jacket is paid online" block (LIVE, kordovan 4c25659)
+Founder yes Dec 9. snippets/pdp-main.liquid only, jackets with made_to_order=true, above Add to Cart. CQRO RETURNED one phrase -> fixed ("Top-grain sheepskin as standard", because PDPs offer cow hide as an option) + gated on made_to_order. Warranty line left out (source unconfirmed). Before-value: before/2026-12-09/pdp-main.liquid. Live read-back OK on the Rebel cafe racer PDP. Watch: jackets collection ATC (1.7% now, target >3%); revert if <1.5% over 7 days (Dec 16).
