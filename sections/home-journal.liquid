@@ -9,7 +9,7 @@
 {%- liquid
   assign blog_handles = 'jackets,news,wallets,news,jackets' | split: ','
   assign art_handles = 'leather-jacket-price-in-pakistan,best-leather-gloves-for-men-in-pakistan,leather-wallet-price-in-pakistan,real-vs-fake-leather-how-to-check,leather-jacket-size-guide-for-men-in-pakistan' | split: ','
-  assign kickers = 'Jackets · Price guide,Gloves · Buying guide,Wallets · Price guide,Real leather · 8 checks,Jackets · Size guide' | split: ','
+  assign kickers = 'Jackets · Prices,Gloves · Guide,Wallets · Prices,Real leather,Jackets · Sizing' | split: ','
   assign blurbs = 'What a real leather jacket costs in Pakistan, what each price band buys, and where our sheepskin jackets sit.|Price bands, leather types, how to size your hand and spot fake gloves.|What real leather wallets cost, band by band, and how to choose.|Eight simple checks to tell real leather from PU before you pay.|How to measure your chest and read the size chart, with our real measurements.' | split: '|'
 -%}
 <section class="kv-home kv-section kv-jrn" aria-labelledby="kv-jrn-h">
@@ -60,10 +60,10 @@
 .kv-jc{position:relative;display:flex;align-items:flex-end;overflow:hidden;border-radius:10px;background:#241C16;color:#F7F2EA;text-decoration:none;isolation:isolate;}
 .kv-jc--lg{grid-column:1;grid-row:1 / span 2;}
 .kv-jc__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s cubic-bezier(.25,.46,.45,.94);}
-.kv-jc__g{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,12,7,.05) 30%,rgba(20,12,7,.55) 62%,rgba(20,12,7,.92));}
+.kv-jc__g{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,12,7,0) 0%,rgba(20,12,7,.45) 38%,rgba(20,12,7,.86) 62%,rgba(20,12,7,.96));}
 .kv-jc__c{display:flex;flex-direction:column;gap:8px;padding:24px;width:100%;}
-.kv-jc__k{font-family:var(--kv-body,'Inter',sans-serif);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#D8C39A;}
-.kv-jc__t{font-family:var(--kv-heading,'Fraunces',Georgia,serif);font-weight:500;font-size:19px;line-height:1.25;color:#F7F2EA;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
+.kv-jc__k{font-family:var(--kv-body,'Inter',sans-serif);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#E8D5AE;text-shadow:0 1px 6px rgba(0,0,0,.45);}
+.kv-jc__t{text-shadow:0 1px 10px rgba(0,0,0,.35);font-family:var(--kv-heading,'Fraunces',Georgia,serif);font-weight:500;font-size:19px;line-height:1.25;color:#F7F2EA;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
 .kv-jc--lg .kv-jc__t{font-size:clamp(24px,2.6vw,34px);-webkit-line-clamp:4;}
 .kv-jc__b{font-size:15px;line-height:1.55;color:rgba(247,242,234,.82);max-width:46ch;}
 .kv-jc__lk{display:inline-flex;align-items:center;gap:8px;margin-top:4px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#C08B5C;}
@@ -83,6 +83,7 @@
   .kv-jc--lg{flex:1 1 100%;min-height:340px;}
   .kv-jc:not(.kv-jc--lg){flex:1 1 calc(50% - 7px);min-height:230px;}
   .kv-jc__c{padding:16px;gap:6px;}
+  .kv-jc__k{font-size:10px;letter-spacing:.12em;}
   .kv-jc__t{font-size:15px;-webkit-line-clamp:4;}
   .kv-jc--lg .kv-jc__t{font-size:22px;}
   .kv-jc:not(.kv-jc--lg) .kv-jc__lk{font-size:11px;}
