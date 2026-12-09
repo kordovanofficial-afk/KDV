@@ -73,3 +73,8 @@ Founder yes. sections/site-header.liquid: "Guides" -> /blogs/news between Winter
 
 ## 2026-12-09 Guides hub page /pages/guides (LIVE)
 Founder yes. New page (Shopify page "Leather Guides", handle guides, id 166100730096, SEO title/description set) rendered by snippets/guides-hub.liquid via a 'guides' case in sections/main-page.liquid. Lists every article of the jackets, wallets, news, bags, shoes and handbags blogs (19 today, newest first, grouped, "sale" blog excluded; branded text tile when an article has no photo); new articles appear automatically. Menu "Guides", footer "All guides" and the homepage Journal link now point here. Read-back: 200, 19 cards / 4 sections on desktop and mobile (mobile = 2 across, swipe chips). Known nit: on phones the date sits on its own line with a leading dot. Watch: GA4 views of /pages/guides and clicks into articles; revert = remove the 'guides' case and repoint the 3 links to /blogs/news. Before-values: before/2026-12-09b/ (main-page, site-footer.v1, home-journal.v1).
+
+## 2026-12-09 — Article CTA block (SEO deep dive fix)
+- Finding: top-10-leather-jacket-brands article = 833 GA4 sessions, 0 transactions; no sales path beyond a footer line.
+- Fix (LIVE, kordovan): `sections/main-article.liquid` adds a "Shop jackets / wallets" CTA under every article in blogs `jackets` and `wallets`. Before-value: `before/2026-12-09c/main-article.liquid`.
+- Read-back: CTA present on jackets + wallets guides, absent on news blog. Revert if jackets-guide -> collection clicks stay flat by Dec 16.
