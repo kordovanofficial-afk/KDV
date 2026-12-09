@@ -100,3 +100,6 @@ One entry per nightly run (23:30 PKT). Last-read timestamp at the bottom of each
 - Replied to Tahir (window open): thanked, asked hats restock order status/ETA and daily STORE SALES. Queued Nov 26 items marked in PENDING_WHATSAPP.md.
 - 2026-12-06: Gloves stock set to Tahir's Dec 5 count after Founder yes; read back matches (details: gloves_stock_2026-12-06.md).
 - 2026-12-06 ~10:35 PKT: Tahir replied (Dec 5 night): cowboy hats restock "by the end of next week" (inshaAllah). At 09:42 PKT he wrote: answer already given, don't ask the same question again and again. Sent a polite apology + only the daily STORE SALES ask. NO further nudges today. Founder to decide how to handle friction (one consolidated message/day max).
+
+## Nightly run 2026-12-09 23:30 PKT
+- WhatsApp last 24h: no inbound or outbound messages (Kapso list empty since 2026-12-08 18:30Z). No STORE SALES, nothing applied to stock, no replies sent, no queued messages sent (all windows closed).
