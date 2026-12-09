@@ -7,9 +7,10 @@
   Revert: ops/seats/store-cro/before/2026-12-09b/ (remove "journal" from templates/index.json).
 {%- endcomment -%}
 {%- liquid
-  assign pairs = 'jackets|leather-jacket-price-in-pakistan,news|best-leather-gloves-for-men-in-pakistan,wallets|leather-wallet-price-in-pakistan,news|real-vs-fake-leather-how-to-check,jackets|leather-jacket-size-guide-for-men-in-pakistan' | split: ','
+  assign blog_handles = 'jackets,news,wallets,news,jackets' | split: ','
+  assign art_handles = 'leather-jacket-price-in-pakistan,best-leather-gloves-for-men-in-pakistan,leather-wallet-price-in-pakistan,real-vs-fake-leather-how-to-check,leather-jacket-size-guide-for-men-in-pakistan' | split: ','
   assign kickers = 'Jackets · Price guide,Gloves · Buying guide,Wallets · Price guide,Real leather · 8 checks,Jackets · Size guide' | split: ','
-  assign blurbs = 'What a real leather jacket costs in Pakistan, what each price band buys, and where our sheepskin jackets sit.,Price bands, leather types, how to size your hand and spot fake gloves.,What real leather wallets cost, band by band, and how to choose.,Eight simple checks to tell real leather from PU before you pay.,How to measure your chest and read the size chart, with our real measurements.' | split: ','
+  assign blurbs = 'What a real leather jacket costs in Pakistan, what each price band buys, and where our sheepskin jackets sit.|Price bands, leather types, how to size your hand and spot fake gloves.|What real leather wallets cost, band by band, and how to choose.|Eight simple checks to tell real leather from PU before you pay.|How to measure your chest and read the size chart, with our real measurements.' | split: '|'
 -%}
 <section class="kv-home kv-section kv-jrn" aria-labelledby="kv-jrn-h">
   <div class="kv-wrap">
@@ -20,22 +21,23 @@
     </div>
 
     <div class="kv-jrn__grid">
-      {%- for pair in pairs -%}
-        {%- assign parts = pair | split: '|' -%}
-        {%- assign found = nil -%}
-        {%- for a in blogs[parts[0]].articles -%}
-          {%- if a.handle == parts[1] -%}{%- assign found = a -%}{%- break -%}{%- endif -%}
+      {%- for ah in art_handles -%}
+        {%- assign idx = forloop.index0 -%}
+        {%- assign blog_obj = blogs[blog_handles[idx]] -%}
+        {%- assign found = blank -%}
+        {%- for a in blog_obj.articles -%}
+          {%- if a.handle == ah -%}{%- assign found = a -%}{%- endif -%}
         {%- endfor -%}
-        {%- if found -%}
-          <a class="kv-jc{% if forloop.first %} kv-jc--lg{% endif %}" href="{{ found.url }}">
+        {%- if found != blank -%}
+          <a class="kv-jc{% if idx == 0 %} kv-jc--lg{% endif %}" href="{{ found.url }}">
             {%- if found.image -%}
               <img class="kv-jc__img" src="{{ found.image | image_url: width: 1000 }}" alt="{{ found.image.alt | default: found.title | escape }}" width="1000" height="{{ 1000 | divided_by: found.image.aspect_ratio | round }}" loading="lazy">
             {%- endif -%}
             <span class="kv-jc__g"></span>
             <span class="kv-jc__c">
-              <span class="kv-jc__k">{{ kickers[forloop.index0] }}</span>
+              <span class="kv-jc__k">{{ kickers[idx] }}</span>
               <span class="kv-jc__t">{{ found.title }}</span>
-              {%- if forloop.first -%}<span class="kv-jc__b">{{ blurbs[forloop.index0] }}</span>{%- endif -%}
+              {%- if idx == 0 -%}<span class="kv-jc__b">{{ blurbs[idx] }}</span>{%- endif -%}
               <span class="kv-jc__lk">Read the guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </span>
           </a>
