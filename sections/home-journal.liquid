@@ -20,14 +20,14 @@
       <p class="kv-jrn__sub">{{ section.settings.subtitle | default: 'Price guides, size charts and leather checks, written from the pieces we make and sell.' }}</p>
     </div>
 
-    <!-- jrn-dbg news={{ blogs.news.articles.size }} first={{ blogs.news.articles.first.handle }} jackets={{ blogs.jackets.articles.size }} handles={{ art_handles.size }} blogs={{ blogs.size }} -->
     <div class="kv-jrn__grid">
       {%- for ah in art_handles -%}
         {%- assign idx = forloop.index0 -%}
         {%- assign blog_obj = blogs[blog_handles[idx]] -%}
+        {%- assign want = blog_handles[idx] | append: '/' | append: ah -%}
         {%- assign found = blank -%}
         {%- for a in blog_obj.articles -%}
-          {%- if a.handle == ah -%}{%- assign found = a -%}{%- endif -%}
+          {%- if a.handle == want -%}{%- assign found = a -%}{%- endif -%}
         {%- endfor -%}
         {%- if found != blank -%}
           <a class="kv-jc{% if idx == 0 %} kv-jc--lg{% endif %}" href="{{ found.url }}">
