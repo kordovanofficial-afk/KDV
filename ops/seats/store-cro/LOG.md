@@ -32,3 +32,8 @@ File: snippets/pdp-main.liquid only (+ id="size-guide" on the size guide section
 - Files (LIVE, kordovan): snippets/pdp-main.liquid (badge, accordion, guarantee section), snippets/our-story.liquid. Before-values: before/2026-12-09d/. Read-back OK on a jacket PDP + About page; "no questions asked" gone from PDP.
 - Not changed: short badges ("Lifetime warranty") in cart/drawer/SEO; returns.liquid pillar (already says manufacturing defect).
 - Watch: vegan/faux items (e.g. Diva vegan bag) must not show "genuine leather does not crack" wording; check if any such PDP is live.
+
+## 2026-12-09 — Vegan/faux audit + warranty gate
+- Audit of all ~170 active products (custom.material): 3 non-genuine live: The Diva Tote | Vegan, The Vibe LITE | Vegan, A4 Handle Folio | Bali (faux/vegan). Urban Rider jacket has a faux collar (already worded "plush collar").
+- Fix (LIVE): snippets/pdp-main.liquid gates the new warranty wording on material containing "vegan"/"faux"; those 3 PDPs show the plain manufacturing-defect line. Before-value: before/2026-12-09d/pdp-main.liquid.v2. Read-back: 3 vegan PDPs OK, jacket PDP unchanged.
+- OPEN (Founder): do the 3 vegan items keep "Lifetime warranty" badge? Scope Founder gave covers real leather cracking/flaking only. Badges (lines ~163/266, cart, drawer, JSON-LD) untouched.
