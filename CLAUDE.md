@@ -64,6 +64,7 @@ Quality guard: before-value file for every customer-facing change; CQRO rule che
 
 ## KEY FACTS
 - Dec 2026 Meta budget 5,000/day (Founder Nov 27). GA4 property 422976817 live via the Kordovan GSC connector (`ga4_report`, `ga4_realtime`); GSC `siteUrl` always `https://kordovanleather.com/`.
+- LIFETIME WARRANTY is a SOURCED claim (Founder, Dec 9 2026): covers leather that cracks or flakes (real top-grain leather does not) plus zippers, buttons and accessories. Does NOT cover cuts, damage or rough use. Keep it in copy; never extend it beyond this.
 - Free delivery over PKR 5,500; COD fee +Rs 250 (see Store CRO). Real RTO ~9-10%; lost-order rate 15-25%. Break-even real ROAS ~2.22x; Meta over-reports ~2.05x.
 - Active plans: `ops/PLAN_2026-11-12_to_12-31.md`, `ops/marketing/seo/SEO_6MONTH_PLAN_2026-12_to_2027-05.md`, `ops/marketing/ads/CREATIVE_BATCH_PLAN_2026-12.md`.
 - Brand: `docs/brand/BRAND_MOODBOARD.md` (Quiet Heritage: Alabaster F7F2EA, Espresso 241C16, Cognac A0623A; Fraunces + Inter). Theme files stay at repo ROOT.
