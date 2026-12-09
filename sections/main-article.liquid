@@ -93,6 +93,21 @@
     <div class="kv-rte">
       {{ article.content }}
     </div>
+
+    {%- if blog.handle == 'jackets' or blog.handle == 'wallets' -%}
+      <aside class="kv-artcta" style="margin:32px 0 8px;padding:20px 22px;background:#F7F2EA;border:1px solid #DDD2C0;border-left:4px solid #A0623A;">
+        {%- if blog.handle == 'jackets' -%}
+          <p style="margin:0 0 6px;font-family:Fraunces,Georgia,serif;font-size:20px;color:#241C16;">Ready for a real leather jacket?</p>
+          <p style="margin:0 0 12px;color:#5b5147;">Top-grain sheepskin as standard, handcrafted in Pakistan and made to order in your size.</p>
+          <a href="/collections/mens-leather-jackets" style="display:inline-block;background:#241C16;color:#F7F2EA;padding:11px 20px;text-decoration:none;font-size:13px;letter-spacing:.08em;text-transform:uppercase;">Shop men's jackets</a>
+          <a href="/collections/womens-leather-jackets" style="display:inline-block;margin-left:10px;color:#A0623A;font-size:14px;">Women's jackets →</a>
+        {%- else -%}
+          <p style="margin:0 0 6px;font-family:Fraunces,Georgia,serif;font-size:20px;color:#241C16;">Found your wallet?</p>
+          <p style="margin:0 0 12px;color:#5b5147;">Genuine leather wallets, handcrafted in Pakistan. Free delivery over Rs 5,500.</p>
+          <a href="/collections/mens-leather-wallets" style="display:inline-block;background:#241C16;color:#F7F2EA;padding:11px 20px;text-decoration:none;font-size:13px;letter-spacing:.08em;text-transform:uppercase;">Shop wallets</a>
+        {%- endif -%}
+      </aside>
+    {%- endif -%}
   </div>
 
   <div class="kv-article__foot">
