@@ -52,6 +52,10 @@
         "title": "Shop by Category"
       }
     },
+    "journal": {
+      "type": "home-journal",
+      "settings": {}
+    },
     "testimonials": {
       "type": "testimonials",
       "disabled": true,
@@ -81,6 +85,7 @@
     "bestsellers",
     "brand_story",
     "featured_collections",
+    "journal",
     "testimonials",
     "email_signup"
   ]
