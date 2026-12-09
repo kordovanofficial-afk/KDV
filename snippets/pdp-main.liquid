@@ -214,6 +214,18 @@
           </div>
         {%- endif -%}
 
+        {%- comment -%}
+          Dec 9 proof block (Founder yes Dec 9). Jackets only, just above Add to Cart.
+          Every claim already appears elsewhere on this page. No warranty line until its
+          source is confirmed. Revert: ops/seats/store-cro/before/2026-12-09/pdp-main.liquid
+        {%- endcomment -%}
+        {%- if product.type contains 'Jacket' -%}
+          <div class="kv-whypaid" style="margin:0 0 14px;padding:12px 14px;border:1px solid #E2D8C8;border-radius:10px;background:#FBF7F0;font-size:14px;line-height:1.5;color:#241C16">
+            <b style="display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#A0623A;margin-bottom:4px">Why this jacket is paid online</b>
+            Top-grain sheepskin, handcrafted in Pakistan. It is cut to your size alone and cannot be resold if refused at the door, so payment starts the work. Pay by card or JazzCash. About 3 weeks to your door.
+          </div>
+        {%- endif -%}
+
         <div class="kv-pdp__buyrow">
           <div class="product-atc__quantity product-atc__qty" aria-label="Quantity">
             <button type="button" class="product-atc__qty-btn" data-action="minus" aria-label="Decrease quantity">−</button>
