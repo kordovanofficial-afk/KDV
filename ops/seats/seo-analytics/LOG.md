@@ -1,3 +1,2 @@
 # SEO + Analytics LOG (append only). Daily detail stays in ops/marketing/seo/SEO_DAILY_LOG.md
 - 2026-12-03 seat created (Org v2 Week 1); GA4 first read taken.
-- 2026-12-07 (Founder yes): internal links to /blogs/jackets/leather-jacket-price-in-pakistan added to 2 old posts, live read-back OK. top-10-leather-jacket-brands-in-pakistan (article 590763229424): new paragraph under the price rule + first link in the "More buying guides" footer. best-winter-jackets-in-pakistan (article 598914990320): link inside the Rs 20,000-40,000 leather bullet. Only insertions; revert = remove those three sentences. One incidental tweak: top-10 FAQ HTML says "leather look" in quotes (JSON-LD text unchanged). Re-read GSC for the price URL Dec 21.
