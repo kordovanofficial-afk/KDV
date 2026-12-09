@@ -60,3 +60,6 @@ File: snippets/pdp-main.liquid only (+ id="size-guide" on the size guide section
 
 ## 2026-12-09 jackets "Why this jacket is paid online" block (LIVE, kordovan 4c25659)
 Founder yes Dec 9. snippets/pdp-main.liquid only, jackets with made_to_order=true, above Add to Cart. CQRO RETURNED one phrase -> fixed ("Top-grain sheepskin as standard", because PDPs offer cow hide as an option) + gated on made_to_order. Warranty line left out (source unconfirmed). Before-value: before/2026-12-09/pdp-main.liquid. Live read-back OK on the Rebel cafe racer PDP. Watch: jackets collection ATC (1.7% now, target >3%); revert if <1.5% over 7 days (Dec 16).
+
+## 2026-12-09 jackets collection WhatsApp line: already live, nothing to build
+Founder asked to build it. It has been live since Dec 8 (kordovan 1f56c03, sections/main-collection.liquid, "Not sure of your size? WhatsApp us your chest and shoulder"). Read back on /collections/mens-leather-jackets: present. Session branch copy had a stray unsourced "Lifetime warranty" in the collection strip; resynced that file to kordovan (no warranty). Watch: collection add-to-cart rate (1.7% now, target >3%; revert both jacket blocks if <1.5% over 7 days, Dec 16).
