@@ -1,0 +1,107 @@
+{%- comment -%}
+  The Kordovan Journal (Dec 9 2026, Founder ask: customers landing on the site had no way into the blog).
+  Five hand-picked guides, one featured. Blog + handle pairs are hardcoded (same reason as
+  featured-collections: theme-editor sync strips block settings). Title and image are read live from
+  the article, so a retitled article updates here. If an article is missing it is skipped.
+  Kickers/blurbs are hand-written and contain only facts already in the article.
+  Revert: ops/seats/store-cro/before/2026-12-09b/ (remove "journal" from templates/index.json).
+{%- endcomment -%}
+{%- liquid
+  assign blog_handles = 'jackets,news,wallets,news,jackets' | split: ','
+  assign art_handles = 'leather-jacket-price-in-pakistan,best-leather-gloves-for-men-in-pakistan,leather-wallet-price-in-pakistan,real-vs-fake-leather-how-to-check,leather-jacket-size-guide-for-men-in-pakistan' | split: ','
+  assign kickers = 'Jackets · Prices,Gloves · Guide,Wallets · Prices,Real leather,Jackets · Sizing' | split: ','
+  assign blurbs = 'What a real leather jacket costs in Pakistan, what each price band buys, and where our sheepskin jackets sit.|Price bands, leather types, how to size your hand and spot fake gloves.|What real leather wallets cost, band by band, and how to choose.|Eight simple checks to tell real leather from PU before you pay.|How to measure your chest and read the size chart, with our real measurements.' | split: '|'
+-%}
+<section class="kv-home kv-section kv-jrn" aria-labelledby="kv-jrn-h">
+  <div class="kv-wrap">
+    <div class="kv-shead">
+      <span class="kv-eyebrow">{{ section.settings.eyebrow | default: 'The Kordovan Journal' }}</span>
+      <h2 id="kv-jrn-h">{{ section.settings.title | default: 'Straight answers, before you buy' }}</h2>
+      <p class="kv-jrn__sub">{{ section.settings.subtitle | default: 'Price guides, size charts and leather checks, written from the pieces we make and sell.' }}</p>
+    </div>
+
+    <div class="kv-jrn__grid">
+      {%- for ah in art_handles -%}
+        {%- assign idx = forloop.index0 -%}
+        {%- assign blog_obj = blogs[blog_handles[idx]] -%}
+        {%- assign want = blog_handles[idx] | append: '/' | append: ah -%}
+        {%- assign found = blank -%}
+        {%- for a in blog_obj.articles -%}
+          {%- if a.handle == want -%}{%- assign found = a -%}{%- endif -%}
+        {%- endfor -%}
+        {%- if found != blank -%}
+          <a class="kv-jc{% if idx == 0 %} kv-jc--lg{% endif %}" href="{{ found.url }}">
+            {%- if found.image -%}
+              <img class="kv-jc__img" src="{{ found.image | image_url: width: 1000 }}" alt="{{ found.image.alt | default: found.title | escape }}" width="1000" height="{{ 1000 | divided_by: found.image.aspect_ratio | round }}" loading="lazy">
+            {%- endif -%}
+            <span class="kv-jc__g"></span>
+            <span class="kv-jc__c">
+              <span class="kv-jc__k">{{ kickers[idx] }}</span>
+              <span class="kv-jc__t">{{ found.title }}</span>
+              {%- if idx == 0 -%}<span class="kv-jc__b">{{ blurbs[idx] }}</span>{%- endif -%}
+              <span class="kv-jc__lk">Read the guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </span>
+          </a>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+
+    <div class="kv-jrn__more">
+      <a class="kv-btn-text" href="{{ section.settings.cta_url | default: '/blogs/news' }}">{{ section.settings.cta_text | default: 'Browse all guides' }}</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.kv-jrn{background:var(--parchment,#ECE3D4);}
+.kv-jrn .kv-shead{margin-bottom:44px;}
+.kv-jrn__sub{margin:14px auto 0;max-width:520px;font-size:16px;line-height:1.6;color:var(--walnut,#4A3528);}
+.kv-jrn__grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;grid-template-rows:repeat(2,300px);gap:20px;}
+.kv-jc{position:relative;display:flex;align-items:flex-end;overflow:hidden;border-radius:10px;background:#241C16;color:#F7F2EA;text-decoration:none;isolation:isolate;}
+.kv-jc--lg{grid-column:1;grid-row:1 / span 2;}
+.kv-jc__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s cubic-bezier(.25,.46,.45,.94);}
+.kv-jc__g{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,12,7,0) 0%,rgba(20,12,7,.45) 38%,rgba(20,12,7,.86) 62%,rgba(20,12,7,.96));}
+.kv-jc__c{display:flex;flex-direction:column;gap:8px;padding:24px;width:100%;}
+.kv-jc__k{font-family:var(--kv-body,'Inter',sans-serif);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#E8D5AE;text-shadow:0 1px 6px rgba(0,0,0,.45);}
+.kv-jc__t{text-shadow:0 1px 10px rgba(0,0,0,.35);font-family:var(--kv-heading,'Fraunces',Georgia,serif);font-weight:500;font-size:19px;line-height:1.25;color:#F7F2EA;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
+.kv-jc--lg .kv-jc__t{font-size:clamp(24px,2.6vw,34px);-webkit-line-clamp:4;}
+.kv-jc__b{font-size:15px;line-height:1.55;color:rgba(247,242,234,.82);max-width:46ch;}
+.kv-jc__lk{display:inline-flex;align-items:center;gap:8px;margin-top:4px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#C08B5C;}
+.kv-jc__lk svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s;}
+.kv-jc:hover .kv-jc__img{transform:scale(1.05);}
+.kv-jc:hover .kv-jc__lk svg{transform:translateX(4px);}
+.kv-jc:focus-visible{outline:2px solid #A0623A;outline-offset:3px;}
+.kv-jrn__more{text-align:center;margin-top:40px;}
+@media (max-width:1024px){
+  .kv-jrn__grid{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:260px;}
+  .kv-jc--lg{grid-column:1 / -1;grid-row:auto;min-height:340px;}
+}
+@media (max-width:640px){
+  .kv-jrn.kv-section{padding:64px 0;}
+  .kv-jrn .kv-shead{margin-bottom:28px;}
+  .kv-jrn__grid{display:flex;flex-wrap:wrap;gap:14px;}
+  .kv-jc--lg{flex:1 1 100%;min-height:340px;}
+  .kv-jc:not(.kv-jc--lg){flex:1 1 calc(50% - 7px);min-height:230px;}
+  .kv-jc__c{padding:16px;gap:6px;}
+  .kv-jc__k{font-size:10px;letter-spacing:.12em;}
+  .kv-jc__t{font-size:15px;-webkit-line-clamp:4;}
+  .kv-jc--lg .kv-jc__t{font-size:22px;}
+  .kv-jc:not(.kv-jc--lg) .kv-jc__lk{font-size:11px;}
+  .kv-jrn__more{margin-top:28px;}
+}
+@media (prefers-reduced-motion:reduce){.kv-jc__img,.kv-jc__lk svg{transition:none;}.kv-jc:hover .kv-jc__img{transform:none;}}
+</style>
+
+{% schema %}
+{
+  "name": "Journal (guides)",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow text", "default": "The Kordovan Journal" },
+    { "type": "text", "id": "title", "label": "Section title", "default": "Straight answers, before you buy" },
+    { "type": "text", "id": "subtitle", "label": "Subtitle", "default": "Price guides, size charts and leather checks, written from the pieces we make and sell." },
+    { "type": "text", "id": "cta_text", "label": "Link text", "default": "Browse all guides" },
+    { "type": "url", "id": "cta_url", "label": "Link URL" }
+  ],
+  "presets": [{ "name": "Journal (guides)" }]
+}
+{% endschema %}
