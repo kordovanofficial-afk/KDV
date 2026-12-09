@@ -20,6 +20,7 @@
       <p class="kv-jrn__sub">{{ section.settings.subtitle | default: 'Price guides, size charts and leather checks, written from the pieces we make and sell.' }}</p>
     </div>
 
+    <!-- jrn-dbg news={{ blogs.news.articles.size }} first={{ blogs.news.articles.first.handle }} jackets={{ blogs.jackets.articles.size }} handles={{ art_handles.size }} blogs={{ blogs.size }} -->
     <div class="kv-jrn__grid">
       {%- for ah in art_handles -%}
         {%- assign idx = forloop.index0 -%}
