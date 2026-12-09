@@ -1,0 +1,37 @@
+# Outreach target list (started Dec 9 2026). Only publicly listed business contacts. NEVER guess emails.
+Status: LEAD = found, contact email not yet verified from their own contact page. Fill "Contact" before sending.
+
+## A. Publishers / backlinks (jackets + leather)
+| Org | Page / URL | Why | Contact | Status |
+|---|---|---|---|---|
+| ProPakistani | propakistani.pk/how-to/10-best-leather-jackets-brands-in-pakistan/ | the top ranking jacket list; ask to be considered | ? | LEAD |
+| ProPakistani | propakistani.pk/how-to/5-best-jacket-brands-in-pakistan/ | same | ? | LEAD |
+| Graana blog | graana.com/blog/top-jackets-brands-in-pakistan | jackets list | ? | LEAD |
+| Brandsynario | brandsynario.com (lifestyle) | fashion/lifestyle features | ? | LEAD |
+| Good Times PK | goodtimes.com.pk/blogs | lifestyle blog | ? | LEAD |
+| Glossetc | glossetc.com | fashion/lifestyle magazine | ? | LEAD |
+| Fashion Magazine PK | has a write-for-us page | guest post | ? | LEAD |
+| Express Tribune lifestyle | tribune.com.pk | features | ? | LEAD |
+| (Skip: fresherslive = India) |
+
+## B. Corporate gifting (buyers + resellers)
+| Org | URL | Angle | Contact | Status |
+|---|---|---|---|---|
+| Giftlee Corporate | corporate.giftlee.pk | gifting platform, could list our branded wallets | ? | LEAD |
+| LALS | (Dawn feature) | gifting firm serving top companies, partner for leather | ? | LEAD |
+Competitors, NOT targets: Julke, Mahi Leather, Nadeem Intertrade.
+
+## C. Event + wedding planners (groom/groomsmen gifts, corporate events)
+| Org | City | Contact | Status |
+|---|---|---|---|
+| Nizam Event Planners | KHI/LHE/ISB | ? | LEAD |
+| The Wedders Event Planners | KHI | ? | LEAD |
+| Dawat Event Management | KHI | ? | LEAD |
+| Lumineux Event Management | LHE/ISB | ? | LEAD |
+| Shadiyana (platform + expos) | ISB | ? | LEAD |
+| Occasions (G-8 Markaz) | ISB | ? | LEAD |
+More from: citybook.pk top-10 Islamabad, graana top event planners Karachi, brandsynario Lahore planners, clutch/manifest PK event lists.
+
+## D. Still to research (next runs)
+Corporate buyers (HR/admin/marketing heads: banks, telecom, FMCG, agencies, law firms, universities, hospitals) and Founder's existing clients for repeat/referral (PAF, Navy, Fatima, Ufone: only as warm contacts, ask Founder).
+Order of work: verify contact emails from each org's own site, then send a 3-5 test after Founder OK.
