@@ -1,5 +1,5 @@
 # PLAN: Be #1 on Google for leather jackets in Pakistan (Founder, Dec 9 2026)
-Owner: SEO + Analytics seat. Executor: scheduled task "Jackets #1 Pakistan" (Mon + Thu 12:23 PKT) + the existing 10:13 daily SEO and 10:41 blog tasks (which must prefer this plan's rows).
+Owner: SEO + Analytics seat. Executor: scheduled task "Jackets #1 Pakistan" `trig_01Jk6yUS4uuhQCjkTN54iLCK` (Mon + Thu 12:23 PKT, runs in this session so it has GSC + Shopify) + the existing 10:13 daily SEO and 10:41 blog tasks (which must prefer this plan's rows).
 Rules: CLAUDE.md hard rules apply (free only; no Karachi in new copy; supplier-made wording; no fake reviews; Meta policy words; jackets are top-grain; lifetime warranty scope; before-value + CQRO + read-back + log). Founder input = zero unless the item is on the FOUNDER-ONLY list (prices, discounts, spend, refunds, MTO terms, fake claims).
 
 ## 1. Scoreboard (baseline GSC Nov 11–Dec 8, Pakistan queries)
