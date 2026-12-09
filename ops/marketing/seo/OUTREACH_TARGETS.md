@@ -35,3 +35,9 @@ More from: citybook.pk top-10 Islamabad, graana top event planners Karachi, bran
 ## D. Still to research (next runs)
 Corporate buyers (HR/admin/marketing heads: banks, telecom, FMCG, agencies, law firms, universities, hospitals) and Founder's existing clients for repeat/referral (PAF, Navy, Fatima, Ufone: only as warm contacts, ask Founder).
 Order of work: verify contact emails from each org's own site, then send a 3-5 test after Founder OK.
+
+## FOUNDER RULINGS (Dec 9 2026)
+- DO NOT contact existing clients (PAF, Army, Navy, Pak Fans, Fatima Group/Fertilizer, Ufone and other past clients).
+- DO NOT contact anyone in leather or any manufacturer (competitors or potential copycats).
+- Think big: target big pharma, telecoms (excluding Ufone), MNCs, banks, hotels, airlines, FMCG, auto, real estate developers, universities, hospitals.
+- Verify the public contact from the company's own site before any send. Founder approves the first batch.
