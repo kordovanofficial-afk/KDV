@@ -88,3 +88,10 @@ Founder yes. New page (Shopify page "Leather Guides", handle guides, id 16610073
 - Finding: top-10-leather-jacket-brands article = 833 GA4 sessions, 0 transactions; no sales path beyond a footer line.
 - Fix (LIVE, kordovan): `sections/main-article.liquid` adds a "Shop jackets / wallets" CTA under every article in blogs `jackets` and `wallets`. Before-value: `before/2026-12-09c/main-article.liquid`.
 - Read-back: CTA present on jackets + wallets guides, absent on news blog. Revert if jackets-guide -> collection clicks stay flat by Dec 16.
+
+## 2026-12-10 URGENT: Checkout button hidden in mobile cart drawer (iOS Safari)
+- Cause: `.cart-drawer` used `height:100vh`; on iPhone Safari 100vh includes the area behind the bottom toolbar, so the footer (Checkout) sat under it. MTO carts have the longest footer, so jackets were hit hardest.
+- Fix LIVE (commit 4ef2eb4 on kordovan): `height:100dvh; max-height:100dvh`, footer `padding-bottom: calc(18px + env(safe-area-inset-bottom))` in assets/home.css.
+- Before-value: ops/seats/store-cro/before/2026-12-10b/home.css
+- Verified: iPhone 13 emulation, reacher in cart: drawer 664px in 664px viewport, Checkout button bottom 580px (visible).
+- TODO: Founder real-device test; read jacket add-to-cart -> checkout rate, revert check Dec 16.
