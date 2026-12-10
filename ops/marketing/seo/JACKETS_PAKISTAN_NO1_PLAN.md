@@ -61,8 +61,8 @@ Tracking: `ops/seats/seo-analytics/RANK_TRACKER.md` updated every Monday from `g
 6. Founder gets ONE line in the Monday scorecard (core avg position, clicks, links won). Ask only for FOUNDER-ONLY items.
 
 ## 5. Task list (check off in STATE.md; dates are targets)
-- [ ] Dec 10: create RANK_TRACKER.md with baseline above
-- [ ] Dec 10-12: PDP-to-collection breadcrumb/link + anchor-text audit of all guides
+- [x] Dec 10: create RANK_TRACKER.md with baseline above
+- [x] Dec 10-12: PDP-to-collection breadcrumb/link + anchor-text audit of all guides (done Dec 10: no change needed, see SEO_DAILY_LOG)
 - [ ] Dec 11: read price-title CTR test; roll winner to siblings
 - [ ] Dec 12-15: link-target research (30 PK sites), emails drafted for team to send
 - [ ] Dec 15: pitch to ProPakistani-style listicles for inclusion/update
