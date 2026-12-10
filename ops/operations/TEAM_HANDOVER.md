@@ -103,3 +103,4 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Waiting on Founder: confirm "Rs 10,000 total" = total Meta daily cap; Vault dimensions/lining; wallet benefits (Thomas/Shelby/Truckkr); request indexing in Search Console for the jacket size guide + Vault + Armour URLs.
 - Next check-in Dec 7.
 - Dec 5: Founder CONFIRMED 'Rs 10,000 total' = total daily Meta cap (room for new content). Closed from the waiting list.
+- Dec 8: Founder | downloads/Founder_Jacket_Decisions_Dec8.md | 3 yes/no jacket-page decisions (size block already live; why-paid-online; WhatsApp help on collection) | open

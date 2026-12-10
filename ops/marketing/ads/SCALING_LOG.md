@@ -119,3 +119,57 @@ All four ACTIVE, no errors/disapprovals. Spend today / impr / clicks / Meta purc
 - Dec 5 so far: 2 orders (Rs 1,999 ig link-in-bio, Rs 3,450 h1_comparison), both COD pending.
 - No pause (nothing over its kill line), no budget move (72h lock to Dec 6; spend, not budget, is the constraint). Total unchanged; cap Rs 10,000/day not approached.
 - Next step (horizontal): Dec 6 dud read on #2-#7, then move idle Prospecting Dec 640/day to the first set with a verified Shopify order.
+
+## Dec 6 (Founder): lock cut 72h -> 48h; 5 ads paused on weak ATC/IC/CTR/CPC
+Paused (ad ids): 120256111332320428 rtw_gloves_chaidhaba (Rs 2,264, 1 sale, ROAS 0.97) | 120256327312000428 warm_clifford_objection (Rs 1,934, 0 sales) | 120256362840300428 tof_vault_colourpick (Rs 1,579, 0 ATC) | 120256397837030428 st_belt_tenyears (Rs 908, 0 ATC, CTR 1.16%) | 120256377921790428 test_gloves_split_solo (Rs 1,748, CTR 1.09%, 0 sales). Revert = activate.
+Watch (48h clock): st_gloves_gift_v1, st_mocha_twowallets_v1, st_vault_digging_v1, vault_stopdigging_solo_v1.
+Competitor scan (Ad Library, PK, Dec 6): titles only; they lean on discounts, free shipping, star ratings.
+
+## Dec 6 2026 (later): 4 new ads PUSHED (Founder: "push all four")
+Campaign KDV | TOF | Prospecting 120256055924930428. All ACTIVE, status PENDING_REVIEW / IN_PROCESS at read-back. Drafts empty after publish.
+| Ad | Ad id | Ad set | Creative | Image hash | UTM content |
+|---|---|---|---|---|---|
+| st_jacket_size10s_v1 | 120256431192760428 | 120256429704280428 (Rs 500/day) | 1100527786358916 | 201075e7db19a4a9fcbcbe0de768802d | st_jacket_size10s_v1 |
+| st_gloves_notallleather_v1 | 120256431193000428 | 120256431188750428 "Gloves creative lane (Dec 6)" (Rs 750/day) | 1640196000462742 | 9aa308a24f33da8739d572058e90a5bf | st_gloves_notallleather_v1 |
+| st_gloves_feeltexture_v1 | 120256431193070428 | same | 1182586844456847 | 5655519d0badbce98b84c0f634607c7d | st_gloves_feeltexture_v1 |
+| st_gloves_coldmorning_v1 | 120256431193090428 | same | 1643751387438111 | 108b2159d368ffd51f12cdd87f3d7684 | st_gloves_coldmorning_v1 |
+Budget read-back: +Rs 1,250/day. Sum of active ad-set budgets seen (7,460) + campaign-level (BOF 640, TOF-W 400) + new 1,250 = ~Rs 9,750/day, under the Rs 10,000 cap. Little headroom: no new spend without a pause.
+Judge at 48h (Dec 8 ~evening): ATC, IC, CTR, CPC; sales at ~Rs 1,500-2,000 gloves / Rs 4,000 jacket. Revert = pause ads.
+
+### Dec 6 evening
+gloves_feel_v1 500 -> 600 (read back 600). Prospecting Dec 640 -> 500 (read back 500; 400 rejected, below Meta minimum). Total about Rs9,710/day. 48h lock from now.
+
+### Dec 7 14:45 PKT check, st_gloves_feel_v1 (no change)
+Last 3 days: 2 purchases/day (Rs 11,200 / 8,100 / 4,650), spend Rs 128 / 566 / 647, CTR 2.2-3.0%, CPA about Rs 320. Passing. Did NOT raise 500 -> 1,000: already raised to 600 on Dec 6 evening, so the 48h raise lock runs to Dec 8 evening and the SOP caps a step at +20%. Reminder set Dec 8 20:30 PKT for 600 -> 720.
+
+## Dec 8 2026 scaling monitor (read only, no changes; 24h = Dec 7, Meta-reported)
+Account Rs 8,476 spend, 8 purchases, Rs 35,150 (4.15x Meta; real lower). Per ad (spend / CTR / purchases): Comparison 868 / 3.00% / 0 (1 ATC, 33 LPV) | Retarget bof_clean_v2 728 / 2.88% / 1 (5,300) | gloves_feel 710 / 2.67% / 1 (2,450) | vault_split_comparison 615 / 1.09% / 0 ATC, only 4 LPV (clicks lost before landing) | jacket_cutforyou 596 / 3.40% / 0, 0 ATC | hat_notforeveryone 594 / 2.57% / 0, 0 ATC | jacket_size10s 587 / 4.46% / 0 (1 ATC, 1 IC) | vault_digging 583 / 1.36% / 1 (3,700) | vault_stopdigging_solo 561 / 1.22% / 0 ATC | warm_vault_stopdigging 524 / 3.19% / 0 | mocha_twowallets 498 / 2.88% / 0, 0 ATC | warm_clifford 494 / 1.18% / 2 (14,900) | gloves_gift 427 / 1.27% / 3 (8,800, CPA ~142) | gloves_notallleather 378 (unreadable <400) / 1.76% / 0 (3 ATC) | gloves_coldmorning 295 / 0.76% / 0 | feeltexture 32.
+Calls: no change made. KILL candidates (to confirm on the 24h scorecard; Founder said Dec 6 to let vault tests spend): vault_split_comparison (0 ATC, CPC Rs51, LPV 33%) and vault_stopdigging_solo (0 ATC at Rs561, second readable day). Watch: coldmorning (CTR 0.76%) and the 4 new ads at 48h tonight. SCALE candidates need 5-6 greens twice: gloves_gift 4 green today, gloves_feel 4 green. Reminder trig_01HwLmD4KFfTpZf1RnKsEKoW 20:30 PKT still stands for gloves_feel.
+Total Meta budget unchanged (~Rs 9,710/day, cap 10,000).
+
+## Dec 8 evening (Founder yes: "pause both if still no ATC")
+- PAUSED tof_vault_split_comparison_v1 (ad 120256362831540428): lifetime Rs 1,141, 0 ATC, CTR 0.90%, 10 LPV; today Rs 332, CTR 0.60%. Only active ad in the "Vault lane" ad set (other 2 ads already paused), so that ad set (Rs 500/day) now spends nothing. Read-back: status PAUSED (effective_status IN_PROCESS, transient). Budget total now ~Rs 9,210/day of live spend, under the Rs 10,000 cap.
+- NOT paused: tof_vault_scene_stopdigging_solo_v1 (120256377708680428): condition not met, it HAS ATC lifetime: Rs 2,836, 5 ATC, 3 purchases (CPA ~945, under the Vault ceiling ~1,460), CTR 1.70%. No ATC in the last ~2 days only. Hold; re-read at the 24h scorecard Dec 9, pause if still 0 ATC at Rs ~1,500 more spend.
+
+## Dec 8 20:30 PKT: st_gloves_feel_v1 (120256397789580428) raise check, DECISION: HOLD at 600
+48h lock from the Dec 6 raise expired. Per-day read (account 995683712074843):
+| Day | Spend | CTR | CPC | LPV | ATC | IC | Purchases | CPA |
+|---|---|---|---|---|---|---|---|---|
+| Dec 7 | 709.96 | 2.67% | 6.4 | 83/84 clicks | 2 | 3 | 1 (Rs 2,450) | 709.96 |
+| Dec 8 (to 20:30) | 561.93 | 2.37% | 6.18 | 60/68 | 1 | 0 | 0 | none |
+- Dec 7 passes CPA (710 < 770) with 1 purchase, but ATC is 2 on 83 LPV (about 2.4% vs 6% green) and it is one purchase.
+- Last 24h (mostly Dec 8) has 0 purchases. Two-day combined: Rs 1,272 spent for 1 purchase = CPA 1,272 > 770 break-even. SOP SCALE needs 5-6 greens on 2 days AND a purchase; not met.
+- Decision: no raise. Budget stays 600. No lock change. Re-read Dec 9 evening (24h); raise only if the day shows a purchase and CPA under 770.
+- Budgets read back (active ad sets with an ad-set budget): sum 8,670/day; the two retarget sets (CBO) carry campaign-level budgets not read in this check. No change made, so the Rs 10,000 cap is unaffected.
+
+## Dec 8 22:20 PKT, evening actions (standing authority 1)
+Lifetime Meta reads (spend / CTR / ATC / purchases): gloves_gift 2,204 / 1.75% / 15 / 4 (Rs 11,250, CPA 551) | gloves_feel 2,634 / 2.46% / 12 / 7 (Rs 26,400, CPA 376) | vault_stopdigging_solo 2,944 / 1.71% / 5 / 3 (Rs 10,850, CPA 981, under Vault ceiling 1,460) | vault_digging 2,326 / 1.16% / 3 / 3 (CPA 775) | hat_notforeveryone 2,240 / 2.10% / 4 / 1 (CPA 2,240) | jacket_cutforyou 2,327 / 4.01% / 6 / 0 (210 LPV) | jacket_size10s 952 / 3.96% / 2 / 0 | gloves_notallleather 1,090 / 2.02% / 4 / 0 | coldmorning 391 / 0.68% / 0 ATC / 0 | mocha_twowallets 2,338 / 2.13% / 3 / 0 (0 IC).
+1. PAUSED ad st_mocha_twowallets_v1 (120256397646090428): Rs 2,338 spent, 0 purchases, 0 initiated checkouts, past the Rs 1,500-2,250 test-lane kill line. Read back: PAUSED. Its ad set 120256397640700428 (Rs 500) stays ACTIVE with no live ad, so it spends nothing.
+2. PAUSED idle ad set "KDV | TOF | Prospecting Dec" 120256055941820428 (Rs 500/day): all 4 ads already paused, no delivery. Not in the ACTIVE read-back. Frees its 500 of headroom.
+3. RAISED ad set st_gloves_gift_v1 120256398363500428 daily budget 500 -> 600 (+20%): lifetime CPA 551, 4 purchases, ATC 14% of LPV, two-day CPA about 310. Read back: 600, updated 22:20 PKT. Lock: no further change until Dec 10 22:20 PKT (48h after a raise).
+4. HELD: gloves_feel at 600 (see 20:30 entry), jacket tests (cutforyou Rs 2,327 of the Rs 4-5K read; today's cart-drawer and size-gate fixes just shipped, so let them run), coldmorning (0.68% CTR, Rs 391 of Rs 600 kill line; kill if no ATC by Rs 600-700), stopdigging_solo (lifetime CPA 981, keep), hat_notforeveryone (CPA at ceiling, watch).
+Budgets after: ad sets with their own budget sum 8,270 (of which mocha 500 idle), retarget sets carry campaign-level budgets. Today's Meta spend Rs 6,432 by 21:07 PKT. Under Rs 10,000.
+
+## Dec 9 13:17 PKT monitor (read only, no changes)
+Spend so far about Rs 3.0K across 15 live ads. Shopify orders since midnight with utm_content: #23313 gloves black Rs 2,200 (st_gloves_coldmorning_v1), #23314 Clifford hat Rs 10,750 (st_hat_notforeveryone_v2), #23315 two Newsboy caps Rs 5,250 (no UTM). Meta purchases today: coldmorning 1, hat_notforeveryone 1 (CPA Rs 202 today, lifetime about 1,120).
+Verdicts: coldmorning (lifetime spend near Rs 600, 0.48% CTR yesterday) now has a purchase, so the 0-ATC kill rule no longer applies; keep, re-read tomorrow. gloves_feel at 600 (since Dec 8 20:30): 1 ATC, 1 IC, no purchase yet; hold. gloves_gift locked until Dec 10 22:20. jacket cutforyou 3.67% CTR, size10s 5.28% CTR, both with add-to-cart or checkout but no purchase; held for the Rs 4-5K read. vault_digging CPC 21.96 and stopdigging_solo CPC 20.2 are above the Rs 18 line; watch, no cut (ad-level lock rules and spend too low). No budget moves, total unchanged and under Rs 10,000.

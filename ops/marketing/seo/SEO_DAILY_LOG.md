@@ -24,3 +24,20 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 ## Sun 2026-12-06 BLOG ideation: brief written for 'Leather Jacket Price in Pakistan (2026): What Each Price Band Buys' (jackets blog). Publish Dec 7. Number to watch later: GSC clicks on the URL at 14 days; query 'leather jacket price in pakistan' 2,672 impr @5.1.
 - Dec 6: size-confidence block LIVE on jacket PDPs (see ops/seats/store-cro/LOG.md). Re-read Dec 13.
 ## Thu 2026-12-10 (plan row 10): "Deploy jacket CRO changes": already done earlier under standing authority (size-confidence block live Dec 6; jackets-blog CTA + warranty wording live Dec 9, before-values in ops/seats/store-cro/before/, read-backs logged). Nothing further to deploy today. Number to watch: jacket add-to-cart rate / organic CVR; revert check Dec 16.
+## Mon 2026-12-07 (plan row 7): weekly read done -> reports/weekly_2026-12-07.md. Organic sessions +7%, add-to-cart rate 4.2% -> 2.3%, jackets collection CTR 2.5% -> 1.9%. Number to watch: organic add-to-cart rate (Dec 13 re-read).
+## Mon 2026-12-07 jackets 2-week read -> reports/jackets_2wk_read_2026-12-07.md (report only; revert candidates Spy/Iconic/Ace, decide Dec 13).
+## Mon 2026-12-07 BLOG publish: jackets price-band article live (article 600049287408). Number to watch: GSC clicks at 14 days (Dec 21). Manual: request indexing in GSC.
+## Tue 2026-12-08 (plan row 8): 3 jacket decisions sent to Founder in one message (downloads/Founder_Jacket_Decisions_Dec8.md). Item 1 already live Dec 6. Number to watch: jackets collection add-to-cart rate (1.7% now, target >3%).
+## Tue 2026-12-08 BLOG ideation: brief written for gloves article (news blog). Publish Dec 9. Number to watch: GSC clicks on the URL at 14 days; "leather gloves for men" 410 impr @5.1.
+## Wed 2026-12-09 (plan row 9): Founder approved the jackets 'Why this jacket is paid online' block; built in snippets/pdp-main.liquid on session branch (before-value ops/seats/store-cro/before/2026-12-09/), warranty line left out (source unconfirmed). CQRO check running; deploy to kordovan after it passes. Collection WhatsApp line (item 3) NOT approved, not built. Number to watch: jackets collection add-to-cart rate (1.7% now, target >3%; revert if <1.5% over 7 days).
+## Wed 2026-12-09 BLOG publish: gloves guide live (article 600082186480). Number to watch: GSC clicks at 14 days (Dec 23). Manual: request indexing in GSC.
+
+## 2026-12-09 deep dive (GSC Nov 11–Dec 8 + GA4)
+- Indexing: all 6 key URLs indexed (gloves guide + /pages/guides crawled Dec 9). Sitemap shows 0 "indexed" counts but 0 errors (reporting lag, not a fault).
+- Titles/meta on jacket PDPs and collections already carry price (set earlier); NOT touched, Dec 11 CTR check is running and edits would confound it.
+- Fixed: CTA block on jackets/wallets guides (see store-cro LOG).
+- Open, not fixable from here: GA4 "(not set)" source = 6,670 sessions at 5.9% engagement but 85 purchases (tracking attribution artifact, not real traffic loss); "Lifetime warranty" appears in jacket SEO descriptions with no sourced claim (Founder-only decision); blog <title> ignores SEO metafield.
+
+## 2026-12-09 blog SEO title/meta fix
+- Finding: the theme already honours `global.title_tag/description_tag` (live read-back on 5 articles). Real gap = 8 articles had no title and/or description, so Google got the long article title or a raw body excerpt.
+- Set via metafieldsSet: titles for top-10 wallet brands, top leather brands, laptop bags, handbag cleaning, dress shoes, women's wallets, leather care; descriptions for the same three guides plus the jacket price guide. Jacket price TITLE left unchanged (Dec 11 CTR check). Old 2024 sale/intro posts untouched. Before value: all were null.

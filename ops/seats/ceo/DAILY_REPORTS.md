@@ -22,3 +22,18 @@
 - Store/SEO/content: blog SEO titles, warranty wording (leather vs vegan gate), article CTA live; #1-Pakistan jackets plan + Mon/Thu task; corporate gifting outreach mailbox (Zoho) set up, daily outreach task from Dec 10; gifting page mockup made for Founder review (not live).
 - Needs Founder yes: gifting page pictures + MOQ/lead time/payment terms; Lifetime-warranty badge on 3 vegan items (recommend remove).
 - Tomorrow: first rank-tracker run (12:23), first outreach send (15:07), Dec 11 price-title CTR read.
+## 2026-12-06 wrap-up
+- st_gloves_feel_v1 ad set 120256397789580428: Rs500 -> Rs600/day (5 purchases / Rs21,750 on Rs1,193 spend; 48h lock expired). Read back live: 600. Next change not before Dec 8.
+- KDV | TOF | Prospecting Dec 120256055941820428: Rs640 -> Rs500/day (idle; Meta min is Rs494.17, so 400 was rejected). Read back live: 500.
+- Net -Rs40/day, total about Rs9,710/day, under the Rs10,000 cap. Comparison held at Rs860. 4 new ads read at 48h (~Dec 8 evening).
+- Also: full branded order-confirmation email drafted at ops/marketing/site/ORDER_CONFIRMATION_EMAIL_FULL_2026-12-06.html (Founder pastes into Shopify notifications after preview test).
+
+## Dec 7 2026 wrap-up
+- Meta: no budget changes today (vault tests left alone per Founder; gloves_feel held at Rs600, raise reminder Dec 8 20:30 PKT). Read-back: ad-set budgets sum Rs8,670 + two campaign-level (Retarget, RT-W v2) ~= Rs9,710/day total, under the Rs10,000 cap.
+- Today: Comparison Rs634 spend, 0 purchases (7d ~4.3x, watch); gloves_feel Rs601, CTR 2.54%, 1 purchase; Retarget v2 1 purchase Rs5,300; vault_digging 1; clifford 1 (Rs10,500). vault_split_comparison CTR 1.48% 0 ATC, vault_stopdigging_solo CTR 1.00% 0 ATC: both held per Founder.
+- Content: jackets price-band article live (600049287408), logged; reel (Dec 6 build) sent. Watch GSC clicks Dec 21.
+
+## Dec 8 2026 wrap-up
+Numbers: 10 Shopify orders (PKT day), Rs 43.8K gross, net Rs 29.7K; 1 card link expired. Meta spend about Rs 6.4K (by 21:07 PKT), Meta-reported 4 purchases / Rs 12.7K. Blended Shopify CPA about Rs 715 (ceiling 1,400-2,200).
+Actions: CRO audit written (ops/seats/store-cro/CRO_AUDIT_2026-12-08.md); duplicate-line test (no bug); live theme fixes: cart-drawer footer follows cart contents (no false COD/7-day returns on MTO), MTO size gate (no silent size S), cart-page banner; ads: paused mocha_twowallets, paused idle Prospecting set, raised gloves_gift 500->600, held gloves_feel at 600.
+Open: Founder to answer why orders arrive with 2-3 lines of one product; check hold rule on unconfirmed orders (answered: phone-confirmed). Tomorrow: Dec 9 blog publish day (gloves guide + reel), gloves_feel re-read, stopdigging/coldmorning kill lines, returns split by product (brown vs black gloves).
