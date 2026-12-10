@@ -43,8 +43,6 @@
   {%- endif -%}
 
   <link rel="canonical" href="{{ canonical_url }}">
-  {%- comment -%} Corporate gifting page: noindex while the Founder reviews it (Dec 10 2026). Remove this line to go live in search. {%- endcomment -%}
-  {%- if page.handle == 'corporate-gifting' -%}<meta name="robots" content="noindex, nofollow">{%- endif -%}
   {%- comment -%} No preconnect to cdn.shopify.com here — Shopify already emits
   one via content_for_header, and PSI flagged >4 preconnects on this page.
   Extra preconnects contend for sockets rather than helping. {%- endcomment -%}
