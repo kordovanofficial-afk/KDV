@@ -23,3 +23,4 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 
 ## Sun 2026-12-06 BLOG ideation: brief written for 'Leather Jacket Price in Pakistan (2026): What Each Price Band Buys' (jackets blog). Publish Dec 7. Number to watch later: GSC clicks on the URL at 14 days; query 'leather jacket price in pakistan' 2,672 impr @5.1.
 - Dec 6: size-confidence block LIVE on jacket PDPs (see ops/seats/store-cro/LOG.md). Re-read Dec 13.
+## Thu 2026-12-10 (plan row 10): "Deploy jacket CRO changes": already done earlier under standing authority (size-confidence block live Dec 6; jackets-blog CTA + warranty wording live Dec 9, before-values in ops/seats/store-cro/before/, read-backs logged). Nothing further to deploy today. Number to watch: jacket add-to-cart rate / organic CVR; revert check Dec 16.
