@@ -1,0 +1,42 @@
+{%- comment -%}
+  Shared content-page template (About, Shipping, Leather Care, Returns, Our Craft,
+  FAQs, etc.). On-brand editorial layout; styling lives in assets/home.css (.kv-page).
+  Specific handles get a bespoke designed layout (rendered via snippet) so we stay
+  theme-local and never alter the page's template suffix (which is store-wide).
+{%- endcomment -%}
+{%- case page.handle -%}
+  {%- when 'about-kordovan' -%}{%- render 'our-story' -%}
+  {%- when 'our-craft' -%}{%- render 'our-craft' -%}
+  {%- when 'shipping' -%}{%- render 'shipping' -%}
+  {%- when 'leather-care-guide' -%}{%- render 'leather-care' -%}
+  {%- when 'returns' -%}{%- render 'returns' -%}
+  {%- when 'track-order' -%}{%- render 'track-order' -%}
+  {%- when 'guides' -%}{%- render 'guides-hub' -%}
+  {%- else -%}
+<div class="kv-page">
+  <div class="kv-page__hero">
+    <div class="kv-wrap">
+      {%- if section.settings.eyebrow != blank -%}
+        <span class="kv-eyebrow">{{ section.settings.eyebrow }}</span>
+      {%- endif -%}
+      <h1>{{ page.title }}</h1>
+    </div>
+  </div>
+
+  <div class="kv-page__body">
+    <div class="kv-rte">
+      {{ page.content }}
+    </div>
+  </div>
+</div>
+{%- endcase -%}
+
+{% schema %}
+{
+  "name": "Page",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow (above title)", "info": "Optional small label shown above the page title." }
+  ],
+  "presets": [{ "name": "Page" }]
+}
+{% endschema %}

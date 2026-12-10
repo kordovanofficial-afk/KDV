@@ -95,3 +95,10 @@ Founder yes. New page (Shopify page "Leather Guides", handle guides, id 16610073
 - Before-value: ops/seats/store-cro/before/2026-12-10b/home.css
 - Verified: iPhone 13 emulation, reacher in cart: drawer 664px in 664px viewport, Checkout button bottom 580px (visible).
 - TODO: Founder real-device test; read jacket add-to-cart -> checkout rate, revert check Dec 16.
+
+## 2026-12-10 Corporate gifting page BUILT (noindex, unlinked, awaiting Founder OK)
+- Live at /pages/corporate-gifting (Shopify page 166103679216). Theme files pushed to kordovan: snippets/corporate-gifting.liquid, sections/main-page.liquid (case 'corporate-gifting'), layout/theme.liquid (noindex line for this handle), 5 assets/corporate-gifting-*.webp.
+- Before-values: ops/seats/store-cro/before/2026-12-10c/. CQRO: approved after fixes (unsourced mug claim, "companies across Pakistan", wedding favours removed).
+- Images: Founder's 5 generated pictures. 104 (real bank logos on cards) and 105 (brand text misspelt KORBOVAN) were CROPPED to exclude those areas; ask Founder for clean regenerations later.
+- GO-LIVE steps (after Founder OK): remove noindex line in layout/theme.liquid; add footer/nav link; 301 /pages/corporate -> /pages/corporate-gifting (old page promises 10-20% discounts and 20-unit minimum, conflicts with MOQ 50); add link to outreach signature.
+- Form = native Shopify contact form -> shop email admin@kordovanleather.com (tag corporate-gifting).

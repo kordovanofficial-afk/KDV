@@ -1,0 +1,234 @@
+{%- comment -%}
+  Corporate Gifting landing page body (page handle: corporate-gifting).
+  Built Dec 10 2026 from the approved mockup. Styling is scoped under .kv-cp.kg and lives
+  in this snippet so home.css stays untouched. Images are theme assets (no Files upload).
+  FACTS here are Founder-supplied: MOQ 50, lead time depends on product + quantity,
+  payment 50% upfront / 50% at dispatch. No prices, discounts or client names on this page.
+  Form = native Shopify contact form (tag corporate-gifting).
+{%- endcomment -%}
+<div class="kv-cp kg">
+<style>
+.kg{background:var(--canvas);color:var(--ink)}
+.kg *{box-sizing:border-box}
+.kg h1,.kg h2,.kg h3{margin:0}
+.kg a{color:var(--cognac)}
+.kg a:hover{color:var(--cognac-dark)}
+.kg .kgw{max-width:1180px;margin:0 auto;padding:0 24px}
+.kg .kgeye{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--cognac);font-weight:600}
+.kg .kghero{padding:128px 0 64px}
+.kg .kghero__g{display:grid;gap:40px;align-items:center}
+.kg .kghero h1{font-size:clamp(34px,5.2vw,58px);line-height:1.06;margin:14px 0 20px}
+.kg .kghero p{font-size:18px;line-height:1.6;color:var(--walnut);max-width:540px;margin:0 0 26px}
+.kg .kgbtn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:14px 28px;border-radius:5px;background:var(--cognac);color:#fff!important;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.kg .kgbtn:hover{background:var(--cognac-dark)}
+.kg .kglink{margin-left:18px;font-weight:500;font-size:15px}
+.kg .kgimg{display:block;width:100%;height:auto;border-radius:6px;background:var(--parchment)}
+.kg .kgstrip{background:var(--ink);color:var(--canvas)}
+.kg .kgstrip ul{list-style:none;margin:0 auto;padding:20px 24px;max-width:1180px;display:flex;flex-wrap:wrap;gap:10px 36px;justify-content:center;font-size:14px;letter-spacing:.04em}
+.kg .kgsec{padding:72px 0}
+.kg .kgsec--alt{background:var(--parchment)}
+.kg .kgsec h2{font-size:clamp(28px,3.6vw,42px);line-height:1.12;margin-bottom:14px}
+.kg .kgsec .kglead{font-size:17px;line-height:1.65;color:var(--walnut);max-width:680px;margin:0 0 36px}
+.kg .kgcards{display:grid;gap:28px;grid-template-columns:1fr}
+.kg .kgcard h3{font-size:22px;margin:14px 0 8px}
+.kg .kgcard p{margin:0 0 10px;font-size:15px;line-height:1.6;color:var(--walnut)}
+.kg .kgsplit{display:grid;gap:40px;align-items:center}
+.kg .kgsplit p{font-size:16px;line-height:1.7;color:var(--walnut);margin:0 0 14px}
+.kg .kglist{list-style:none;margin:18px 0 0;padding:0}
+.kg .kglist li{border-top:1px solid var(--border);padding:12px 0;font-size:15px;line-height:1.55}
+.kg .kggrid4{display:grid;gap:24px;grid-template-columns:1fr}
+.kg .kgocc{border-top:2px solid var(--cognac);padding-top:14px}
+.kg .kgocc h3{font-size:20px;margin-bottom:8px}
+.kg .kgocc p{margin:0;font-size:15px;line-height:1.6;color:var(--walnut)}
+.kg .kgstep b{font-family:var(--kv-heading);font-size:40px;color:var(--cognac);font-weight:500;display:block;line-height:1}
+.kg .kgstep h3{font-size:20px;margin:8px 0 6px}
+.kg .kgstep p{margin:0;font-size:15px;line-height:1.6;color:var(--walnut)}
+.kg .kgform{background:var(--ink);color:var(--canvas);padding:80px 0}
+.kg .kgform__g{display:grid;gap:40px}
+.kg .kgform h2{color:var(--canvas)}
+.kg .kgform p{color:var(--brass-light);font-size:16px;line-height:1.65;margin:0 0 12px}
+.kg .kgform a{color:var(--brass-light)}
+.kg form{display:grid;gap:16px;grid-template-columns:1fr}
+.kg label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;color:var(--brass-light)}
+.kg input,.kg select,.kg textarea{font:inherit;font-size:16px;padding:13px 14px;border:1px solid #cdbfa8;background:#fff;border-radius:5px;color:var(--ink);width:100%}
+.kg .kgfull{grid-column:1/-1}
+.kg .kgok{background:#e9f3ec;color:#1f4d36;padding:18px 20px;border-radius:6px;font-size:16px;line-height:1.55}
+.kg .kgerr{background:#f7e6e6;color:#6b2020;padding:14px 18px;border-radius:6px;font-size:14px}
+.kg .kgfaq{max-width:860px}
+.kg .kgfaq details{border-top:1px solid var(--border);padding:16px 0}
+.kg .kgfaq details:last-child{border-bottom:1px solid var(--border)}
+.kg .kgfaq summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.kg .kgfaq summary::after{content:'+';color:var(--cognac);font-size:22px;line-height:1}
+.kg .kgfaq details[open] summary::after{content:'\2212'}
+.kg .kgfaq details p{margin:10px 0 0;font-size:15px;line-height:1.65;color:var(--walnut)}
+@media(min-width:760px){
+ .kg .kgw{padding:0 40px}
+ .kg .kghero__g{grid-template-columns:1.05fr .95fr;gap:56px}
+ .kg .kgcards{grid-template-columns:repeat(3,1fr)}
+ .kg .kgsplit{grid-template-columns:1fr 1fr;gap:56px}
+ .kg .kggrid4{grid-template-columns:repeat(2,1fr)}
+ .kg .kgform__g{grid-template-columns:.9fr 1.1fr;gap:56px}
+ .kg form{grid-template-columns:1fr 1fr}
+}
+@media(min-width:1000px){.kg .kggrid4{grid-template-columns:repeat(4,1fr)}}
+</style>
+
+{%- assign kg_hero = 'corporate-gifting-embossed-leather-wallet-pakistan.webp' | asset_url -%}
+
+<section class="kghero">
+  <div class="kgw kghero__g">
+    <div>
+      <span class="kgeye">Corporate gifting</span>
+      <h1>Corporate gifts in Pakistan, in genuine leather</h1>
+      <p>Custom wallets, smart wallets and belts, made in Pakistan and finished with your company logo or a personal name. A gift people keep, carry and use every day.</p>
+      <a class="kgbtn" href="#quote">Request a quote</a><a class="kglink" href="#how">See how it works</a>
+    </div>
+    <div>
+      <img class="kgimg" src="{{ kg_hero }}" width="1000" height="1250" fetchpriority="high" alt="Genuine leather bifold wallet with an embossed monogram, a fountain pen and a notecard on a dark wood desk: a custom corporate gift from Kordovan">
+    </div>
+  </div>
+</section>
+
+<div class="kgstrip"><ul>
+  <li>Genuine leather</li><li>Made in Pakistan</li><li>Logo embossing and name engraving</li><li>Minimum order 50 pieces</li>
+</ul></div>
+
+<section class="kgsec">
+  <div class="kgw">
+    <h2>Leather corporate gifts your team and clients will actually use</h2>
+    <p class="kglead">A leather wallet or belt goes into a pocket or a wardrobe and gets used, so your name stays in front of the person who received it. Here is what we make for corporate orders.</p>
+    <div class="kgcards">
+      <article class="kgcard">
+        <img class="kgimg" loading="lazy" src="{{ 'corporate-gifting-leather-bifold-wallets-bulk.webp' | asset_url }}" width="900" height="900" alt="Three brown genuine leather bifold wallets stacked, ready for a bulk corporate gift order">
+        <h3>Leather wallets</h3>
+        <p>Classic bifold wallets in genuine nappa leather. The most gifted piece, and the easiest to personalise with a logo or a name.</p>
+        <a href="/collections/mens-leather-wallets">Browse men's leather wallets</a>
+      </article>
+      <article class="kgcard">
+        <img class="kgimg" loading="lazy" src="{{ 'corporate-gifting-kodo-smart-wallet-branded.webp' | asset_url }}" width="800" height="800" alt="Black KODO RFID smart wallet in leather with an embossed Kordovan crest, a slim modern corporate gift">
+        <h3>Smart and slim wallets</h3>
+        <p>The KODO smart wallet carries cards in a slim, modern form with RFID protection. A natural gift for teams that travel, and for younger staff.</p>
+        <a href="/collections/smart-wallets">Browse smart wallets</a>
+      </article>
+      <article class="kgcard">
+        <img class="kgimg" loading="lazy" src="{{ 'corporate-gifting-leather-belt-double-stitched.webp' | asset_url }}" width="900" height="900" alt="Black double stitched genuine leather belt with a silver buckle, rolled on linen">
+        <h3>Leather belts</h3>
+        <p>Double stitched belts with solid hardware. A gift with real presence for senior staff, partners and clients.</p>
+        <a href="/collections/mens-leather-belts">Browse men's leather belts</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="kgsec kgsec--alt">
+  <div class="kgw kgsplit">
+    <div>
+      <img class="kgimg" loading="lazy" src="{{ 'corporate-gifting-custom-name-embossing-leather.webp' | asset_url }}" width="1200" height="800" alt="Close-up of a name embossed into genuine brown leather beside neat stitching, an example of custom leather embossing">
+    </div>
+    <div>
+      <span class="kgeye">Personalisation</span>
+      <h2>Custom embossing and engraving, to the last detail</h2>
+      <p>We emboss or engrave your company logo, or a different name for each recipient. We have produced branded orders for corporate and institutional clients, so a detailed mark is nothing new for us.</p>
+      <ul class="kglist">
+        <li><strong>Logo embossing.</strong> Your logo pressed into the leather for a quiet, premium finish.</li>
+        <li><strong>Name engraving.</strong> Crisp names and short lines of text, so each gift feels personal.</li>
+        <li><strong>Per-person names.</strong> Send a list and every recipient receives their own.</li>
+        <li><strong>Logo files.</strong> Send your logo as a vector file or a high resolution image. We confirm what works best on each product before we begin.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="kgsec">
+  <div class="kgw">
+    <h2>Corporate gift ideas for every occasion</h2>
+    <p class="kglead">Leather gifts suit the moments that matter. Plan early, because custom orders need time to be made and finished.</p>
+    <div class="kggrid4">
+      <div class="kgocc"><h3>Eid and festive gifts</h3><p>Thank employees, partners and suppliers with something lasting at Eid, Ramadan and year end.</p></div>
+      <div class="kgocc"><h3>Employee gifts</h3><p>Work anniversaries, promotions, onboarding kits and farewell gifts, each with a name.</p></div>
+      <div class="kgocc"><h3>Client appreciation</h3><p>A gift that reflects the quality of your own brand, delivered to clients and key accounts.</p></div>
+      <div class="kgocc"><h3>Events and conferences</h3><p>Delegate gifts, awards and speaker gifts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="kgsec kgsec--alt" id="how">
+  <div class="kgw">
+    <h2>How a corporate order works</h2>
+    <p class="kglead">Simple terms, agreed in writing before anything is made.</p>
+    <div class="kggrid4">
+      <div class="kgstep"><b>1</b><h3>Share your brief</h3><p>Tell us the product, the quantity (minimum 50 pieces) and the date you need it by.</p></div>
+      <div class="kgstep"><b>2</b><h3>Receive your quote</h3><p>A clear quote for your quantity, with the timeline for your product, sent to you personally.</p></div>
+      <div class="kgstep"><b>3</b><h3>Approve and pay 50%</h3><p>You approve the logo placement and names, and pay 50% upfront to begin your order.</p></div>
+      <div class="kgstep"><b>4</b><h3>Made, then delivered</h3><p>Your order is made and finished in Pakistan. The remaining 50% is due when it is ready to dispatch.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="kgform" id="quote">
+  <div class="kgw kgform__g">
+    <div>
+      <h2>Request a corporate gifting quote</h2>
+      <p>A few details are enough. We read every request personally and reply by email with next steps.</p>
+      <p>Minimum corporate order: 50 pieces. Prefer email? Write to <a href="mailto:corporate@kordovanleather.com">corporate@kordovanleather.com</a>.</p>
+    </div>
+    <div>
+      {%- form 'contact', id: 'corporate-quote' -%}
+        {%- if form.posted_successfully? -%}
+          <div class="kgok kgfull" role="status">Thank you. Your request has reached us. We will reply by email with next steps.</div>
+        {%- else -%}
+          {%- if form.errors -%}<div class="kgerr kgfull" role="alert">{{ form.errors | default_errors }}</div>{%- endif -%}
+          <input type="hidden" name="contact[tags]" value="corporate-gifting">
+          <label>Your name<input type="text" name="contact[name]" autocomplete="name" required placeholder="Full name"></label>
+          <label>Company<input type="text" name="contact[Company]" autocomplete="organization" required placeholder="Company name"></label>
+          <label>Work email<input type="email" name="contact[email]" autocomplete="email" required placeholder="name@company.com"></label>
+          <label>Phone (optional)<input type="tel" name="contact[phone]" autocomplete="tel" placeholder="03XX XXXXXXX"></label>
+          <label>Product
+            <select name="contact[Product]">
+              <option>Leather wallets</option><option>Smart wallets</option><option>Leather belts</option><option>A mix of products</option>
+            </select>
+          </label>
+          <label>Approximate quantity (minimum 50)<input type="number" name="contact[Quantity]" min="50" step="1" inputmode="numeric" required placeholder="e.g. 150"></label>
+          <label class="kgfull">Needed by<input type="text" name="contact[Needed by]" placeholder="Date or occasion"></label>
+          <label class="kgfull">Anything else<textarea name="contact[body]" rows="4" placeholder="Logo, names, packaging ideas"></textarea></label>
+          <button class="kgbtn kgfull" type="submit">Send my request</button>
+        {%- endif -%}
+      {%- endform -%}
+    </div>
+  </div>
+</section>
+
+<section class="kgsec">
+  <div class="kgw kgfaq">
+    <h2>Corporate gifting questions</h2>
+    <details><summary>What is the minimum order for corporate gifts?</summary><p>Our minimum corporate order is 50 pieces.</p></details>
+    <details><summary>How long does a custom branded order take?</summary><p>It depends on the product and the quantity. Each piece is made and finished for your order, so we confirm the exact timeline in your quote before you commit.</p></details>
+    <details><summary>How do I pay for a corporate order?</summary><p>50% upfront to begin your order, and the remaining 50% when it is ready to dispatch.</p></details>
+    <details><summary>Can you put our logo or names on the leather?</summary><p>Yes. We emboss or engrave a company logo, or an individual name for each recipient. Send your logo file with the request and we will confirm what can be done on each product before we begin.</p></details>
+    <details><summary>Which leather products can be personalised?</summary><p>Leather wallets, smart wallets and belts are our most requested corporate gifts. Tell us what you have in mind in the request form and we will confirm what is possible.</p></details>
+    <details><summary>Can I mix different products in one order?</summary><p>Tell us the mix you need in the request form, and we will confirm it in your quote.</p></details>
+    <details><summary>Do you deliver corporate orders across Pakistan?</summary><p>Yes. We deliver across Pakistan, to your office or directly to your recipients.</p></details>
+    <details><summary>Is the leather genuine?</summary><p>Yes. Our wallets and belts are made from genuine leather. You can read more about how we make them on our <a href="/pages/our-craft">craft page</a> and how to look after them in the <a href="/pages/leather-care-guide">leather care guide</a>.</p></details>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Home","item":"{{ shop.url }}"},
+      {"@type":"ListItem","position":2,"name":"Corporate gifting","item":"{{ shop.url }}/pages/corporate-gifting"}
+    ]},
+    {"@type":"Service","name":"Corporate leather gifting in Pakistan","serviceType":"Custom branded leather corporate gifts","description":"Custom embossed and engraved genuine leather wallets, smart wallets and belts for corporate gifting in Pakistan. Minimum order 50 pieces.","areaServed":{"@type":"Country","name":"Pakistan"},"provider":{"@type":"Organization","name":"Kordovan","url":"{{ shop.url }}","email":"corporate@kordovanleather.com"}},
+    {"@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"What is the minimum order for corporate gifts?","acceptedAnswer":{"@type":"Answer","text":"Our minimum corporate order is 50 pieces."}},
+      {"@type":"Question","name":"How long does a custom branded order take?","acceptedAnswer":{"@type":"Answer","text":"It depends on the product and the quantity. Each piece is made and finished for your order, so we confirm the exact timeline in your quote before you commit."}},
+      {"@type":"Question","name":"How do I pay for a corporate order?","acceptedAnswer":{"@type":"Answer","text":"50% upfront to begin your order, and the remaining 50% when it is ready to dispatch."}},
+      {"@type":"Question","name":"Can you put our logo or names on the leather?","acceptedAnswer":{"@type":"Answer","text":"Yes. We emboss or engrave a company logo, or an individual name for each recipient. Send your logo file with the request and we will confirm what can be done on each product before we begin."}},
+      {"@type":"Question","name":"Do you deliver corporate orders across Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Yes. We deliver across Pakistan, to your office or directly to your recipients."}}
+    ]}
+  ]
+}
+</script>
+</div>

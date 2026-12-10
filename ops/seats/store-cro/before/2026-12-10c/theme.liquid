@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  {%- comment -%}
+    Tag-filtered collection URLs (/collections/<coll>/<tag>) are real indexable pages,
+    and Google has picked one of them — /collections/all/genuine-leather-products — as a
+    SITELINK under the brand query "kordovan leather". Shopify's default title for those
+    pages is `Products – tagged "genuine-leather-products"`, so the raw hyphenated slug is
+    what people see in the brand search result. Build a human label from the tag instead
+    and reuse it for the title, meta description and og tags.
+    Measured Sep 6 2026: 20 tag URLs carry traffic, 86% of it brand searches.
+  {%- endcomment -%}
+  {%- if current_tags -%}
+    {%- capture tag_label -%}
+      {%- assign tag_words = current_tags | join: ' ' | replace: '-', ' ' | split: ' ' -%}
+      {%- for w in tag_words -%}{{ w | capitalize }}{%- unless forloop.last %} {% endunless -%}{%- endfor -%}
+    {%- endcapture -%}
+    {%- assign tag_label = tag_label | strip -%}
+    {%- capture tag_description -%}{{ tag_label }} by Kordovan — genuine leather, cut and hand-stitched in Pakistan. Free delivery over PKR 5,500 and a lifetime craftsmanship warranty.{%- endcapture -%}
+  {%- endif -%}
+
+  {%- if current_tags -%}
+    <meta name="description" content="{{ tag_description | escape }}">
+  {%- elsif page_description -%}
+    <meta name="description" content="{{ page_description | escape }}">
+  {%- endif -%}
+
+  {%- if settings.social_image_url -%}
+    <meta property="og:image" content="{{ settings.social_image_url | img_url: '1200x630' }}">
+  {%- endif -%}
+  <meta property="og:site_name" content="{{ shop.name }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  <meta property="og:title" content="{% if current_tags %}{{ tag_label | escape }}{% else %}{{ page_title | escape }}{% endif %}">
+  <meta property="og:type" content="website">
+  {%- if current_tags -%}
+    <meta property="og:description" content="{{ tag_description | escape }}">
+  {%- elsif page_description -%}
+    <meta property="og:description" content="{{ page_description | escape }}">
+  {%- endif -%}
+
+  <link rel="canonical" href="{{ canonical_url }}">
+  {%- comment -%} No preconnect to cdn.shopify.com here — Shopify already emits
+  one via content_for_header, and PSI flagged >4 preconnects on this page.
+  Extra preconnects contend for sockets rather than helping. {%- endcomment -%}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  {%- comment -%}
+    Fonts load non-blocking: fetched as a stylesheet with media="print" so it
+    never blocks first paint, then flipped to media="all" once it arrives.
+    display=swap means text is visible immediately in the fallback face.
+    Was an @import inside theme.css — see the note there; do not revert.
+  {%- endcomment -%}
+  {%- assign kv_fonts = 'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap' -%}
+  <link rel="preload" as="style" href="{{ kv_fonts }}">
+  <link rel="stylesheet" href="{{ kv_fonts }}" media="print" onload="this.media='all';this.onload=null">
+  <noscript><link rel="stylesheet" href="{{ kv_fonts }}"></noscript>
+
+  {%- comment -%}
+    PDP LCP preload. The main product image is the LCP element on every product
+    page, but it sits below the announcement bar, header and breadcrumb in the
+    DOM, so the browser only reaches it after parsing a chunk of markup and the
+    stylesheets. Preloading here starts the download during the initial head
+    scan instead.
+    ⚠️ imagesrcset/imagesizes MUST stay identical to the <img> in
+    snippets/pdp-main.liquid — if they drift, the browser downloads the image
+    twice and this becomes a pessimisation. Change both together.
+  {%- endcomment -%}
+  {%- if template.name == 'product' and product.featured_image -%}
+    <link rel="preload" as="image" fetchpriority="high"
+          imagesrcset="{{ product.featured_image | image_url: width: 500, format: 'webp' }} 500w,
+                       {{ product.featured_image | image_url: width: 700, format: 'webp' }} 700w,
+                       {{ product.featured_image | image_url: width: 900, format: 'webp' }} 900w,
+                       {{ product.featured_image | image_url: width: 1200, format: 'webp' }} 1200w"
+          imagesizes="(max-width: 900px) 94vw, 46vw"
+          href="{{ product.featured_image | image_url: width: 900, format: 'webp' }}">
+  {%- endif -%}
+
+  {%- if settings.favicon -%}
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ settings.favicon | image_url: width: 16, height: 16 }}">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ settings.favicon | image_url: width: 180, height: 180 }}">
+  {%- endif -%}
+
+  <title>
+    {%- if current_tags -%}
+      {{ tag_label }}
+      {%- comment -%} On /collections/all/<tag> the parent title is just "Products",
+      which adds nothing — skip it there and keep the label clean. {%- endcomment -%}
+      {%- unless collection.handle == 'all' or collection.title == blank %} &ndash; {{ collection.title }}{% endunless -%}
+    {%- else -%}
+      {{ page_title }}
+    {%- endif -%}
+    {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
+    {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+  </title>
+
+  {{ content_for_header }}
+
+  {{ 'theme.css' | asset_url | stylesheet_tag }}
+  {{ 'home.css' | asset_url | stylesheet_tag }}
+  {% render 'clarity' %}
+</head>
+
+<body id="{{ page_title | handle }}" class="template-{{ template.name }}{% if customer %} customer-logged-in{% endif %}">
+
+  <a href="#MainContent" class="visually-hidden skip-link">Skip to content</a>
+
+  {%- section 'site-header' -%}
+
+  <!-- Cart Drawer -->
+  {%- section 'cart-drawer' -%}
+  <div class="cart-drawer-overlay"></div>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay" style="position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:199;opacity:0;visibility:hidden;transition:all 300ms ease;"></div>
+
+  <main id="MainContent" role="main" tabindex="-1">
+    {{ content_for_layout }}
+  </main>
+
+  {%- section 'site-footer' -%}
+
+  <!-- WhatsApp Sticky Button -->
+  {%- if settings.whatsapp_number != blank -%}
+    <a
+      href="https://wa.me/{{ settings.whatsapp_number | replace: '+', '' | replace: ' ', '' }}"
+      class="footer__whatsapp"
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat on WhatsApp"
+      title="Chat on WhatsApp"
+    >
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+    </a>
+  {%- endif -%}
+
+  <script src="{{ 'theme.js' | asset_url }}" defer></script>
+</body>
+</html>
