@@ -163,7 +163,7 @@
         {%- else -%}
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Genuine leather that ages beautifully with use</li>
           <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Hand-finished for a seam that won't fray</li>
-          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Backed by our lifetime craftsmanship warranty</li>
+          {%- unless kv_synth -%}<li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Backed by our lifetime craftsmanship warranty</li>{%- endunless -%}
         {%- endif -%}
       </ul>
 
@@ -266,7 +266,7 @@
         <div><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 8 8 8 8s8-3 8-8V6z"/><path d="m9 12 2 2 4-4"/></svg><span>100% genuine<br>leather</span></div>
         <div><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>Free delivery<br>over PKR 5,500</span></div>
         {%- if mto -%}
-          <div><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.9 7 22l5-3 5 3-1.2-8.1"/></svg><span>Lifetime<br>warranty</span></div>
+          {%- unless kv_synth -%}<div><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.9 7 22l5-3 5 3-1.2-8.1"/></svg><span>Lifetime<br>warranty</span></div>{%- endunless -%}
         {%- else -%}
           <div><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9 9 0 0 0-6.4 2.6L3 8"/><path d="M3 3v5h5"/></svg><span>7-day easy<br>returns</span></div>
         {%- endif -%}
@@ -327,7 +327,7 @@
       <div><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 8 8 8 8s8-3 8-8V6z"/></svg><h3>Genuine Leather</h3><p>Real hides, honestly tanned — leather that resists wear and ages into a rich, personal patina.</p></div>
       <div><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg><h3>Considered Design</h3><p>Functional, minimal, and made to be used every single day.</p></div>
       <div><svg viewBox="0 0 24 24"><path d="M12 2v20M5 7l7-5 7 5M5 7v10l7 5 7-5V7"/></svg><h3>Hand-Stitched</h3><p>Stitched and finished by hand so the seams never fray or pull apart.</p></div>
-      <div><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 8 8 8 8s8-3 8-8V6z"/><path d="m9 12 2 2 4-4"/></svg><h3>Lifetime Warranty</h3><p>{% if kv_synth %}If it fails because of how it was made, we repair or replace it.{% else %}Cracking, flaking, or a failed zipper or button: we repair or replace it.{% endif %}</p></div>
+      {%- unless kv_synth -%}<div><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 8 8 8 8s8-3 8-8V6z"/><path d="m9 12 2 2 4-4"/></svg><h3>Lifetime Warranty</h3><p>{% if kv_synth %}If it fails because of how it was made, we repair or replace it.{% else %}Cracking, flaking, or a failed zipper or button: we repair or replace it.{% endif %}</p></div>{%- endunless -%}
     </div>
   </div></section>
 
@@ -532,7 +532,7 @@
       {%- else -%}
         <details><summary>Shipping &amp; Returns</summary><div class="b">Dispatched in 1–2 business days; delivered in 2–6 days. Free delivery over PKR 5,500. Cash on delivery nationwide. 7-day returns on unused items — see <a href="/pages/returns">Returns &amp; Exchanges</a>.</div></details>
       {%- endif -%}
-      <details><summary>Our Warranty</summary><div class="b">{% if kv_synth %}If it fails because of how it was made, such as stitching, zippers or fittings, we repair or replace it. Cuts, tears, burns and damage from rough use or neglect are not covered. Send photos on WhatsApp and we will assess it.{% else %}Genuine leather does not crack or flake. If yours ever does, we repair or replace it. The same goes for zippers, buttons and fittings that fail from manufacture. Cuts, tears, burns and damage from rough use or neglect are not covered. Send photos on WhatsApp and we will assess it.{% endif %} <a href="/pages/about-kordovan">More about us</a>.</div></details>
+      {%- unless kv_synth -%}<details><summary>Our Warranty</summary><div class="b">{% if kv_synth %}If it fails because of how it was made, such as stitching, zippers or fittings, we repair or replace it. Cuts, tears, burns and damage from rough use or neglect are not covered. Send photos on WhatsApp and we will assess it.{% else %}Genuine leather does not crack or flake. If yours ever does, we repair or replace it. The same goes for zippers, buttons and fittings that fail from manufacture. Cuts, tears, burns and damage from rough use or neglect are not covered. Send photos on WhatsApp and we will assess it.{% endif %} <a href="/pages/about-kordovan">More about us</a>.</div></details>{%- endunless -%}
     </div>
   </div></div></section>
 
@@ -582,11 +582,11 @@
   {%- endif -%}
 
   <!-- GUARANTEE -->
-  <section class="kv-pdp__guar"><div class="kv-wrap">
+  {%- unless kv_synth -%}  <section class="kv-pdp__guar"><div class="kv-wrap">
     <span class="eyebrow">Our Promise</span>
     <h2>Backed for life — <em>built to be handed down.</em></h2>
     <p>{% if kv_synth %}If it fails because of how it was made, we repair or replace it. Cuts and rough use are not covered. Send us photos on WhatsApp and we take it from there.{% else %}Genuine leather does not crack or flake. If ours ever does, or a zipper, button or fitting fails, we repair or replace it. Cuts and rough use are not covered. Send us photos on WhatsApp and we take it from there.{% endif %}</p>
-  </div></section>
+  </div></section>{%- endunless -%}
 
   <!-- STICKY MOBILE ATC -->
   <div class="kv-pdp__mbar"><span class="mp">{{ v.price | money }}</span><button type="button" onclick="document.querySelector('.kv-pdp .product-atc__add')?.click()">Add to Cart</button></div>
