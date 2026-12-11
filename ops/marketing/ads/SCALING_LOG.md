@@ -186,3 +186,9 @@ Meta last-3d, 15 active ads, ~Rs 21.7k spend (~Rs 7.2k/day, under the Rs 10k cap
 - st_hat_notforeveryone_v2: 2 purch, 741. st_gloves_notallleather_v1: 2 purch, 1,263 on Rs 2,526.
 - Watch: Comparison (TOF-M H1) Rs 2,517, 0 purch, CTR 2.44%. st_jacket_size10s_v1 Rs 1,775, 0 purch, CTR 4.5% (strong clicks). st_jacket_cutforyou_v1 Rs 1,445, 0 purch, CTR 3.7%. tof_vault_scene_stopdigging_solo_v1 Rs 1,536, 0 purch.
 - Jacket tests: hold until Rs 4-5K spend (standing rule). Actions: NONE (no kill-rule trigger confirmed, no budget moves). Shopify orders by utm_content + stock check due next run.
+
+## 2026-12-11 17:51 PKT (Founder approved)
+- Raised ad set `KDV | TOF Test | st_gloves_feel_v1` (120256397789580428) daily budget Rs 600 -> Rs 900 (last ad 7d: CPA Rs 489, Meta ROAS 7.4 on 8 purchases; last change Dec 6 21:11, >48h). Live read-back: 900 PKR, ACTIVE. Lock: no further change before Dec 13 17:51.
+- Paused ads `st_gloves_notallleather_v1` (120256431193000428; Rs 1,454/purchase, ROAS 1.6) and `st_vault_digging_v1` (120256397760420428; Rs 1,140/purchase). Read-back: IN_PROCESS (re-verify).
+- Total budgets of active ad sets about Rs 8.6k + Retarget campaign budgets, under the Rs 10,000/day cap. Hat ads not pushed (hat orders carry the fake-COD cancels).
+- Correction: earlier "creative fatigue" diagnosis was wrong; frequency only 1.1-2.5. Click drop is mix shift to cold tests.
