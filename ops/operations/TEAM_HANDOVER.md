@@ -104,3 +104,11 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Next check-in Dec 7.
 - Dec 5: Founder CONFIRMED 'Rs 10,000 total' = total daily Meta cap (room for new content). Closed from the waiting list.
 - Dec 8: Founder | downloads/Founder_Jacket_Decisions_Dec8.md | 3 yes/no jacket-page decisions (size block already live; why-paid-online; WhatsApp help on collection) | open
+
+## Dec 11 check-in
+- Bridge watch: not checked this run (status URL key); Founder to confirm if customers report missing WhatsApp messages.
+- Plan item Dec 11 (price-title CTR) done: HOLD, no revert. Next read Dec 25.
+- Done since Dec 7: corporate gifting page live (old /pages/corporate redirected), 5 corporate outreach emails sent (daily batch continues), wallet guide published + reel sent, cart-drawer checkout fix live, jacket authenticity brief ready for Dec 13.
+- Waiting on Founder: pick style/pipeline/milestones for the 2026-27 brand film; regenerate 2 gifting images (KODO with blank cards, wallets with correct "KORDOVAN" text); Gmail auto-forward admin@ to corporate@; iPhone cart test; request indexing for gifting page + wallet guide; LinkedIn route for 75 form-only companies; open Dec 8 jacket decisions file.
+- Still open from earlier: Tahir = hat restock + unfulfilled orders list; Ahsan = product photos, daily STORE SALES, filming list.
+- Next check-in Dec 13.
