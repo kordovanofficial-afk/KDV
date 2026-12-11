@@ -4,12 +4,12 @@ import subprocess, sys, os
 from PIL import Image, ImageDraw, ImageFont
 FR = sys.argv[1] if len(sys.argv) > 1 else '/tmp/samples/film'
 OUT = sys.argv[2] if len(sys.argv) > 2 else '/tmp/samples/kordovan_film.mp4'
-NARR = os.environ.get('NARR', '/tmp/samples/film_narr')
-MUSIC = os.environ.get('MUSIC', '/tmp/samples/music/nocturne.ogg')
+NARR = os.environ.get('NARR', os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../ops/marketing/video/film_assets/narr'))
+MUSIC = os.environ.get('MUSIC', os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../ops/marketing/video/film_assets/nocturne_70s_CC0.mp3'))
 LOGO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../ops/marketing/video/film_assets/kordovan_horse_logo.png')
 SHOTS = ['01_street', '02_friends', '03_kodo', '04_cottage', '05_store', '06_rain', '07_jacket', '08_map', '09_hero']
 W, H = 854, 480
-tmp = '/tmp/samples/asm'; os.makedirs(tmp, exist_ok=True)
+tmp = os.path.join(os.path.expanduser('~'), 'kordovan_asm') if os.name == 'nt' else '/tmp/samples/asm'; os.makedirs(tmp, exist_ok=True)
 sh = lambda c: subprocess.run(c, shell=True, check=True)
 # end card
 bg = (0x24, 0x1C, 0x16); fg = (0xF7, 0xF2, 0xEA)
