@@ -24,3 +24,5 @@ Ideation task adds each new article's link angle here. Monday scorecard counts n
 
 - Dec 8: "Pakistan Leather Glove Size Chart + Price Bands 2026" (printable palm-measure chart, method note, dated bands). Pitch to bike/driving communities and winter-gear roundups; human outreach only, Founder approves.
 - 2026-12-10 (queued): "Men's wallet style cheat-sheet" table (style / cards / cash / pocket), from the wallet style guide. Targets: Pakistani men's lifestyle blogs, Reddit r/pakistan style threads. Outreach only with Founder approval (daily outreach mailbox rules apply).
+
+- 2026-12-11 queued angle: printable "9 checks: original vs fake leather jacket" cheat-sheet table (from the Dec 13 article); pitch to Pakistani fashion/forum threads via Founder approval.
