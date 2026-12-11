@@ -1,0 +1,126 @@
+pharma|Getz Pharma|getzpharma.com
+pharma|Searle Pakistan|searlecompany.com
+pharma|Hilton Pharma|hiltonpharma.com
+pharma|Sami Pharmaceuticals|sami.com.pk
+pharma|Ferozsons Laboratories|ferozsons-labs.com
+pharma|Highnoon Laboratories|highnoon-labs.com
+pharma|GSK Pakistan|pk.gsk.com
+pharma|Pfizer Pakistan|pfizer.com.pk
+pharma|Sanofi Pakistan|sanofi.com.pk
+pharma|Abbott Pakistan|abbott.com.pk
+pharma|Bayer Pakistan|bayer.pk
+pharma|Novartis Pakistan|novartis.com.pk
+pharma|Martin Dow|martindow.com
+pharma|OBS Pharma|obspk.com
+pharma|AGP Limited|agp.com.pk
+pharma|Genix Pharma|genixpharma.com
+pharma|Bosch Pharmaceuticals|boschpharma.com
+pharma|Macter International|macter.com
+pharma|Atco Laboratories|atcolabs.com
+pharma|Efroze Chemical|efroze.com.pk
+telecom|Jazz|jazz.com.pk
+telecom|Telenor Pakistan|telenor.com.pk
+telecom|Zong|zong.com.pk
+telecom|PTCL|ptcl.com.pk
+telecom|Nayatel|nayatel.com
+telecom|StormFiber|stormfiber.com
+telecom|Wateen|wateen.com
+bank|HBL|hbl.com
+bank|Meezan Bank|meezanbank.com
+bank|Bank Alfalah|bankalfalah.com
+bank|MCB Bank|mcb.com.pk
+bank|UBL|ubldigital.com
+bank|Allied Bank|abl.com
+bank|Askari Bank|askaribank.com
+bank|Faysal Bank|faysalbank.com
+bank|Bank Al Habib|bankalhabib.com
+bank|Standard Chartered Pakistan|sc.com
+bank|Habib Metropolitan|habibmetro.com
+bank|JS Bank|jsbl.com
+bank|Soneri Bank|soneribank.com
+bank|Bank of Punjab|bop.com.pk
+bank|NBP|nbp.com.pk
+bank|Silkbank|silkbank.com.pk
+bank|Dubai Islamic Bank Pakistan|dibpak.com
+bank|Easypaisa Telenor Microfinance|easypaisa.com.pk
+fmcg|Nestle Pakistan|nestle.pk
+fmcg|Unilever Pakistan|unilever.pk
+fmcg|Engro Foods|engrofoods.com
+fmcg|Tapal Tea|tapaltea.com
+fmcg|National Foods|nfoods.com
+fmcg|Shezan|shezan.com
+fmcg|Coca-Cola Pakistan|coca-colacompany.com
+fmcg|Mondelez Pakistan|mondelezinternational.com
+fmcg|Colgate-Palmolive Pakistan|colgatepalmolive.com.pk
+fmcg|Reckitt Pakistan|reckitt.com
+fmcg|Dalda Foods|dalda.com.pk
+corp|Engro Corporation|engro.com
+corp|Lucky Cement|lucky-cement.com
+corp|Fauji Cement|fccl.com.pk
+corp|Pakistan State Oil|psopk.com
+corp|Attock Petroleum|apl.com.pk
+corp|Shell Pakistan|shell.com.pk
+corp|K-Electric|ke.com.pk
+corp|Packages Limited|packages.com.pk
+corp|OGDCL|ogdcl.com
+corp|Pakistan Petroleum|ppl.com.pk
+auto|Honda Atlas Cars|honda.com.pk
+auto|Indus Motor Toyota|toyota-indus.com
+auto|Pak Suzuki|suzuki.com.pk
+auto|Ghandhara Industries|ghandharaindustries.com
+auto|Hyundai Nishat|hyundai.com.pk
+hotel|Serena Hotels|serenahotels.com
+hotel|Pearl-Continental|pchotels.com
+hotel|Avari Hotels|avari.com
+hotel|Marriott Pakistan|marriott.com
+hotel|Movenpick Karachi|movenpick.com
+hotel|Ramada Pakistan|ramadabywyndham.com
+hotel|Hotel One|hotelone.com.pk
+air|PIA|piac.com.pk
+air|Airblue|airblue.com
+air|Serene Air|sereneair.com
+air|AirSial|airsial.com
+tech|Systems Limited|systemsltd.com
+tech|NetSol Technologies|netsolpk.com
+tech|10Pearls|10pearls.com
+tech|Arbisoft|arbisoft.com
+tech|TRG Pakistan|trgpakistan.com
+tech|Folio3|folio3.com
+tech|Tkxel|tkxel.com
+tech|Careem Pakistan|careem.com
+tech|Daraz Pakistan|daraz.pk
+tech|Jazz Cash|jazzcash.com.pk
+re|Bahria Town|bahriatown.com
+re|DHA Lahore|dhalahore.gov.pk
+re|Emaar Pakistan|emaar.com
+re|Arif Habib Dolmen REIT|arifhabibdolmenreit.com
+re|Gulberg Greens|gulberggreens.com
+uni|LUMS|lums.edu.pk
+uni|IBA Karachi|iba.edu.pk
+uni|NUST|nust.edu.pk
+uni|FAST NUCES|nu.edu.pk
+uni|Aga Khan University|aku.edu
+uni|Habib University|habib.edu.pk
+uni|Bahria University|bahria.edu.pk
+hosp|Shaukat Khanum|shaukatkhanum.org.pk
+hosp|Indus Hospital|indushospital.org.pk
+hosp|Dr Essa Laboratory|essalab.com
+hosp|Chughtai Lab|chughtailab.com
+hosp|Agha Khan Hospital|akuh.com
+hosp|Ziauddin Hospital|zu.edu.pk
+hosp|Shifa International|shifa.com.pk
+ins|Jubilee Life Insurance|jubileelife.com
+ins|EFU Life|efulife.com
+ins|Adamjee Insurance|adamjeeinsurance.com
+ins|State Life|statelife.com.pk
+ins|IGI Life|igilife.com.pk
+cons|KPMG Pakistan|kpmg.com
+cons|EY Pakistan|ey.com
+cons|A.F. Ferguson PwC|pwc.com
+cons|Deloitte Pakistan|deloitte.com
+cons|Grant Thornton Pakistan|grantthornton.pk
+cons|Lakson Group|lakson.com.pk
+cons|Dawlance|dawlance.com.pk
+cons|Haier Pakistan|haier.com
+cons|Orient Electronics|orientelectronics.com
+cons|PEL|pel.com.pk
