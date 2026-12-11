@@ -34,3 +34,6 @@ Cancellation value / gross, % of COD orders over Rs 8k confirmed, time-to-confir
 
 ## Founder decisions needed
 - Threshold (Rs 8,000 / Rs 20,000 are proposals), advance amount, and OK to add the checkout note (customer-facing).
+
+
+## STATUS Dec 11 (Founder): ONLY wording #1 approved and LIVE (kordovan commit c6353f1: sections/cart-drawer.liquid + sections/main-cart.liquid, non-MTO carts). #2 and #3 NOT approved, NOT live. Before-values: ops/seats/store-cro/before/2026-12-11/. Read back on live /cart and homepage: OK. Revert = restore those two files. Watch: cart-to-checkout rate vs prior week.
