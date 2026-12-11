@@ -200,4 +200,4 @@ Meta last-3d, 15 active ads, ~Rs 21.7k spend (~Rs 7.2k/day, under the Rs 10k cap
 - Creative ids: 1388616753223309, 1637144097548436, 1917423193580674, 1169649952119305, 1875374060451146, 1508074071251245. Price Rs 2,450, no discount.
 - Budget cap: paused st_jacket_cutforyou_v1 (120256397983170428, Rs 3,373 spent, 0 purchases) to stay under cap. Total active daily Meta budget = Rs 9,990 (6,990 existing + 3,000 Razor). Read back.
 - Kill rule (Founder): pause any Razor ad at Rs 1,000 spent with no sale. Scale +20-30% when Shopify-confirmed CPA <= Rs 800 (48h/24h locks).
-- Status at read-back: ad sets ACTIVE/IN_PROCESS (review); 3 of 6 ads visible, rest still publishing; re-check next run.
+- Status at read-back: all 6 ads exist, ACTIVE, effective_status PENDING_REVIEW (Meta review). Check delivery and rejections next run.
