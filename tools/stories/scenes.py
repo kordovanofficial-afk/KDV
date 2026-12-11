@@ -1,0 +1,21 @@
+S={
+1:"wooden oak desk surface, a small clay cup of steaming chai at the upper-left corner, window with pale winter sun, warm cosy tone, empty wooden desk area in the lower centre",
+4:"top-down view of a plain bowl of dates on white linen cloth at the lower centre, soft morning window light, calm, large empty linen area above",
+6:"misty winter morning park bench, cold haze, empty wooden bench slats in the foreground, blurred bare trees far away, cool grey light",
+7:"office floor beside a wooden desk with a closed laptop on the desk edge, pale morning window light, empty floor area in the centre",
+9:"clean light oak desk surface top-down, soft window light, a pen on the right, empty desk area in the centre left",
+12:"dressing room counter with soft warm light, a white sherwani hanging out of focus in the background, empty counter area in the lower centre",
+14:"quiet cafe window seat, a ceramic mug on a wooden table, daylight, empty table area in the centre",
+16:"dark charcoal door and a pale window light, moody, empty dark space in the centre",
+17:"clean dark graphite stone surface with soft side light, empty surface, minimal, moody",
+18:"rooftop ledge at dusk, blue and orange sky, soft blurred city lights far away, no landmarks, a clay cup of chai on the ledge at the right, empty ledge area in the centre",
+20:"warm wooden table by a window, soft warm window light, cream tissue paper and kraft paper on the table, empty centre",
+21:"car interior dashboard from the driver seat, blurred road ahead through the windscreen, daylight, no logos, empty dashboard area in the lower centre",
+22:"dark charcoal door with a pale window light, close detail, moody, empty dark space",
+23:"hallway floor by a front door, a folded grey jacket on the floor at the left, soft daylight, empty floor area in the centre",
+26:"clean white desk top-down with soft light, a blurred worn thick brown wallet at the right side, empty white desk area in the centre left",
+28:"dark wood shelf with a single warm lamp glowing, moody, empty shelf area in the centre",
+29:"dark slate stone surface with soft side light, minimal, empty surface in the lower centre",
+30:"warm wooden table top-down in warm light, empty table, cosy",
+}
+SUF=", professional phone photograph, natural light, shallow depth of field, realistic, no text, no logos, no people, no hands, no faces, no coins"
