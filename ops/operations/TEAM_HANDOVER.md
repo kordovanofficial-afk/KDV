@@ -112,3 +112,4 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Waiting on Founder: pick style/pipeline/milestones for the 2026-27 brand film; regenerate 2 gifting images (KODO with blank cards, wallets with correct "KORDOVAN" text); Gmail auto-forward admin@ to corporate@; iPhone cart test; request indexing for gifting page + wallet guide; LinkedIn route for 75 form-only companies; open Dec 8 jacket decisions file.
 - Still open from earlier: Tahir = hat restock + unfulfilled orders list; Ahsan = product photos, daily STORE SALES, filming list.
 - Next check-in Dec 13.
+| Dec 11 | Mr. Tahir | `downloads/For_Tahir_Dec11_pending_orders.txt` | Status of 3 big pending COD orders (#23255, #23235, #23288): confirmed? dispatched? (WhatsApp from Kapso blocked, outside 24h window; Founder to forward) | open |
