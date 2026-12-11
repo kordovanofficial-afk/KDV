@@ -37,3 +37,8 @@
 Numbers: 10 Shopify orders (PKT day), Rs 43.8K gross, net Rs 29.7K; 1 card link expired. Meta spend about Rs 6.4K (by 21:07 PKT), Meta-reported 4 purchases / Rs 12.7K. Blended Shopify CPA about Rs 715 (ceiling 1,400-2,200).
 Actions: CRO audit written (ops/seats/store-cro/CRO_AUDIT_2026-12-08.md); duplicate-line test (no bug); live theme fixes: cart-drawer footer follows cart contents (no false COD/7-day returns on MTO), MTO size gate (no silent size S), cart-page banner; ads: paused mocha_twowallets, paused idle Prospecting set, raised gloves_gift 500->600, held gloves_feel at 600.
 Open: Founder to answer why orders arrive with 2-3 lines of one product; check hold rule on unconfirmed orders (answered: phone-confirmed). Tomorrow: Dec 9 blog publish day (gloves guide + reel), gloves_feel re-read, stopdigging/coldmorning kill lines, returns split by product (brown vs black gloves).
+
+## 2026-12-11 morning brief
+- Dec 10 (PKT): 10 orders, Rs 44,100 (Shopify), none cancelled; 6 unfulfilled all new evening orders. Ads check skipped (credit-light); no changes made.
+- Shipped Dec 10: cart-drawer 100dvh fix, corporate gifting page live + footer link, /pages/corporate unpublished + 301, wallet guide published (coins line removed, FAQ JSON-LD 4 Qs), warranty removed on faux/vegan.
+- Open: wallet reel, verified-email outreach (scraper approach), signature link, GSC indexing requests (Founder), Dec 11 price-title CTR read.
