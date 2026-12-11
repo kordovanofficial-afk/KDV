@@ -21,6 +21,14 @@ Drafted Dec 11 2026. Nothing below is applied until the Founder says yes.
 WhatsApp: "Assalam o Alaikum, thank you for your Kordovan order [#]. For orders of this size we confirm every order before dispatch. Please reply YES to confirm and we will ship it right away. You can also pay online by bank transfer, JazzCash or Easypaisa."
 Checkout note (optional, large orders only): "We confirm larger Cash on Delivery orders by WhatsApp or phone before dispatch."
 
+## Added Dec 11 (Founder: after the Google review from a Faisalabad customer refused COD with an unclear explanation)
+Problem: the customer was told "advance payment" with no reason. Fix = say WHY, in one calm line, at three points. Wording is DRAFT (L2), not live. No city names, no promise of COD for any area.
+1. Checkout note, ALL orders (short): "Cash on Delivery is confirmed order by order. If we can't offer it for your address or order, we'll tell you why and share an easy prepaid option."
+2. Checkout note, large orders (replaces the optional line above): "For larger Cash on Delivery orders we confirm by WhatsApp or phone before dispatch, so your order reaches you safely."
+3. WhatsApp when COD is not offered: "Assalam o Alaikum, thank you for your Kordovan order [#]. We couldn't confirm Cash on Delivery for this order, because the courier's cash-on-delivery service is not available for every address and order. To keep your order moving, you can pay online by bank transfer, JazzCash or Easypaisa, and we'll dispatch right away. If you'd like to talk it through, reply here and we'll help."
+Rules: the reason is always given; never blame the customer or the courier by name; no discount or compensation offered (Founder-only).
+Open check before wording #3 goes live: confirm with Mr. Tahir the real reason COD gets declined (courier serviceability vs our own rule), so the sentence is true.
+
 ## Metrics to read on Dec 25
 Cancellation value / gross, % of COD orders over Rs 8k confirmed, time-to-confirm, RTO on released orders, any drop in order count (cost of friction).
 
