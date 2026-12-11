@@ -192,3 +192,12 @@ Meta last-3d, 15 active ads, ~Rs 21.7k spend (~Rs 7.2k/day, under the Rs 10k cap
 - Paused ads `st_gloves_notallleather_v1` (120256431193000428; Rs 1,454/purchase, ROAS 1.6) and `st_vault_digging_v1` (120256397760420428; Rs 1,140/purchase). Read-back: IN_PROCESS (re-verify).
 - Total budgets of active ad sets about Rs 8.6k + Retarget campaign budgets, under the Rs 10,000/day cap. Hat ads not pushed (hat orders carry the fake-COD cancels).
 - Correction: earlier "creative fatigue" diagnosis was wrong; frequency only 1.1-2.5. Click drop is mix shift to cold tests.
+
+## 2026-12-11 (evening PKT) RAZOR LAUNCH: KDV | RAZOR | Angle Test | Dec
+- Campaign 120256519784480428 (ABO, OUTCOME_SALES). 6 ad sets x Rs 500/day = Rs 3,000/day, feed-only (FB feed + IG stream; IG Explore deprecated by Meta).
+- Ad sets: A1 bulkkiller 120256519841180428 | A2 thumbpush 120256519841230428 | A3 staysin 120256519841340428 | A4 carousel 120256519841450428 | A5 jacketpocket 120256519841490428 | A8 beforeafter 120256519841550428.
+- Targeting = test-lane template: 9 cities, Advantage+ audience, LLA 1%/3% in, all six exclusions incl. COD Refusers 120253660257910428 (read back OK).
+- Creative ids: 1388616753223309, 1637144097548436, 1917423193580674, 1169649952119305, 1875374060451146, 1508074071251245. Price Rs 2,450, no discount.
+- Budget cap: paused st_jacket_cutforyou_v1 (120256397983170428, Rs 3,373 spent, 0 purchases) to stay under cap. Total active daily Meta budget = Rs 9,990 (6,990 existing + 3,000 Razor). Read back.
+- Kill rule (Founder): pause any Razor ad at Rs 1,000 spent with no sale. Scale +20-30% when Shopify-confirmed CPA <= Rs 800 (48h/24h locks).
+- Status at read-back: ad sets ACTIVE/IN_PROCESS (review); 3 of 6 ads visible, rest still publishing; re-check next run.
