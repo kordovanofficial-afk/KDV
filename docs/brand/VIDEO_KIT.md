@@ -31,3 +31,9 @@ Static posts/covers: Mid-Century Poster only.
 - Raspberrymusic - "Lofi Hip Hop Upbeat" (CC BY 4.0, credit required): https://commons.wikimedia.org/wiki/File:Raspberrymusic_-_Lofi_Hip_Hop_Upbeat.ogg
 - Rejected: Purrple Cat and similar NC/SA licences. Credit line for CC BY goes in the reel caption.
 - Voice: Chatterbox, slowed 0.94 and pitched down (see LOCKED line above). Pipeline: tools/reel/README.md.
+
+## 2026-12-11 BRAND FILM (Founder picks)
+- Style: B, Blender clay stop-motion (tools/claymation/, claylib MIT). Scene: tools/claymation/kordovan_bench.py.
+- Music: Peter Bille Larsen "Piano Nocturne No. 2 (A Loving Venus Brought You Stars)", CC0 (archive.org id Peter-Bille-Larsen-nocturne-no-2-A-Loving-Venus-Brought-You-Stars). No credit needed.
+- Narration: Deepgram Aura-2 voice "hyperion" via Cloudflare Workers AI (free 10,000 neurons/day; ~2,727 neurons per 1,000 characters). Founder liked it Dec 11 after negative feedback on the Chatterbox voice. OPEN: confirm Deepgram terms for commercial/ad use; whether reels also switch from Chatterbox (Founder to say).
+- Image model for any stills: @cf/black-forest-labs/flux-1-schnell (no seed param).
