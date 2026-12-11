@@ -1,5 +1,5 @@
 # Reel pipeline (Founder Dec 6: a reel with every blog, posted to Instagram + YouTube Shorts)
-Style kit: docs/brand/VIDEO_KIT.md (Frontier Sign intro -> Workshop Blueprint body -> Mid-Century Poster end card). Voice: Chatterbox (slowed 0.94, pitched down) | Music: Sappheiros "Perspective" CC BY 3.0 (credit line is auto-added to captions). All free/open source.
+Style kit: docs/brand/VIDEO_KIT.md (Frontier Sign intro -> Workshop Blueprint body -> Mid-Century Poster end card). Voice: Deepgram Aura-2 'hyperion' via Cloudflare Workers AI (free; Chatterbox fallback) | Music: Sappheiros "Perspective" CC BY 3.0 (credit line is auto-added to captions). All free/open source.
 ## Run
 1. Once per fresh container: `tools/reel/setup.sh` (torch CPU + chatterbox, ~6 min; needs ffmpeg + node playwright, preinstalled).
 2. Write `tools/reel/specs/<slug>.json` (copy jacket-price-bands.json): hook (h1 with | line breaks, h2, say), 3-5 points (title, big, sub, say), end (h1, h2, product image URL from Shopify CDN, caption, cta, say), captions (instagram, youtube_title/desc/tags).

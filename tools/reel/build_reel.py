@@ -17,7 +17,8 @@ keys=["hook"]+[f"p{i}" for i in range(len(spec["points"]))]+["end"]
 tl={};pos=1.9;vf=[]
 for k in keys:
     o=os.path.join(out,f"v_{k}.wav")
-    sh("ffmpeg","-loglevel","error","-y","-i",os.path.join(out,f"n_{k}.wav"),"-af","asetrate=24000*0.90,aresample=44100,atempo=0.94,highpass=f=60,bass=g=3","-ar","44100",o)
+    af=("aresample=44100" if open(os.path.join(out,"NARR_VOICE")).read().strip()=="aura" else "asetrate=24000*0.90,aresample=44100,atempo=0.94,highpass=f=60,bass=g=3")
+    sh("ffmpeg","-loglevel","error","-y","-i",os.path.join(out,f"n_{k}.wav"),"-af",af,"-ar","44100",o)
     with contextlib.closing(wave.open(o)) as w:d=w.getnframes()/w.getframerate()
     tl[k]=[round(pos,2),round(pos+d,2)];vf.append((k,pos,o));pos+=d+0.3
 end_s=tl["end"][0]

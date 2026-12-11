@@ -23,7 +23,7 @@ Static posts/covers: Mid-Century Poster only.
 
 ## DECISIONS Dec 6
 - Music: LOCKED Dec 6. Lo-fi, Sappheiros "Perspective (Lofi Hip Hop)", CC BY 3.0. Credit line is REQUIRED in every caption (build_reel.py adds it). Music ducks under the voice (sidechain).
-- Voice: LOCKED Dec 6. Chatterbox (MIT, CPU, seed 4, exaggeration 0.3, cfg_weight 0.3), post-processed slower and deeper: asetrate=24000*0.90, aresample=44100, atempo=0.94, highpass=60, bass +3. Kokoro and Piper rejected.
+- Voice: SUPERSEDED Dec 11 by Aura-2 hyperion (Founder: reels too). Old lock was Chatterbox (MIT, CPU, seed 4, exaggeration 0.3, cfg_weight 0.3), post-processed slower and deeper: asetrate=24000*0.90, aresample=44100, atempo=0.94, highpass=60, bass +3. Kokoro and Piper rejected.
 
 ## LO-FI CANDIDATES (sources: Wikimedia Commons, licence shown on each file page; checked Dec 6)
 - Loyalty Freak Music - "Softly" (CC0, no credit needed): https://commons.wikimedia.org/wiki/File:Loyalty_Freak_Music_-_06_-_Softly.ogg
