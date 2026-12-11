@@ -179,3 +179,10 @@ Last-7d per-ad Meta (spend / CTR / freq / ATC / purchases): Comparison 6,054 / 2
 Shopify orders by utm_content since Dec 4 (PKT): gloves_feel 5 (#23269, 23283, 23284, 23287, 23319), warm_vault_stopdigging 6 (#23256, 23272, 23274, 23282, 23286, 23304), gloves_gift 3, h1_comparison 3 (+1 voided), hat_notforeveryone 2 (#23275, #23314), vault_digging 2, gloves_notallleather 1, coldmorning 1, bof_clean_v2 2, clifford_status_v2 1, rtw_gloves 1. About 50% of orders carry no UTM.
 Verdicts: no ad on a kill rule. Jacket tests (cutforyou 2,897, size10s 1,784) below the Rs 4-5K read and the cart-drawer/size-gate fixes are fresh: HOLD, read at Rs 4-5K. Retarget v2 frequency 2.49, creative fatigue score 0.37 (Meta): CPA ~944 still inside ceiling, so HOLD, plan a fresh retarget creative (new ad, never an edit). gloves_gift lock ends tonight 22:20 PKT. No budget moves: total unchanged, under the Rs 10,000 cap.
 Orders/day vs 25 target: last 2 full days 5 and 8 orders (Dec 8 and Dec 9 PKT), about 1/3 of target. Blocker: cold-traffic volume converts at ~1 order per Rs 900-1,100 of spend, so 25/day needs about Rs 22-27K/day at today's CPA: above the Rs 10K cap; the lever inside the cap is conversion rate (jackets page, PDP) and more winners in the gloves/Vault lanes.
+
+## 2026-12-11 13:17 PKT monitor run (light read, no changes)
+Meta last-3d, 15 active ads, ~Rs 21.7k spend (~Rs 7.2k/day, under the Rs 10k cap). Meta-reported purchases; Shopify cross-check NOT run this pass.
+- Retarget v2 bof_clean_v2: 3 purch, CPA 683 (best), freq 1.86, CTR 3.14%.
+- st_hat_notforeveryone_v2: 2 purch, 741. st_gloves_notallleather_v1: 2 purch, 1,263 on Rs 2,526.
+- Watch: Comparison (TOF-M H1) Rs 2,517, 0 purch, CTR 2.44%. st_jacket_size10s_v1 Rs 1,775, 0 purch, CTR 4.5% (strong clicks). st_jacket_cutforyou_v1 Rs 1,445, 0 purch, CTR 3.7%. tof_vault_scene_stopdigging_solo_v1 Rs 1,536, 0 purch.
+- Jacket tests: hold until Rs 4-5K spend (standing rule). Actions: NONE (no kill-rule trigger confirmed, no budget moves). Shopify orders by utm_content + stock check due next run.
