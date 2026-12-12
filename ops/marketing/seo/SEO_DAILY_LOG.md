@@ -48,3 +48,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 - "original leather jacket price": CTR 5.1% -> 2.9% (pos 4.7 -> 4.3, impr 492 -> 908): more impressions on broader terms diluted CTR; clicks flat (25 -> 26). HOLD.
 - "leather wallet price in pakistan": CTR 7.8% -> 4.3% (pos 6.3 -> 4.2), clicks 10 -> 7 on ~150 impr. Too few clicks to judge (3 clicks apart); HOLD, re-read Dec 25. Oxford page not in the top price queries (too small).
 - Verdict: no page meets the revert rule with confidence (needs a clean CTR drop at stable position and enough clicks). No change made, nothing for the weekly approvals bundle. Next read: Dec 25.
+
+- 2026-12-12 row 12: 'wallet for men' ranks /collections/mens-leather-wallets (5,445 impr, 18 clicks, 0.33% CTR, pos 7.1). Drafted new title/meta + before-value, added to WEEKLY_APPROVALS (L2, not applied). Watch: CTR for the query, re-read Dec 26.
