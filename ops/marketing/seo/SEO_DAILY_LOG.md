@@ -52,3 +52,4 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 - 2026-12-12 row 12: 'wallet for men' ranks /collections/mens-leather-wallets (5,445 impr, 18 clicks, 0.33% CTR, pos 7.1). Drafted new title/meta + before-value, added to WEEKLY_APPROVALS (L2, not applied). Watch: CTR for the query, re-read Dec 26.
 
 - 2026-12-12 BLOG: published jackets 'original vs fake' article (article 600248549616). Read back OK. Reel pending.
+- 2026-12-12 row 12 APPLIED (Founder approved in chat): mens-leather-wallets SEO title/meta full-replace, read back OK. Before-value: ops/seats/seo-analytics/before/2026-12-12/mens-leather-wallets_seo.json. Re-read GSC CTR 'wallet for men' on Dec 26; revert if CTR falls at stable position.
