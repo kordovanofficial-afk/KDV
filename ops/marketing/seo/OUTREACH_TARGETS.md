@@ -58,3 +58,6 @@ Follow-up draft C due Dec 17 to non-repliers (Dec 16 for the Dec 11 batch).
 
 ## RUN LOG 2026-12-12 (drift-send, ~12:00 PKT)
 Inbox: no human replies, no new bounce (only the known sereneair one). SENT: hilton@hiltonpharma.com, draft A, fact "operating in Pakistan for more than 35 years" (their homepage, Chairman Message). Link /pages/corporate-gifting. No prices, clients, city names. Draft C follow-up due Dec 17.
+
+## RUN LOG 2026-12-12 (drift-send, ~18:30 PKT)
+Inbox: no human replies, no new bounce. SENT: info@macter.com, draft A, fact "more than four decades in pharmaceutical formulations" (their homepage). Link /pages/corporate-gifting. No prices, clients, city names. Draft C follow-up due Dec 17.
