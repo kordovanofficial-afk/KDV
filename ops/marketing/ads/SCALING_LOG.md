@@ -207,3 +207,8 @@ Meta last-3d, 15 active ads, ~Rs 21.7k spend (~Rs 7.2k/day, under the Rs 10k cap
 - Diagnosis so far: Razor ad sets use the SAME audiences as the delivering gloves ad set (LLA 1% + 3% value, same exclusions incl. COD Refusers). Difference = placements: Razor is FB feed + IG stream only; gloves ad set runs all placements. Frequency 3 on 3 impressions (a3) = one person seen 3 times, so the feed-only pool is tiny. Suspect: feed-only + small LLA = almost no auction inventory; or review lag.
 - Action: NONE (no edits, resets delivery). Non-Razor ads: no kill rule hit (all spend Rs 20-300 so far today, none near ceiling). No budget changes; cap unchanged.
 - Proposal for Founder (L3, new ad sets): if still <100 impressions per ad set at the 21:30 PKT check, duplicate the Razor ad sets with Advantage+ placements (keep feed first) and pause the feed-only ones. Needs Founder yes.
+
+## 2026-12-12 21:30 PKT Razor 24h read (Founder-requested; no changes made, per his "let it be")
+- Razor total (since launch): spend Rs 2,315; 8,491 impressions; 70 link clicks; 1 ATC (A2); Meta purchases 0. Shopify: order #23348 Rs 2,950 (Razor wallet, COD pending) utm meta/razor_angle_test/rz_a3_staysin. Shopify CPA so far Rs 2,315 per order (n=1, COD not confirmed; target <= 800).
+- Per ad (spend / clicks / CTR / CPC / LPV): A3 staysin 328/8/0.89%/41/4 (1 order) | A2 thumbpush 367/11/1.01%/33/9 (1 ATC) | A5 jacketpocket 397/13/1.85%/31/14 | A1 bulkkiller 418/10/0.93%/42/9 | A8 beforeafter 401/15/1.22%/27/13 | A4 carousel 405/13/1.38%/31/6.
+- No ad near the Rs 1,000 kill. No scaling (needs CPA <= 800 on confirmed orders). Cap unchanged. Next read: when ads approach Rs 1,000 each (~day 3).
