@@ -25,7 +25,7 @@ P6. `articleCreate` in the matching blog (isPublished true, author Kordovan, SEO
 P7. Append to BLOG_QUEUE.md Published log + SEO_DAILY_LOG.md; clear `## READY BRIEF`; add internal-link REQUESTS for 1-2 older articles to `ops/seats/seo-analytics/INBOX.md` (editing old articles needs the Founder's yes: never do it here). Note for the Founder: "Request indexing in Search Console" for the new URL (manual).
 P8. Commit + push to the session branch (never `kordovan`). Send the Founder 3 lines: title, live link, number to watch (GSC clicks on that URL at 14 days). STOP.
 
-P9 (PUBLISH DAYS ONLY, Founder Dec 6: 'every other day give me a reel along with the blog'). After P8, make the reel for the article just published, following tools/reel/README.md: write tools/reel/specs/<slug>.json from the LIVE article (facts only), run setup.sh if tools/reel/.venv is missing, run build_reel.py, CQRO-check the script + captions, commit the output folder to the session branch, then send the Founder BOTH mp4 files + CAPTIONS.txt (SendUserFile) with one line: what the reel says and which link to post. If the build fails, say so, still send the captions, and log the failure in BLOG_QUEUE.md. Never post anything.
+P9 SUSPENDED (Founder Dec 12: 'dont make any new reels for the blogs, just publish and create blogs; we will work on a better way to handle the reel thing after some time'). Do NOT build, spec or send reels on blog days. Reel tooling in tools/reel/ stays as is. Resume only when the Founder says so.
 
 ## Quality bar (what "good" means here)
 Experience: real product facts, honest limits. Expertise: leather types, care, sizing explained correctly. Authority: cite only facts we can prove; no invented stats. Trust: no exaggeration, terms stated with reasons.
