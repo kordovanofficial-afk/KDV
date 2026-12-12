@@ -50,3 +50,8 @@ NEXT (daily, cap 5 now): pcl@... see CSV: info@packages.com.pk, pchl@pchotels.co
 ## RUN LOG 2026-12-11 (15:08 PKT daily run)
 Inbox check: no human replies. 1 bounce: branding@sereneair.com (550 user locked, permanent). Bounce rate 1/5 = 20% (>10% stop rule), so NO new sends today. Founder informed. Resume decision: Founder. Remove sereneair from follow-ups. Follow-up (draft C) for the other 4 still due Dec 16.
 SENT Dec 11 (resumed): info@lucky-cement.com, draft A, personalised from homepage line. New cadence (Founder): ONE email every 3h via task 'Outreach: 1 email every 3 hours' (09:07-21:07 PKT, 5/day max); old daily task disabled.
+
+## RUN LOG 2026-12-12 (drift-send, ~10:10 PKT)
+Inbox check (corporate@): no human replies; only the known sereneair bounce (1 of 6 sends before this one = 16.7%, already known to the Founder who resumed sends Dec 11; any NEW bounce = stop and tell Founder).
+SENT Dec 12: info@ferozsons-labs.com, draft A, fact from their homepage: "Since 1956". Link /pages/corporate-gifting. No prices, client names, city names.
+Follow-up draft C due Dec 17 to non-repliers (Dec 16 for the Dec 11 batch).
