@@ -55,3 +55,6 @@ SENT Dec 11 (resumed): info@lucky-cement.com, draft A, personalised from homepag
 Inbox check (corporate@): no human replies; only the known sereneair bounce (1 of 6 sends before this one = 16.7%, already known to the Founder who resumed sends Dec 11; any NEW bounce = stop and tell Founder).
 SENT Dec 12: info@ferozsons-labs.com, draft A, fact from their homepage: "Since 1956". Link /pages/corporate-gifting. No prices, client names, city names.
 Follow-up draft C due Dec 17 to non-repliers (Dec 16 for the Dec 11 batch).
+
+## RUN LOG 2026-12-12 (drift-send, ~12:00 PKT)
+Inbox: no human replies, no new bounce (only the known sereneair one). SENT: hilton@hiltonpharma.com, draft A, fact "operating in Pakistan for more than 35 years" (their homepage, Chairman Message). Link /pages/corporate-gifting. No prices, clients, city names. Draft C follow-up due Dec 17.
