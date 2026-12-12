@@ -50,3 +50,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 - Verdict: no page meets the revert rule with confidence (needs a clean CTR drop at stable position and enough clicks). No change made, nothing for the weekly approvals bundle. Next read: Dec 25.
 
 - 2026-12-12 row 12: 'wallet for men' ranks /collections/mens-leather-wallets (5,445 impr, 18 clicks, 0.33% CTR, pos 7.1). Drafted new title/meta + before-value, added to WEEKLY_APPROVALS (L2, not applied). Watch: CTR for the query, re-read Dec 26.
+
+- 2026-12-12 BLOG: published jackets 'original vs fake' article (article 600248549616). Read back OK. Reel pending.

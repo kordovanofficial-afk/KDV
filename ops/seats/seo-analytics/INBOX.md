@@ -7,3 +7,5 @@
 
 ## 2026-12-09 Founder ruling: Lifetime warranty
 Sourced. Covers cracking/flaking of the leather and defects in zippers, buttons, accessories. Excludes cuts, damage, rough use. Do NOT remove from PDPs, drawer, SEO descriptions. Not to be stretched beyond this scope.
+
+- 2026-12-12 (Content): request internal links TO /blogs/jackets/how-to-tell-an-original-leather-jacket-from-a-fake-in-pakistan from /blogs/news/real-vs-fake-leather-how-to-check and /collections/mens-leather-jackets (guide link under the grid). Old articles not edited by Content.
