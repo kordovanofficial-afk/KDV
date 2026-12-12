@@ -51,3 +51,9 @@ Open: Founder to answer why orders arrive with 2-3 lines of one product; check h
 - Film render: 382/720 frames, relaunched; guard task will assemble and send.
 - Outreach: one email per 3h running.
 - Needs Founder yes: Razor pause + price; COD thresholds; forward Tahir question.
+
+## 2026-12-12 (Sat) wrap-up, 21:10 PKT
+- Orders today (PKT, live, ex-cancelled #23341): 9, Rs 32,350 (mostly gloves; Vault #23342, Razor #23348 Rs 2,950 pending COD, no UTM captured). Meta spend so far ~Rs 6,244 (Razor ~2,113). Blended spend/order ~Rs 694 (Shopify-real CPA far inside ceiling; many orders still COD-pending, so real number will drift up).
+- RAZOR: started delivering this afternoon after review. All 6 ads live: spend Rs 296-376 each, 7.7K impressions, 62 link clicks, 1 ATC (A2), 0 Meta-reported purchases. CTR: A5 jacket-pocket 1.98%, A8 before/after 1.33%, A4 carousel 1.15%, A2/A1/A3 ~0.9%. Kill rule (Rs 1,000, no sale) not reached by any. Founder's "let it be" respected: no edits; feed-only duplicate proposal is withdrawn since it is delivering.
+- Others: gloves_feel 2 purchases Rs 5,400 on Rs 661 (CPA 330); gloves_gift 1 on Rs 372; Retarget bof_clean_v2 2 purchases Rs 5,900 on Rs 401. No kill-rule hits, no budget changes, cap unchanged.
+- Tomorrow: Razor read at Rs 1,000/ad; gloves_feel raise read Dec 13 after 17:51 PKT; Dec 14 funnel read.
