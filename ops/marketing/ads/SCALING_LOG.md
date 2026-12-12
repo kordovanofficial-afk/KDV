@@ -201,3 +201,9 @@ Meta last-3d, 15 active ads, ~Rs 21.7k spend (~Rs 7.2k/day, under the Rs 10k cap
 - Budget cap: paused st_jacket_cutforyou_v1 (120256397983170428, Rs 3,373 spent, 0 purchases) to stay under cap. Total active daily Meta budget = Rs 9,990 (6,990 existing + 3,000 Razor). Read back.
 - Kill rule (Founder): pause any Razor ad at Rs 1,000 spent with no sale. Scale +20-30% when Shopify-confirmed CPA <= Rs 800 (48h/24h locks).
 - Status at read-back: all 6 ads exist, ACTIVE, effective_status PENDING_REVIEW (Meta review). Check delivery and rejections next run.
+
+## 2026-12-12 13:17 PKT monitor run (Razor focus, Founder: "focus completely on RAZOR")
+- Razor campaign 120256519784480428 (launched Dec 11 21:31): ~16h, total spend under Rs 3, ~10 impressions, 0 clicks, 0 ATC/sales. All 6 ads + ad sets ACTIVE, delivery "active", no errors from ads_get_errors. Kill rule not near (Rs 0 vs Rs 1,000).
+- Diagnosis so far: Razor ad sets use the SAME audiences as the delivering gloves ad set (LLA 1% + 3% value, same exclusions incl. COD Refusers). Difference = placements: Razor is FB feed + IG stream only; gloves ad set runs all placements. Frequency 3 on 3 impressions (a3) = one person seen 3 times, so the feed-only pool is tiny. Suspect: feed-only + small LLA = almost no auction inventory; or review lag.
+- Action: NONE (no edits, resets delivery). Non-Razor ads: no kill rule hit (all spend Rs 20-300 so far today, none near ceiling). No budget changes; cap unchanged.
+- Proposal for Founder (L3, new ad sets): if still <100 impressions per ad set at the 21:30 PKT check, duplicate the Razor ad sets with Advantage+ placements (keep feed first) and pause the feed-only ones. Needs Founder yes.
