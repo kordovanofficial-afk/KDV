@@ -113,3 +113,11 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Still open from earlier: Tahir = hat restock + unfulfilled orders list; Ahsan = product photos, daily STORE SALES, filming list.
 - Next check-in Dec 13.
 | Dec 11 | Mr. Tahir | `downloads/For_Tahir_Dec11_pending_orders.txt` | Status of 3 big pending COD orders (#23255, #23235, #23288): confirmed? dispatched? (WhatsApp from Kapso blocked, outside 24h window; Founder to forward) | open |
+
+## Dec 13 check-in
+- Bridge watch: OK. WhatsApp connected, queue 0, 36 sent / 0 failed since restart, last sent 07:01Z.
+- HQ: no new/in-progress assignments, no answered Boardroom items.
+- Plan: nothing due today (Dec 14 funnel read tomorrow; Razor read Dec 14 21:30 PKT).
+- Done: jacket PDP SEO + wallets collection SEO applied (Founder yes), blog brief for Dec 15, outreach email to AGP.
+- Waiting on Founder: COD rule thresholds; forward Tahir note (orders #23255, #23235, #23288, #23337); hat restock (Clifford Brown/L at -2, no hat ads); Google review reply; request GSC indexing for new blog URLs.
+- Next check-in Dec 15.
