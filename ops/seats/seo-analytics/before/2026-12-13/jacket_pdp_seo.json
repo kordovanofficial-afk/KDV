@@ -4,13 +4,16 @@
   "seo": {
    "title": "The Spy Brown Leather Bomber Jacket for Men | Rs 28,500",
    "description": "Brown bomber leather jacket for men in top-grain sheepskin, Rs 28,500. Made to order in your size, about 3 weeks to your door, free delivery, lifetime warranty."
-  }
+  },
+  "descriptionHtml_first_para": "<p>Five outer pockets, a high neck that closes against wind, and rib-knit cuffs that seal the sleeve. Quietly the most practical jacket in the range.</p>"
  },
  "Alison": {
   "id": "gid://shopify/Product/8180111933680",
   "seo": {
    "title": "Alison Black Leather Biker Jacket for Women | Rs 26,000",
    "description": "Black biker leather jacket for women in top-grain sheepskin, Rs 26,000. Made to order in your size, about 3 weeks to your door, free delivery, lifetime warranty."
-  }
- }
+  },
+  "descriptionHtml_first_para": "<p>A proper women's biker — notch lapels, a zip front, and a cut that follows the waist rather than hanging off it. Semi-aniline black leather, so the grain still shows.</p>"
+ },
+ "note": "Fix A = a new <p> line inserted at the very top of descriptionHtml; revert = delete that first <p>."
 }
