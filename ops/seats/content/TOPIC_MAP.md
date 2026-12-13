@@ -6,7 +6,7 @@ Order = priority. Status: [ ] open, [x] published.
 ## A. Jackets (65% of all demand)
 1 [ ] Leather jacket price in Pakistan 2026: what each price band buys (2,556 @4.9; check overlap with collection price section)
 2 [ ] How to tell an original leather jacket from a fake (original leather jacket 327 @5.3, pure leather jacket 355 @6.5)
-3 [ ] Sheepskin vs cowhide vs goatskin vs PU jackets: which is right for Pakistani winters
+3 [~ briefed Dec 13] Sheepskin vs cowhide vs goatskin vs PU jackets: which is right for Pakistani winters
 4 [ ] Biker vs bomber vs racer vs trucker: which leather jacket suits you (biker jacket pakistan 325 @3.9)
 5 [ ] Leather jacket size guide: measure your chest and pick your size (we run a chest-size test)
 6 [ ] Women's leather jackets in Pakistan: styles, fits, prices (female leather jackets 606 @4.0; jackets for ladies 462)

@@ -57,3 +57,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 
 - 2026-12-13 row 13: jacket PDP CTR fix drafted for Spy + Alison (collection-intent queries land on PDPs: Spy 6,058 impr/30 clicks, Alison 1,587/10). Before-values saved, added to WEEKLY_APPROVALS (L2, not applied). Re-read Dec 27 if approved.
 - 2026-12-13 row 13 APPLIED (Founder approved in chat): Spy + Alison SEO titles (full replace) and top-of-description 'See all ... leather jackets' link. Read back OK. Before: ops/seats/seo-analytics/before/2026-12-13/jacket_pdp_seo.json. Re-read GSC CTR Dec 27, revert if CTR falls at stable position.
+
+- 2026-12-13 BLOG ideation: brief written for TOPIC_MAP #3 'Sheepskin vs cowhide vs goatskin vs PU' (target 'sheep leather jacket' 163 impr @5.7). Publish next run.
