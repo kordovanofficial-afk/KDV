@@ -212,3 +212,11 @@ Meta last-3d, 15 active ads, ~Rs 21.7k spend (~Rs 7.2k/day, under the Rs 10k cap
 - Razor total (since launch): spend Rs 2,315; 8,491 impressions; 70 link clicks; 1 ATC (A2); Meta purchases 0. Shopify: order #23348 Rs 2,950 (Razor wallet, COD pending) utm meta/razor_angle_test/rz_a3_staysin. Shopify CPA so far Rs 2,315 per order (n=1, COD not confirmed; target <= 800).
 - Per ad (spend / clicks / CTR / CPC / LPV): A3 staysin 328/8/0.89%/41/4 (1 order) | A2 thumbpush 367/11/1.01%/33/9 (1 ATC) | A5 jacketpocket 397/13/1.85%/31/14 | A1 bulkkiller 418/10/0.93%/42/9 | A8 beforeafter 401/15/1.22%/27/13 | A4 carousel 405/13/1.38%/31/6.
 - No ad near the Rs 1,000 kill. No scaling (needs CPA <= 800 on confirmed orders). Cap unchanged. Next read: when ads approach Rs 1,000 each (~day 3).
+
+## Dec 13 ~20:03 PKT: Founder-approved cut/push after weekly+daily funnel read
+Founder: "ok go ahead, but also check the overall add to carts and initiate checkouts ... then decide".
+Funnel Dec 7-13 (account, Meta): LPV 2,515 > ATC 147 (5.8%) > IC 90 (61% of ATC) > purchases 38. Daily ATC/IC/P: Dec7 27/16/8, Dec8 21/12/6, Dec9 20/12/3, Dec10 14/11/4, Dec11 19/13/6, Dec12 26/16/8, Dec13(part) 20/10/3.
+Per ad (LPV/ATC/IC/P, spend): gloves_gift 225/24/16/9 4,049 | gloves_feel 497/26/15/9 4,716 | Retarget 357/35/24/6 4,349 | warm_clifford 83/10/7/4 3,252 | hat TOF 131/6/3/2 3,392 | Comparison(TOF-M) 184/7/2/0 5,628 | Vault TOF 102/0/0/0 3,339 | warm_vault 110/7/3/1 2,282 | jacket_size10s 135/3/3/0 3,578 | feeltexture 39/5/1/0 714 | Razor x6 145/4/1/1 5,953.
+Changes (before > after, all read back live): gloves_feel 900>1,080 | gloves_gift 600>720 | Gloves lane 750>900 | TOF-M H1 860>495 | hat TOF ad set PAUSED (was 500; stock/COD cancels) | Vault stop-digging cold ad set PAUSED (was 500; 0 ATC on 102 LPV, 3,339 spend).
+Total daily budgets now 9,075 (was 9,990), under the Rs 10,000 cap. Locks: raises 48h (to Dec 15 20:03), cuts 24h (to Dec 14 20:03). Razor untouched; ads a1,a2,a5,a8 at 967-981 spend with no sale will hit the Rs 1,000 kill rule during Dec 14.
+Watch: gloves stock ~59 men's pairs (Black 30, Brown 29); restock needed if raises hold. Revert if gloves CPA > 1,300.
