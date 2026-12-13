@@ -62,3 +62,4 @@ Inbox: no human replies, no new bounce (only the known sereneair one). SENT: hil
 ## RUN LOG 2026-12-12 (drift-send, ~18:30 PKT)
 Inbox: no human replies, no new bounce. SENT: info@macter.com, draft A, fact "more than four decades in pharmaceutical formulations" (their homepage). Link /pages/corporate-gifting. No prices, clients, city names. Draft C follow-up due Dec 17.
 Dec 13 (drift-send): Inbox: no human replies, no new bounce (only known sereneair). SENT: info@agp.com.pk, draft A, fact "manufacturing pharmaceuticals since 1989" (their homepage). Link /pages/corporate-gifting. No prices, clients, city names. Draft C follow-up due Dec 18.
+Dec 13 (drift-send 13:09Z): Inbox: no human replies, no new bounce (only known sereneair). SENT: info@genixpharma.com, draft A, fact "manufactures a wide variety of dosage forms" (their homepage). Link /pages/corporate-gifting. No prices, clients, city names. Draft C follow-up due Dec 18.
