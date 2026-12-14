@@ -248,3 +248,6 @@ Recommendations (none applied): pause Razor a1/a2/a5 (-Rs 1,500 budget); pause C
 - Live read-back: all 3 ads status ACTIVE, effective_status IN_PROCESS (Meta review). a8c (pocket proof) NOT built.
 - Budget: active ad-set budgets about Rs 7,575 before, +1,200 = about Rs 8,775 (cap 10,000). Gift-box question still open (copy does not promise wrapping).
 - Rules for these: kill an ad at Rs 1,000 spend with no sale; scale only at confirmed Shopify CPA <= Rs 800; 48h lock; no edits without the Founder.
+
+## Dec 14 ~21:00 PKT. Full-account ad report run (Founder request). Daily report trigger updated.
+Full table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-14.md. No live changes. Flags for Founder: Comparison (Rs 12,800 MTD, Shopify ROAS 0.8x), st_jacket_size10s (Rs 3,781, 0 sales), rz_a4 (Rs 1,176, no Shopify-confirmed sale).
