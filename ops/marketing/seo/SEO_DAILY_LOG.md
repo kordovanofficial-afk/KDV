@@ -59,3 +59,4 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 - 2026-12-13 row 13 APPLIED (Founder approved in chat): Spy + Alison SEO titles (full replace) and top-of-description 'See all ... leather jackets' link. Read back OK. Before: ops/seats/seo-analytics/before/2026-12-13/jacket_pdp_seo.json. Re-read GSC CTR Dec 27, revert if CTR falls at stable position.
 
 - 2026-12-13 BLOG ideation: brief written for TOPIC_MAP #3 'Sheepskin vs cowhide vs goatskin vs PU' (target 'sheep leather jacket' 163 impr @5.7). Publish next run.
+- 2026-12-14 row 14 weekly read done: site flat (320 clicks/day vs 312), jacket-brands blog -25% (impr -32%) and wallets collection -16% flagged, no revert (wallets change too recent). Report: ops/marketing/seo/reports/weekly_2026-12-14.md. Watch: wallets collection Dec 26.
