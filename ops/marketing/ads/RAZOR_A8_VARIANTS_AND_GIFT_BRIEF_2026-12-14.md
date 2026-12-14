@@ -59,7 +59,7 @@ Colour note: image = All Red (11 in stock). Black is the safer gift colour for m
 
 ## BUILD STATUS (Dec 14, after Founder "build all three a8 variants and the gift ad")
 Images made with vidIQ free-tier credits (GPT Image 2.6, real Shopify product photo as reference; 60 of 150 free credits used, no spend). Text added by script (Fraunces + Inter), 4:5 only.
-- a8b All Brown before/after: `razor_final/a8b_beforeafter_allbrown_4x5.jpg` REDONE Dec 14 after Founder said the Razor looked too big and elongated; now credit-card proportions (about 1.6:1), held landscape, small in the hand. READY for Founder look.
+- a8b All Brown before/after: `razor_final/a8b_beforeafter_allbrown_4x5.jpg` REDONE Dec 14 (Founder picked the portrait version, smaller Razor in hand). READY for Founder look.
 - a8d card-size: `razor_final/a8d_cardsize_allblack_4x5.jpg` READY for CQRO + Founder look. Headline "Card-sized. That's the whole wallet." (the Razor is slightly wider than the card in the picture, so no "same size" wording.)
 - a8c pocket-proof: NOT BUILT. Two AI attempts failed (wallet poking out of pocket on both sides, odd patch pocket). Needs a real photo (Ahsan, front pocket with a thick wallet vs flat) or drop it.
 - Gift a7: existing `razor_final/a7_gift_allred_4x5.jpg`, unchanged. Waiting on the kraft-box question.
