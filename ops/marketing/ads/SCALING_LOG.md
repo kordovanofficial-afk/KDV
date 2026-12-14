@@ -257,3 +257,5 @@ Before: all ACTIVE. Reasons: Comparison Rs 12,800 MTD at Shopify ROAS 0.8x; jack
 
 ## Dec 14 ~21:30 PKT. RAZOR 2-day read (scheduled). No changes.
 Lifetime: a8 1,218 (1 sale #23355, 1 ATC), a3 1,209 (1 sale #23348), a4 1,180 PAUSED (confirmed), a5 1,160 PAUSED, a2 1,220 PAUSED, a1 1,141 PAUSED. New a8b/a8d/a7 (launched 20:20) no delivery data yet. Kill rule: no active ad at Rs 1,000 with zero sales (a8 and a3 each have one sale). Scale line (Shopify cost/order <= Rs 800 over >=3 orders): nobody close (best ~Rs 1,210/order on 1). Founder: budgets not to move for now.
+
+## Dec 14 ~23:15 PKT. Daily ad report refresh. No changes. Pauses of Comparison/jacket size10s/rz_a4 confirmed PAUSED. Watch: gloves_gift (0 sales last 2 days on Rs 1,712), vault (freq 2.09). Budgets untouched per Founder.
