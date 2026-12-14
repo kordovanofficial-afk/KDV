@@ -254,3 +254,6 @@ Full table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-14.md. No live changes. Fl
 
 ## Dec 14 ~21:15 PKT. PAUSED at Founder's instruction: Comparison (120255717749990428), st_jacket_size10s_v1 (120256431192760428), rz_a4_sixcolours_carousel_v1 (120256519843460428).
 Before: all ACTIVE. Reasons: Comparison Rs 12,800 MTD at Shopify ROAS 0.8x; jacket Rs 3,781 with 0 sales; rz_a4 Rs 1,176 with no Shopify-confirmed sale. Frees about Rs 1,000/day of budget; no raises made.
+
+## Dec 14 ~21:30 PKT. RAZOR 2-day read (scheduled). No changes.
+Lifetime: a8 1,218 (1 sale #23355, 1 ATC), a3 1,209 (1 sale #23348), a4 1,180 PAUSED (confirmed), a5 1,160 PAUSED, a2 1,220 PAUSED, a1 1,141 PAUSED. New a8b/a8d/a7 (launched 20:20) no delivery data yet. Kill rule: no active ad at Rs 1,000 with zero sales (a8 and a3 each have one sale). Scale line (Shopify cost/order <= Rs 800 over >=3 orders): nobody close (best ~Rs 1,210/order on 1). Founder: budgets not to move for now.
