@@ -251,3 +251,6 @@ Recommendations (none applied): pause Razor a1/a2/a5 (-Rs 1,500 budget); pause C
 
 ## Dec 14 ~21:00 PKT. Full-account ad report run (Founder request). Daily report trigger updated.
 Full table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-14.md. No live changes. Flags for Founder: Comparison (Rs 12,800 MTD, Shopify ROAS 0.8x), st_jacket_size10s (Rs 3,781, 0 sales), rz_a4 (Rs 1,176, no Shopify-confirmed sale).
+
+## Dec 14 ~21:15 PKT. PAUSED at Founder's instruction: Comparison (120255717749990428), st_jacket_size10s_v1 (120256431192760428), rz_a4_sixcolours_carousel_v1 (120256519843460428).
+Before: all ACTIVE. Reasons: Comparison Rs 12,800 MTD at Shopify ROAS 0.8x; jacket Rs 3,781 with 0 sales; rz_a4 Rs 1,176 with no Shopify-confirmed sale. Frees about Rs 1,000/day of budget; no raises made.
