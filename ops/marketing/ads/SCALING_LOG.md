@@ -235,3 +235,8 @@ Shopify Dec 13 PKT day: **14 live orders, Rs 42,749, 0 cancelled** (#23350-#2336
 - Retarget bof_clean_v2 improved (2 purchases on 833, frequency 1.5) but fatigue score 0.39 (flag by Meta): new creative needed (to Founder first).
 - Comparison: 27 LPV, 0 ATC again; since Dec 6 ~Rs 7,000 spend with 1 Shopify order. Recommend pause when the cut lock ends (Dec 14 20:03 PKT).
 Recommendations (none applied): pause Razor a1/a2/a5 (-Rs 1,500 budget); pause Comparison after 20:03 (-495); then budgets ~7,100, safely under cap. Gloves restock now.
+
+## Dec 14 ~19:05 PKT, Razor kill rule applied (standing Founder rule: ad at Rs 1,000 spend and no sale = pause)
+- PAUSED live (pause-only, is_draft false, read back PAUSED): rz_a1_bulkkiller (lifetime spend 1,132), rz_a2_thumbpush (1,208), rz_a5_jacketpocket (1,144), all 0 purchases. Razor ad sets/creative otherwise untouched.
+- Still active: a3 staysin (1,196, Shopify order #23348), a4 carousel (1,176, 1 Meta purchase), a8 beforeafter (1,210, 1 purchase, Shopify #23355). Razor daily budgets: 3 ad sets x Rs 500 now active; paused sets still hold their Rs 500 budgets but do not spend (active budget total ~7,575).
+- Earlier attempts (Dec 13 21:00 PKT - Dec 14 15:00 PKT) failed because approval prompts were closed before an answer; now applied. Razor full 2-day read still due tonight 21:30 PKT (trig_015CHEKknY4hapyTm1KDvsHm).

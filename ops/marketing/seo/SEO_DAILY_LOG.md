@@ -65,3 +65,4 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 - Rank read (GSC Nov 15-Dec 12, 28d): core-11 avg position 5.79 vs baseline 5.8 (flat). No core query lost >1 position. RANK_TRACKER.md updated. Biggest gap still: 'leather jackets pakistan' 8.2, 'best leather jackets in pakistan' 8.2, 'leather jacket pakistan' 7.3.
 - Action: link-target research + pitch pack for the team: downloads/Jackets_Link_Targets_Dec14.md (5 confirmed listicle targets, honestly not 30), handover line added. Not sent by Claude.
 - Watch: Dec 18 Price Index article; Dec 22 tracker read; Jan 8 review (goal <=5.0).
+- 2026-12-14 BLOG published: sheepskin vs cowhide vs goat vs PU (article 600375296240), read back OK. Watch GSC clicks Dec 28.
