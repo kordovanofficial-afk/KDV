@@ -220,3 +220,18 @@ Per ad (LPV/ATC/IC/P, spend): gloves_gift 225/24/16/9 4,049 | gloves_feel 497/26
 Changes (before > after, all read back live): gloves_feel 900>1,080 | gloves_gift 600>720 | Gloves lane 750>900 | TOF-M H1 860>495 | hat TOF ad set PAUSED (was 500; stock/COD cancels) | Vault stop-digging cold ad set PAUSED (was 500; 0 ATC on 102 LPV, 3,339 spend).
 Total daily budgets now 9,075 (was 9,990), under the Rs 10,000 cap. Locks: raises 48h (to Dec 15 20:03), cuts 24h (to Dec 14 20:03). Razor untouched; ads a1,a2,a5,a8 at 967-981 spend with no sale will hit the Rs 1,000 kill rule during Dec 14.
 Watch: gloves stock ~59 men's pairs (Black 30, Brown 29); restock needed if raises hold. Revert if gloves CPA > 1,300.
+
+## Dec 14 ~09:05 PKT, morning funnel read (Founder: "check the funnel again tomorrow morning"). READ ONLY, no Meta changes.
+Account daily (Meta, LPV / ATC / IC / Purchases, spend):
+- Dec 7: 417/27/16/8, 8,527 | Dec 8: 409/21/12/6, 8,464 | Dec 9: 383/20/12/3, 7,013 | Dec 10: 386/14/11/4, 7,022 | Dec 11: 248/19/13/6, 5,280 | Dec 12: 362/26/16/8, 8,298
+- **Dec 13: 437/28/18/7, spend 10,600** (baseline Dec 7-12 avg: LPV 367, ATC 21, IC 13, P 6.2, spend 7,400). Volume up (+19% LPV, +33% ATC, +38% IC), but spend rose 43%, so Meta cost per purchase went ~1,190 -> ~1,510. ATC rate 6.4% (baseline 5.8%).
+- Dec 14 (to ~09:00 PKT): spend 1,232, 64 LPV, 1 ATC, 1 purchase (Rs 2,450).
+- **CAP FLAG: Dec 13 Meta spend Rs 10,600 is above the Rs 10,000/day hard cap** (budgets were 9,990 until the 20:03 cuts; Meta drifts above budget). Budgets now 9,075 (read back: Razor 6x500, lane 900, jacket 500, gift 720, feel 1,080, WARM 840, TOF-M 495, st_vault_digging_v1 500, Retarget + RT-W campaign-level). Hat and Vault stop-digging sets still ADSET_PAUSED.
+Per ad Dec 13 (spend, ATC/IC/P Meta): feel 1,088 8/4/2 | Comparison 874 0/0/0 | Retarget 833 6/7/2 | gift 794 1/0/0 | warm_clifford 670 2/3/1 | jacket_size10s 617 0/0/0 | feeltexture 577 6/2/1 | Razor a3 612, a8 600 (1 purchase), a2 584, a4 570, a5 563, a1 536 | coldmorning 238 0 | warm_vault 305 1/0/0.
+Shopify Dec 13 PKT day: **14 live orders, Rs 42,749, 0 cancelled** (#23350-#23363). UTM-tagged: gloves_feel 2 (Rs 6,850), Retarget bof_clean_v2 2 (Rs 7,500), Razor a8 1 (Rs 2,950), IG link_in_bio 2; 7 orders untagged (mostly gloves).
+- Blended spend per order ~Rs 757; gross real ROAS ~4.0x (COD pending/returns will lower it). Gloves: 8 orders on ~2,700 gloves-ad spend (~Rs 340 each); even UTM-only ~Rs 900. Both under the Rs 1,300 revert line, so raises HOLD.
+- **Gloves stock (Shopify): men's Black 26 (S2 M7 L4 XL13), Brown 28 (S0 M8 L9 XL11), women's Dark Red 11. Men's pairs 54, down from ~59 yesterday; selling ~8/day = about 6 days of cover, sizes thin. RESTOCK URGENT (Founder/Tahir).**
+- Razor lifetime (Dec 11-13) spend: a1 1,007, a2 1,030, a5 1,014 with no sale (kill rule hit); a3 1,100, a4 1,026, a8 1,008 each have an order. Pause of a1/a2/a5 was attempted 3 times and the approval prompt was interrupted each time, so NOT applied; ads still live.
+- Retarget bof_clean_v2 improved (2 purchases on 833, frequency 1.5) but fatigue score 0.39 (flag by Meta): new creative needed (to Founder first).
+- Comparison: 27 LPV, 0 ATC again; since Dec 6 ~Rs 7,000 spend with 1 Shopify order. Recommend pause when the cut lock ends (Dec 14 20:03 PKT).
+Recommendations (none applied): pause Razor a1/a2/a5 (-Rs 1,500 budget); pause Comparison after 20:03 (-495); then budgets ~7,100, safely under cap. Gloves restock now.
