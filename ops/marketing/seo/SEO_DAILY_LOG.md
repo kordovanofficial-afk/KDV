@@ -60,3 +60,8 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 
 - 2026-12-13 BLOG ideation: brief written for TOPIC_MAP #3 'Sheepskin vs cowhide vs goatskin vs PU' (target 'sheep leather jacket' 163 impr @5.7). Publish next run.
 - 2026-12-14 row 14 weekly read done: site flat (320 clicks/day vs 312), jacket-brands blog -25% (impr -32%) and wallets collection -16% flagged, no revert (wallets change too recent). Report: ops/marketing/seo/reports/weekly_2026-12-14.md. Watch: wallets collection Dec 26.
+
+## Mon 2026-12-14 JACKETS #1 run
+- Rank read (GSC Nov 15-Dec 12, 28d): core-11 avg position 5.79 vs baseline 5.8 (flat). No core query lost >1 position. RANK_TRACKER.md updated. Biggest gap still: 'leather jackets pakistan' 8.2, 'best leather jackets in pakistan' 8.2, 'leather jacket pakistan' 7.3.
+- Action: link-target research + pitch pack for the team: downloads/Jackets_Link_Targets_Dec14.md (5 confirmed listicle targets, honestly not 30), handover line added. Not sent by Claude.
+- Watch: Dec 18 Price Index article; Dec 22 tracker read; Jan 8 review (goal <=5.0).
