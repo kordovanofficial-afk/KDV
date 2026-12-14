@@ -56,3 +56,11 @@ Colour note: image = All Red (11 in stock). Black is the safer gift colour for m
 2. Gift: do we ship in a kraft gift box / offer wrapping? (decides the copy)
 3. OK to open the two ad sets above (Rs 1,200/day), and pause Comparison to stay near Rs 8,500?
 4. Image tool: GPT-image prompts above (you generate with reference photos) or I use another free route?
+
+## BUILD STATUS (Dec 14, after Founder "build all three a8 variants and the gift ad")
+Images made with vidIQ free-tier credits (GPT Image 2.6, real Shopify product photo as reference; 60 of 150 free credits used, no spend). Text added by script (Fraunces + Inter), 4:5 only.
+- a8b All Brown before/after: `razor_final/a8b_beforeafter_allbrown_4x5.jpg` READY for CQRO + Founder look. (First draft showed a US-dollar-style note, redrawn with no money visible.)
+- a8d card-size: `razor_final/a8d_cardsize_allblack_4x5.jpg` READY for CQRO + Founder look. Headline "Card-sized. That's the whole wallet." (the Razor is slightly wider than the card in the picture, so no "same size" wording.)
+- a8c pocket-proof: NOT BUILT. Two AI attempts failed (wallet poking out of pocket on both sides, odd patch pocket). Needs a real photo (Ahsan, front pocket with a thick wallet vs flat) or drop it.
+- Gift a7: existing `razor_final/a7_gift_allred_4x5.jpg`, unchanged. Waiting on the kraft-box question.
+- NOT launched: no ad sets/ads created in Meta. 9:16 versions not made.
