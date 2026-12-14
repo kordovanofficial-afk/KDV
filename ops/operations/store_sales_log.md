@@ -129,3 +129,8 @@ One entry per nightly run (23:30 PKT). Last-read timestamp at the bottom of each
 
 ## 2026-12-13 23:30 PKT nightly run
 - list_whatsapp_messages (phone_number_id 1352393681300763, since 2026-12-12T18:33Z): 0 messages. No store sales to apply, nothing to reply, no queued messages sent (WAITING entries need an inbound message first).
+
+## 2026-12-14 23:30 PKT nightly run
+- list_whatsapp_messages (last 24h): 1 inbound from Ahsan, STORE SALES 14-Dec-26 (Men's Sheep Leather Winter Gloves: Black S, Black L, Brown S, Brown M, x1 each). The Worker already replied "Done: 4 items updated" (Black S now 1, Black L now 2, Brown S now -1, Brown M now 5), so NOTHING applied by me (no double count).
+- FLAG for Founder: gloves Brown S is -1 (oversold; also ties to the gloves restock concern, ~54 men's pairs left earlier). Consider pausing the sizes' ad exposure or restocking.
+- No replies needed, no WAITING queued messages, nothing sent.
