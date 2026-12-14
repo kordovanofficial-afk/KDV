@@ -57,3 +57,12 @@ Open: Founder to answer why orders arrive with 2-3 lines of one product; check h
 - RAZOR: started delivering this afternoon after review. All 6 ads live: spend Rs 296-376 each, 7.7K impressions, 62 link clicks, 1 ATC (A2), 0 Meta-reported purchases. CTR: A5 jacket-pocket 1.98%, A8 before/after 1.33%, A4 carousel 1.15%, A2/A1/A3 ~0.9%. Kill rule (Rs 1,000, no sale) not reached by any. Founder's "let it be" respected: no edits; feed-only duplicate proposal is withdrawn since it is delivering.
 - Others: gloves_feel 2 purchases Rs 5,400 on Rs 661 (CPA 330); gloves_gift 1 on Rs 372; Retarget bof_clean_v2 2 purchases Rs 5,900 on Rs 401. No kill-rule hits, no budget changes, cap unchanged.
 - Tomorrow: Razor read at Rs 1,000/ad; gloves_feel raise read Dec 13 after 17:51 PKT; Dec 14 funnel read.
+
+## 2026-12-14 (Mon) wrap-up, 21:10 PKT
+- Orders today (PKT, live, ex-voided #23365): 12, Rs 38,000 (gloves-heavy; #23370 Clifford status ad, #23366/#23367 gloves_feel). Meta spend reads only Rs 1,877 at ~21:00 (Meta same-day lag; Dec 13 was Rs 10,600, over the Rs 10,000 cap, still awaiting the Founder's answer). Do not trust the Dec 14 spend figure yet.
+- Month to date: full per-ad table in DAILY_AD_REPORT_2026-12-14.md. Best: st_gloves_feel_v1 (Shopify ROAS 7.4x, ~Rs 555/order), warm_vault_stopdigging (7.5x, ~Rs 475/order). Worst: Comparison (0.8x).
+- ACTIONS (Founder-instructed): paused Comparison, st_jacket_size10s_v1, rz_a4_sixcolours (all were ACTIVE; read-back showed IN_PROCESS, to be confirmed at 23:11 read). Launched 3 Razor ads (a8b, a8d, a7 gift) earlier at Rs 1,200/day total.
+- Why it helps: cuts Rs ~1,000/day of spend that wasn't producing orders, and tests two new Razor angles plus a gift angle.
+- Budget: Founder said do NOT move the freed budget yet; revisit in about a day. No raises/lowers made. Razor: no edits beyond the pauses.
+- Needs Founder: Dec 13 over-cap Rs 10,600 (confirm cap handling); Retarget creative refresh (frequency 3.1, fatigue 0.39); a8c needs a real photo or drop.
+- Tomorrow: 23:11 read confirms pauses; judge new Razor ads only after 48h (Dec 16 evening); blog ideation day.
