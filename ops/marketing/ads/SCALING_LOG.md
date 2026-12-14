@@ -240,3 +240,11 @@ Recommendations (none applied): pause Razor a1/a2/a5 (-Rs 1,500 budget); pause C
 - PAUSED live (pause-only, is_draft false, read back PAUSED): rz_a1_bulkkiller (lifetime spend 1,132), rz_a2_thumbpush (1,208), rz_a5_jacketpocket (1,144), all 0 purchases. Razor ad sets/creative otherwise untouched.
 - Still active: a3 staysin (1,196, Shopify order #23348), a4 carousel (1,176, 1 Meta purchase), a8 beforeafter (1,210, 1 purchase, Shopify #23355). Razor daily budgets: 3 ad sets x Rs 500 now active; paused sets still hold their Rs 500 budgets but do not spend (active budget total ~7,575).
 - Earlier attempts (Dec 13 21:00 PKT - Dec 14 15:00 PKT) failed because approval prompts were closed before an answer; now applied. Razor full 2-day read still due tonight 21:30 PKT (trig_015CHEKknY4hapyTm1KDvsHm).
+
+## Dec 14 ~20:20 PKT. RAZOR: 3 new ads launched (Founder: "yes go ahead and launch the three ads")
+- New ad set `rz_a8variants_v1` (120256548369510428), Rs 700/day: ads `rz_a8b_beforeafter_allbrown_v1` (120256548370930428) + `rz_a8d_cardsize_allblack_v1` (120256548371690428).
+- New ad set `rz_a7_gift_v1` (120256548369680428), Rs 500/day: ad `rz_a7_gift_allred_v1` (120256548372560428).
+- Targeting copied from the a8 ad set: same 9 cities, FB feed + IG stream, Advantage+ Audience on, COD Refusers `120253660257910428` EXCLUDED (read back live on a8variants: PASS). UTM: razor_angle_test + utm_content = ad name. Landing = Razor PDP. Copy has no RFID, no Karachi, no coins.
+- Live read-back: all 3 ads status ACTIVE, effective_status IN_PROCESS (Meta review). a8c (pocket proof) NOT built.
+- Budget: active ad-set budgets about Rs 7,575 before, +1,200 = about Rs 8,775 (cap 10,000). Gift-box question still open (copy does not promise wrapping).
+- Rules for these: kill an ad at Rs 1,000 spend with no sale; scale only at confirmed Shopify CPA <= Rs 800; 48h lock; no edits without the Founder.
