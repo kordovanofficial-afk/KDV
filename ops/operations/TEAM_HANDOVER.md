@@ -122,3 +122,4 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Waiting on Founder: COD rule thresholds; forward Tahir note (orders #23255, #23235, #23288, #23337); hat restock (Clifford Brown/L at -2, no hat ads); Google review reply; request GSC indexing for new blog URLs.
 - Next check-in Dec 15.
 | Dec 14 | Mr. Tahir/Ahsan (team) | `downloads/Jackets_Link_Targets_Dec14.md` | Send the jackets link pitch to the 5 confirmed sites (ProPakistani, Graana, Fresherslive, Business Recorder) and find more; one email per site | open |
+- Dec 15 | Founder | downloads/Founder_SEO_Jackets_YesNo_Dec15.md | Yes/no on Spy + Alison PDP title/link batch (SEO row 15) | open
