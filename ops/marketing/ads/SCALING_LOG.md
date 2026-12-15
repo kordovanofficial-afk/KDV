@@ -296,3 +296,4 @@ Lifetime: a8 1,218 (1 sale #23355, 1 ATC), a3 1,209 (1 sale #23348), a4 1,180 PA
 ### 2026-12-15 night: Razor RFID copy removed (Founder yes)
 - Rewrote Razor description, SEO title, tags (dropped rfid, rfid wallet), custom.subtitle/benefits/fits/fits_title/fits_text. Read-back OK. Before-values: ops/seats/store-cro/before/2026-12-15/razor_rfid_copy_before.json. Not touched: metaobject wallet-features (may list RFID) and the Smart Wallets collection text (category-level).
 - Sidekick suggestions reviewed (Founder screenshot): size-guide links on jacket PDPs, denim stain care guide, comparison card on jacket guide, lapsed one-time buyer segment (8,356 subscribed, 180+ days). Nothing actioned; numbers not verified against GA4/GSC.
+- 2026-12-15 paused st_gloves_coldmorning_v1 120256431193090428 (before: ACTIVE, Rs 2,556 lifetime, 1 Meta purchase, no Shopify order)
