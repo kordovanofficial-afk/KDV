@@ -285,3 +285,10 @@ Lifetime: a8 1,218 (1 sale #23355, 1 ATC), a3 1,209 (1 sale #23348), a4 1,180 PA
 - Cap read-back: live ad-set budgets listed nominal ~Rs 8,535 excluding Retarget + RT-W (campaign-level, unread); nominal includes 4 Razor ad sets (a1/a2/a4/a5, Rs 2,000) whose ads are paused, so real daily spend is lower. Under Rs 10,000 as long as Retarget+RT-W < Rs 1,465 combined: verify in 23:11 report.
 - Judge at 72h (Dec 18 evening) on Shopify orders: >=2 orders under ~Rs 1,200 each = continue; 0-1 = end Razor paid test.
 - TODO sweep of stale "Rs 2,450" Razor mentions (wallet price article, collection editorial, merchant feed, blog price table).
+
+### 2026-12-15 night: Razor price sweep (Rs 2,450 -> Rs 1,999)
+- Live grep (products, articles, collections): the only other Razor "Rs 2,450" was the Dec 2 article "Leather Wallet Price in Pakistan (2026)" (Razor row, moved from the Rs 2,000-3,000 table to the Under Rs 2,000 table at Rs 1,999; dated note added). Article read-back OK. Revert = move row back at Rs 2,450.
+- Kodo Vertical 2.0 also shows Rs 2,450 in its SEO description: that is its OWN price, left alone.
+- Razor PDP + metafields (subtitle/benefits/fits) contain no price; they still carry older RFID claims (not touched; "no RFID in NEW copy" rule): Founder call whether to rewrite them.
+- Collections: no Razor price mentioned. Meta/Google catalogs sync from Shopify (verify price read in Merchant Center + Meta catalog next check).
+- Dec 16 blog article price table must use Razor Rs 1,999.
