@@ -1,6 +1,19 @@
 # Blog queue. CADENCE (Founder Dec 3): ONE new article every TWO days, alternating IDEATION day then PUBLISH day, driven by ops/seats/content/BLOG_PLAYBOOK.md. Topics: ops/seats/content/TOPIC_MAP.md (43 topics, priority order; the dated list below is the older plan).
 ## READY BRIEF
-(empty: next run is an IDEATION day)
+**Prepared 2026-12-15 (ideation day). Publish day = Wed Dec 16 10:41 PKT. Replaces queue #3 (card slots: no GSC demand).**
+- Title (H1): Original vs Fake Leather Wallet in Pakistan: 7 Checks You Can Do at Home
+- Blog: wallets. SEO title <=65 with 'Pakistan'; meta <=160.
+- Primary query: "original leather wallet in pakistan" (339 impr @6.1, 26 clicks, GSC Nov 15-Dec 12). Secondary: "genuine leather wallet" (168 @5.7), "pure leather wallet" (100 @4.2), "leather wallet for men", "real leather wallet".
+- Intent: buyer unsure how to tell real from PU/pressed leather before paying. Answer-first intro (3-line verdict), then checks.
+- Overlap check (live): Oct 29 "Real vs Fake Leather: 8 Ways" (generic, news blog) and Dec 12 jacket original-vs-fake. Differentiate: wallet-specific (edges, card-slot lining, stitching at stress points, price floor, label wording, how a wallet ages). Link to both; do not repeat their text.
+- SERP (Dec 15): no Pakistan-specific wallet authenticity guide in top results (generic US/Malaysia/Kenya pages + one Pakistani retailer). Gap is real.
+- H2 outline: 1) Quick verdict table (check / real leather / fake) 2) Edge check 3) Grain and pores 4) Smell and flex 5) Label wording ("genuine leather" vs PU vs named grade) 6) Stitching and card-slot lining 7) Price floor + how a real wallet ages 8) FAQ (from GSC wording: is genuine leather real? how long does a leather wallet last? how to check leather at the shop)
+- Facts table (LIVE Shopify, Dec 15, men's wallets collection, 20 products): Midtown Lite 1,499 (sheep) | Sheppard 1,499 (sheep) | Elite card holder 1,800 (burnished cow) | Money Clip 1,950 (crazy horse) | Seamless 2,000 | Luke 2,400 | Plain Bifold 2,400 | Bastion 2,500 | Shelby & Thomas 2,800 | Mocha Mate 3,200 | Vault 3,200 | Hunter HM 3,200 | Truckkr 3,800 | Crazy Horse Long 3,900 | Elite mobile 3,900 | Aristocrat 4,200 | Premium Saffiano 4,300 | Kingsman 4,600 | Armour 5,850 | Bronco 6,200 | Stallion 6,500. Re-pull prices at publish time.
+- Internal links (3+): /collections/mens-leather-wallets (anchor 'men's leather wallets in Pakistan'); products Bastion (distressed cow), Money Clip (crazy horse), Midtown Lite (entry sheep); Dec 2 wallet price article; Dec 10 wallet-style article; Oct 29 real-vs-fake article.
+- Images: pull from product media at publish (Bastion, Money Clip, Midtown Lite); alt text plain, no policy words.
+- Link-earning angle: printable '7-check' table (see BACKLINK_PLAN Dec 15).
+- CQRO risks: no RFID; no Karachi/coins/workshop; no invented stats or 'X sold'; no exact competitor prices or competitor names; do not call any wallet 'full-grain' unless the Shopify material field says so (Luke and Stallion do); lifetime warranty only as sourced (cracks/flakes, zippers, buttons; not cuts or rough use); no fake urgency; 'handcrafted in Pakistan'. Do not claim our leather passes a 'burn test'; do not advise damaging a product.
+- Publish day: publish only, NO reel (suspended Dec 12). Read back live, log, request-indexing note to Founder.
 
 Cadence: every Wednesday 10:41 PKT (`trig_` in CLAUDE.md). New articles only (refreshes of existing pages stay on the SEO plan + Founder yes).
 Format: proven 'Top 10 / price bands / guide' style; 1,200-1,600 words; answer-first intro; price table from LIVE Shopify prices; links to 2-3 money collections with descriptive anchors; FAQ block; no exact competitor prices; no Karachi/coins/workshop/croc words/full-grain on jackets/RFID/invented reviews or stats/fake urgency; 'handcrafted in Pakistan'.

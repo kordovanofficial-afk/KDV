@@ -67,3 +67,4 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 - Watch: Dec 18 Price Index article; Dec 22 tracker read; Jan 8 review (goal <=5.0).
 - 2026-12-14 BLOG published: sheepskin vs cowhide vs goat vs PU (article 600375296240), read back OK. Watch GSC clicks Dec 28.
 - 2026-12-15 row 15 (Founder yes/no): wallet title already live Dec 12; jacket PDP batch (Spy, Alison titles + collection link) prepared as downloads/Founder_SEO_Jackets_YesNo_Dec15.md, awaiting Founder yes. Nothing applied. Watch: GSC CTR on both PDPs, re-read Dec 27.
+- 2026-12-15 BLOG IDEATION: READY BRIEF written (original vs fake leather wallet, 7 checks; GSC primary "original leather wallet in pakistan" 339 impr @6.1). Card-slots topic dropped (no demand). Publish Dec 16, no reel.
