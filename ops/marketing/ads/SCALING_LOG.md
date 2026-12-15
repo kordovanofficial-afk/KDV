@@ -259,3 +259,10 @@ Before: all ACTIVE. Reasons: Comparison Rs 12,800 MTD at Shopify ROAS 0.8x; jack
 Lifetime: a8 1,218 (1 sale #23355, 1 ATC), a3 1,209 (1 sale #23348), a4 1,180 PAUSED (confirmed), a5 1,160 PAUSED, a2 1,220 PAUSED, a1 1,141 PAUSED. New a8b/a8d/a7 (launched 20:20) no delivery data yet. Kill rule: no active ad at Rs 1,000 with zero sales (a8 and a3 each have one sale). Scale line (Shopify cost/order <= Rs 800 over >=3 orders): nobody close (best ~Rs 1,210/order on 1). Founder: budgets not to move for now.
 
 ## Dec 14 ~23:15 PKT. Daily ad report refresh. No changes. Pauses of Comparison/jacket size10s/rz_a4 confirmed PAUSED. Watch: gloves_gift (0 sales last 2 days on Rs 1,712), vault (freq 2.09). Budgets untouched per Founder.
+
+## 2026-12-15 13:17 PKT ads monitor (read-only, no changes)
+- Budget moves: none (Founder Dec 14: hold ~Rs 1,000/day freed until he says). Total not changed; cap Rs 10,000/day unchanged.
+- New Razor ads now delivering (ACTIVE): a8b_beforeafter_allbrown spend 498, 24 clicks, CTR 2.87%, 1 ATC; a7_gift_allred 294, 9 clicks, CTR 2.60%; a8d_cardsize_allblack only Rs 21.5 / 43 impressions (barely delivering, check again tomorrow). Judge all three evening Dec 16 (48h).
+- Razor lifetime: a8_beforeafter_allblack 1,831 (Meta 1 purchase, CTR 1.56%); a3_staysin 1,815 (Shopify sale #23348, CTR 1.06%, weakest CTR). Both have one sale each so the Rs 1,000-no-sale kill rule is not triggered; cost per sale ~1,800 vs 800 scale line. No scale proposal.
+- Other active ads Dec 14-15 (2 days): st_gloves_feel 2,433 spend, 7 Meta purchases Rs 19,800; gloves_gift 1,324, 1 purchase; clifford_static_status_v2 774, 2 purchases Rs 12,700; vault_stopdigging 224, 1 purchase; Retarget bof_clean_v2 942, 1 purchase, freq 1.48; coldmorning 924, 0 purchases, 3 ATC; feeltexture 320, 0.
+- Pauses confirmed: Comparison, st_jacket_size10s, rz_a4 all PAUSED.
