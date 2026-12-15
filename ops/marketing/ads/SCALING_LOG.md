@@ -266,3 +266,7 @@ Lifetime: a8 1,218 (1 sale #23355, 1 ATC), a3 1,209 (1 sale #23348), a4 1,180 PA
 - Razor lifetime: a8_beforeafter_allblack 1,831 (Meta 1 purchase, CTR 1.56%); a3_staysin 1,815 (Shopify sale #23348, CTR 1.06%, weakest CTR). Both have one sale each so the Rs 1,000-no-sale kill rule is not triggered; cost per sale ~1,800 vs 800 scale line. No scale proposal.
 - Other active ads Dec 14-15 (2 days): st_gloves_feel 2,433 spend, 7 Meta purchases Rs 19,800; gloves_gift 1,324, 1 purchase; clifford_static_status_v2 774, 2 purchases Rs 12,700; vault_stopdigging 224, 1 purchase; Retarget bof_clean_v2 942, 1 purchase, freq 1.48; coldmorning 924, 0 purchases, 3 ATC; feeltexture 320, 0.
 - Pauses confirmed: Comparison, st_jacket_size10s, rz_a4 all PAUSED.
+
+## 2026-12-15 evening Razor to-date read (Founder asked; read-only)
+- 9 rz_ ads, lifetime spend Rs 9,469. Shopify orders tracked to rz_ utm_content: 2 (#23348 rz_a3, #23355 rz_a8), Rs 5,900 incl delivery. Tracked ROAS ~0.62x, ~Rs 4,700 per tracked order (kill/scale line is 800; break-even real ROAS 2.22x). Untracked Razor orders exist but cannot be attributed. Meta shows 2 purchases (a8 allblack, a4).
+- Verdict: Razor angle test is not working. New ads (a8b, a7, a8d) judged evening Dec 16. Recommendation to Founder: if none gets a tracked order by then, end the Razor test and stop adding variants.
