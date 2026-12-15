@@ -123,3 +123,11 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Next check-in Dec 15.
 | Dec 14 | Mr. Tahir/Ahsan (team) | `downloads/Jackets_Link_Targets_Dec14.md` | Send the jackets link pitch to the 5 confirmed sites (ProPakistani, Graana, Fresherslive, Business Recorder) and find more; one email per site | open |
 - Dec 15 | Founder | downloads/Founder_SEO_Jackets_YesNo_Dec15.md | Yes/no on Spy + Alison PDP title/link batch (SEO row 15) | open
+
+## Dec 15 check-in
+- Bridge watch: OK. WhatsApp connected, queue 0, 62 sent / 0 failed since restart, last sent 06:41Z.
+- HQ: no new/in-progress assignments, no answered Boardroom items.
+- Plan: nothing due today (Dec 14 funnel read done; Razor read logged).
+- Done today: ad report + 3 pauses (Dec 14), jacket PDP yes/no file, blog brief for Dec 16 (wallet original-vs-fake, no reel).
+- Waiting on Founder: jacket PDP SEO yes/no (downloads/Founder_SEO_Jackets_YesNo_Dec15.md); Dec 13 over-cap Rs 10,600; Retarget fresh creative; Brown S gloves at -1; Tahir note (#23255/#23235/#23288/#23337); hat restock; Google review reply; GSC indexing; Wateen outreach email unsent (mail approval prompt closed).
+- Next check-in Dec 17.
