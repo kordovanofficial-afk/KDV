@@ -297,3 +297,6 @@ Lifetime: a8 1,218 (1 sale #23355, 1 ATC), a3 1,209 (1 sale #23348), a4 1,180 PA
 - Rewrote Razor description, SEO title, tags (dropped rfid, rfid wallet), custom.subtitle/benefits/fits/fits_title/fits_text. Read-back OK. Before-values: ops/seats/store-cro/before/2026-12-15/razor_rfid_copy_before.json. Not touched: metaobject wallet-features (may list RFID) and the Smart Wallets collection text (category-level).
 - Sidekick suggestions reviewed (Founder screenshot): size-guide links on jacket PDPs, denim stain care guide, comparison card on jacket guide, lapsed one-time buyer segment (8,356 subscribed, 180+ days). Nothing actioned; numbers not verified against GA4/GSC.
 - 2026-12-15 paused st_gloves_coldmorning_v1 120256431193090428 (before: ACTIVE, Rs 2,556 lifetime, 1 Meta purchase, no Shopify order)
+
+## 2026-12-15 23:11 PKT daily ad report
+Full table: DAILY_AD_REPORT_2026-12-15.md. Account spend today Rs 7,158 (cap 10,000 OK). No budget/ad changes by this run. Best: st_gloves_feel_v1 (Shopify 11 orders, Rs 847 each, just above the Rs 800 scale line). Retarget bof_clean_v2 Shopify last-click ROAS 1.15x at freq 3.3: needs fresh creative (Founder decision). New Razor Rs 1,999 ad: Rs 235 spent, 0 carts, too early; judge Dec 18 evening.
