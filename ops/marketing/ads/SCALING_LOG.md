@@ -270,3 +270,10 @@ Lifetime: a8 1,218 (1 sale #23355, 1 ATC), a3 1,209 (1 sale #23348), a4 1,180 PA
 ## 2026-12-15 evening Razor to-date read (Founder asked; read-only)
 - 9 rz_ ads, lifetime spend Rs 9,469. Shopify orders tracked to rz_ utm_content: 2 (#23348 rz_a3, #23355 rz_a8), Rs 5,900 incl delivery. Tracked ROAS ~0.62x, ~Rs 4,700 per tracked order (kill/scale line is 800; break-even real ROAS 2.22x). Untracked Razor orders exist but cannot be attributed. Meta shows 2 purchases (a8 allblack, a4).
 - Verdict: Razor angle test is not working. New ads (a8b, a7, a8d) judged evening Dec 16. Recommendation to Founder: if none gets a tracked order by then, end the Razor test and stop adding variants.
+
+## 2026-12-15 evening Razor reset (Founder instruction)
+- Founder: check organic Razor orders + was price; reduce price to 1,999; close all Razor ads except the best; give it 1,500/day.
+- Checks: Razor orders since Nov 15 = 4 (2 ad-tracked: #23348 rz_a3, #23355 rz_a8; 2 organic: #23242 Google Dec 1, #23259 no-source Dec 4). Organic cost of a Rs 451 price cut ~ Rs 900/month. No compare-at price on any variant (already removed). Stock 58.
+- PAUSED (before: ACTIVE): ads rz_a3_staysin (120256519842850428), rz_a7_gift (120256548372560428), rz_a8b (120256548370930428), rz_a8d (120256548371690428); ad sets rz_a3 (120256519841340428), rz_a7_gift_v1 (120256548369680428), rz_a8variants_v1 (120256548369510428). 
+- KEPT: rz_a8_beforeafter_allblack_v1 (ad 120256519843720428, ad set 120256519841550428, 500/day), the only ad with a Shopify sale + decent CTR 1.56%. Budget NOT raised yet.
+- BLOCKER found: every Razor ad image footer + copy says "Rs 2,450" (creatives immutable). Price cut would make the ad wrong. Fix prepared: ops/marketing/ads/razor_final_1999/a8_beforeafter_allblack_1999_4x5.jpg (footer redrawn Rs 1,999). Plan: price change + new ad (new creative, utm_content rz_a8_1999, same ad set) + pause old a8 + raise ad set to 1,500, all at once, after Founder go. Before-values: ops/seats/store-cro/before/2026-12-15/razor_price_before.json. Also sweep Razor seo.description (says Rs 2,450) and stale price mentions in blog articles.
