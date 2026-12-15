@@ -103,7 +103,7 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Waiting on Founder: confirm "Rs 10,000 total" = total Meta daily cap; Vault dimensions/lining; wallet benefits (Thomas/Shelby/Truckkr); request indexing in Search Console for the jacket size guide + Vault + Armour URLs.
 - Next check-in Dec 7.
 - Dec 5: Founder CONFIRMED 'Rs 10,000 total' = total daily Meta cap (room for new content). Closed from the waiting list.
-- Dec 8: Founder | downloads/Founder_Jacket_Decisions_Dec8.md | 3 yes/no jacket-page decisions (size block already live; why-paid-online; WhatsApp help on collection) | open
+- Dec 8: Founder | downloads/Founder_Jacket_Decisions_Dec8.md | 3 yes/no jacket-page decisions (size block already live; why-paid-online; WhatsApp help on collection) | YES Dec 15, publish Dec 16
 
 ## Dec 11 check-in
 - Bridge watch: not checked this run (status URL key); Founder to confirm if customers report missing WhatsApp messages.
@@ -122,7 +122,7 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Waiting on Founder: COD rule thresholds; forward Tahir note (orders #23255, #23235, #23288, #23337); hat restock (Clifford Brown/L at -2, no hat ads); Google review reply; request GSC indexing for new blog URLs.
 - Next check-in Dec 15.
 | Dec 14 | Mr. Tahir/Ahsan (team) | `downloads/Jackets_Link_Targets_Dec14.md` | Send the jackets link pitch to the 5 confirmed sites (ProPakistani, Graana, Fresherslive, Business Recorder) and find more; one email per site | open |
-- Dec 15 | Founder | downloads/Founder_SEO_Jackets_YesNo_Dec15.md | Yes/no on Spy + Alison PDP title/link batch (SEO row 15) | open
+- Dec 15 | Founder | downloads/Founder_SEO_Jackets_YesNo_Dec15.md | Yes/no on Spy + Alison PDP title/link batch (SEO row 15) | YES Dec 15, publish Dec 16
 
 ## Dec 15 check-in
 - Bridge watch: OK. WhatsApp connected, queue 0, 62 sent / 0 failed since restart, last sent 06:41Z.
