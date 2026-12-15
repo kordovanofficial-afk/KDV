@@ -66,3 +66,11 @@ Open: Founder to answer why orders arrive with 2-3 lines of one product; check h
 - Budget: Founder said do NOT move the freed budget yet; revisit in about a day. No raises/lowers made. Razor: no edits beyond the pauses.
 - Needs Founder: Dec 13 over-cap Rs 10,600 (confirm cap handling); Retarget creative refresh (frequency 3.1, fatigue 0.39); a8c needs a real photo or drop.
 - Tomorrow: 23:11 read confirms pauses; judge new Razor ads only after 48h (Dec 16 evening); blog ideation day.
+
+## 2026-12-15 (Tue) wrap-up
+- Orders today (PKT, Shopify): 12, Rs 42,400 (incl. one Rs 10,500 from the Clifford hat ad). Meta spend ~Rs 6,450 by 21:10 PKT. Blended CPA ~Rs 540; Meta-attributed (feel 3, gloves_gift 1, clifford 1) ~Rs 1,290 each, inside ceiling.
+- Top: st_gloves_feel_v1 (Rs 900, 3 Shopify orders). Worst: rz_a8b allbrown / rz_a7 / rz_a3 / coldmorning (all 0 Shopify orders).
+- Actions: (1) Razor: price Rs 2,450 -> Rs 1,999, one ad (rz_a8_beforeafter_allblack_1999_v1) at Rs 1,500/day, 48h lock to Dec 17 22:00, judge Dec 18 on Shopify orders. (2) Paused st_gloves_coldmorning_v1 (Rs 2,556 lifetime, no Shopify-confirmed order, over the Rs 2,250 test rule). (3) Razor RFID claims removed from page, title, tags. (4) Jacket size-guide links on 10 PDPs. (5) Lapsed-buyer segment + win-back email drafted, test sent; Founder building in Shopify Email. (6) Dec 2 price article updated for the Razor price.
+- Why: cheaper Razor test with honest copy; gloves budget stays on what sells; size link helps jacket shoppers decide; win-back reaches past buyers at near zero cost.
+- Needs Founder yes: send of win-back email (10% first); Retarget fresh creative; gloves restock; Dec 13 over-cap note.
+- Tomorrow: publish wallet blog (Razor Rs 1,999 in table), read Razor 24h, outreach slots, win-back reminder Dec 17.
