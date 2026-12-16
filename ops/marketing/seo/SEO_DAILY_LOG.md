@@ -76,3 +76,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 - 2026-12-15 (Founder yes): added links to the wallet blog from Dec 10 article (600133861616) and Dec 2 price article (599973986544); before-note in ops/seats/seo-analytics/before/2026-12-15/. Read-back OK.
 
 2026-12-16 (SEO row 16, publish CTR batch): batch was already live since the Founder yes (verified Dec 15). Re-read today: wallets collection SEO title "Leather Wallets for Men in Pakistan | KORDOVAN" + description present; Alison title "Alison Black Leather Biker Jacket | Women's Jackets Pakistan" + description present (Spy verified Dec 15). No write needed. Watch: GSC CTR on wallets collection Dec 26, jacket PDPs Dec 27 (revert from ops/seats/seo-analytics/before/2026-12-13/ if CTR falls at stable position).
+
+2026-12-16 (blog ideation): topic = Biker vs Bomber vs Cafe Racer (TOPIC_MAP #4); women-only guide rejected (only 2 women jackets). Brief written in BLOG_QUEUE READY BRIEF. Next run = PUBLISH day. Watch: GSC "biker jacket pakistan" (347 impr @3.6) and "bomber jacket pakistan" (193 @9.8) at 14 days after publish.

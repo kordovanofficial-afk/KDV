@@ -28,3 +28,5 @@ Ideation task adds each new article's link angle here. Monday scorecard counts n
 - 2026-12-11 queued angle: printable "9 checks: original vs fake leather jacket" cheat-sheet table (from the Dec 13 article); pitch to Pakistani fashion/forum threads via Founder approval.
 
 - 2026-12-15 queued angle: printable "7 checks: original vs fake leather wallet" table (from the Dec 16 article); pitch to Pakistani lifestyle/shopping forums and Reddit r/pakistan threads; human outreach only, Founder approves.
+
+- 2026-12-16 (ideation): "Biker vs Bomber vs Cafe Racer" (jackets) - link-earning angle: one-glance style decision table + live price bands per style (17 biker / 6 bomber / 4 cafe racer men's styles, all top-grain sheep leather, made to order). Pitch targets (Founder-approved outreach only): Pakistani men's fashion/style bloggers and wedding/winter-wardrobe roundup pages.
