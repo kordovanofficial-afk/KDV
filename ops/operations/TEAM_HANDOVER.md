@@ -131,3 +131,4 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Done today: ad report + 3 pauses (Dec 14), jacket PDP yes/no file, blog brief for Dec 16 (wallet original-vs-fake, no reel).
 - Waiting on Founder: jacket PDP SEO yes/no (downloads/Founder_SEO_Jackets_YesNo_Dec15.md); Dec 13 over-cap Rs 10,600; Retarget fresh creative; Brown S gloves at -1; Tahir note (#23255/#23235/#23288/#23337); hat restock; Google review reply; GSC indexing; Wateen outreach email unsent (mail approval prompt closed).
 - Next check-in Dec 17.
+- 2026-12-17: Tahir open-orders list ready in downloads/Tahir_open_orders_2026-12-17.md. Kapso WhatsApp reply failed (conversation ended, 24h window closed). Founder to forward or Tahir to message first.
