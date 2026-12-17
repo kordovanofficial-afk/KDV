@@ -308,3 +308,9 @@ Account spend today Rs 2,782 (cap 10,000 OK). Active ads, last 7d spend / freq /
 - Ad rz_a8_beforeafter_allblack_1999_v1 (120256562392850428): before ACTIVE; spent ~Rs 1,610 on Dec 16 and Rs 2,716 lifetime (read back), 64+ link clicks, 0 add-to-cart, 0 purchases, 0 Shopify orders with rz utm.
 - Action: PAUSED under the Founder's rule "an ad with 1000 spent and no sale should be turned off for razor". Pause call succeeded 2026-12-17 (is_draft=false; read-back status shows IN_PROCESS, re-check); the earlier Dec 16 evening attempts were dropped approval prompts.
 - No budget edits, no reallocation (Founder: hold). Razor test closed with no sale; next test type is the Founder's call (real-hand video or Razor+gloves bundle).
+
+## 2026-12-17 (Founder yes: "raise the gloves feel ad by 20%")
+- Ad set KDV | TOF Test | st_gloves_feel_v1 (120256397789580428): daily budget Rs 1,080 -> Rs 1,296 (+20%). Staged as draft, published via ads_activate_entity, live read-back Rs 1,296, ACTIVE.
+- Reason: best ad MTD (Rs 10,821 spend, 26 Meta purchases, Rs 85,400). Shopify-confirmed CPA still near ~Rs 850, above the Rs 800 bar: Founder chose to raise anyway.
+- 48h LOCK on this ad set until 2026-12-19 ~14:00 PKT: no further raise/cut. Re-read Dec 19: if Shopify CPA > Rs 1,100 over the new 48h, propose revert.
+- Account spend today at read-back Rs 2,345 (cap Rs 10,000 OK). No other budgets touched.
