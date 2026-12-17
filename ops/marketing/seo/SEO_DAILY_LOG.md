@@ -80,3 +80,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 2026-12-16 (blog ideation): topic = Biker vs Bomber vs Cafe Racer (TOPIC_MAP #4); women-only guide rejected (only 2 women jackets). Brief written in BLOG_QUEUE READY BRIEF. Next run = PUBLISH day. Watch: GSC "biker jacket pakistan" (347 impr @3.6) and "bomber jacket pakistan" (193 @9.8) at 14 days after publish.
 
 2026-12-17 (SEO row 17, CWV baseline): PSI API 429 (shared quota). Lab baseline via headless Chromium mobile: LCP 0.86-1.12 s, CLS 0-0.003 on home, jackets, wallets, Alison PDP (good); page weight 2.4-3.8 MB is the risk. File: tech/cwv_baseline.md. Watch: re-run Dec 20 with PSI (INP + top-10 blog) and compare.
+
+2026-12-17 (blog publish): Biker vs Bomber vs Cafe Racer live (article 600428052720). Read-back OK. Watch: GSC clicks at 14 days (Dec 31) on 'biker jacket pakistan' / 'bomber jacket pakistan'.

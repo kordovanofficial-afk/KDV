@@ -10,3 +10,5 @@ Sourced. Covers cracking/flaking of the leather and defects in zippers, buttons,
 
 - 2026-12-12 (Content): request internal links TO /blogs/jackets/how-to-tell-an-original-leather-jacket-from-a-fake-in-pakistan from /blogs/news/real-vs-fake-leather-how-to-check and /collections/mens-leather-jackets (guide link under the grid). Old articles not edited by Content.
 - 2026-12-14 (Content seat): internal-link REQUESTS (need Founder yes, existing pages): add a link to /blogs/jackets/sheepskin-vs-cowhide-vs-goatskin-vs-pu-leather-jacket-pakistan from (1) /blogs/jackets/how-to-tell-an-original-leather-jacket-from-a-fake-in-pakistan (near the PU section) and (2) /blogs/jackets/best-winter-jackets-in-pakistan (material paragraph).
+
+- 2026-12-17 (Content seat): REQUEST internal links (needs Founder yes, existing pages): add a link to /blogs/jackets/biker-vs-bomber-vs-cafe-racer-leather-jacket-pakistan from the Dec 5 size-guide article and the Dec 7 jacket price article.
