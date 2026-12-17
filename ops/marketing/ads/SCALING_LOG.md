@@ -303,3 +303,8 @@ Full table: DAILY_AD_REPORT_2026-12-15.md. Account spend today Rs 7,158 (cap 10,
 
 ## 2026-12-16 ~13:20 PKT ads monitor (no changes)
 Account spend today Rs 2,782 (cap 10,000 OK). Active ads, last 7d spend / freq / Meta purchases: gloves_feel 6,647 / 1.28 / 17; gloves_gift 4,980 / 1.24 / 7; Retarget bof_clean_v2 4,566 / 2.49 / 7; clifford status 3,406 / 1.58 / 5; vault stopdigging 1,866 / 1.70 / 1; feeltexture 1,226 / 1.18 / 1; belt standards 442 / 1.43 / 1; Razor Rs 1,999 ad 386 / 1.06 / 0 (18 clicks, no cart). No Kill rule hit (Razor ad under Rs 1,000; no non-Razor ad over its test gate with zero sales). No budget moves: Razor ad set locked to ~Dec 17 22:00 PKT, Founder asked not to move budget. Shopify (Dec 15 report): gloves_feel Rs 847/order (11 orders), closest to the Rs 800 scale line; no raise proposed yet, wait one more day of confirmed orders. Retarget freq 2.5, still needs fresh creative (Founder L3). Orders/day yesterday 15 vs target 25.
+
+## 2026-12-17 (morning) - Razor a8 1999 ad PAUSED
+- Ad rz_a8_beforeafter_allblack_1999_v1 (120256562392850428): before ACTIVE; spent ~Rs 1,610 on Dec 16 and ~Rs 3,900 lifetime, 64+ link clicks, 0 add-to-cart, 0 purchases, 0 Shopify orders with rz utm.
+- Action: PAUSED under the Founder's rule "an ad with 1000 spent and no sale should be turned off for razor". Pause call succeeded 2026-12-17 (is_draft=false); the earlier Dec 16 evening attempts were dropped approval prompts.
+- No budget edits, no reallocation (Founder: hold). Razor test closed with no sale; next test type is the Founder's call (real-hand video or Razor+gloves bundle).
