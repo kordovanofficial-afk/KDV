@@ -3,7 +3,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | st_gloves_feel_v1 | 11,638 | 2,239 | 28 / 7.8x | 20 / 69,850 | 6.0x | ~582 | 2 | 90% | 6.4% | 2.41% | 1.43 | SCALE-CANDIDATE (ad set locked to Dec 19) |
 | st_gloves_gift_v1 | 8,732 | 1,355 | 13 / 4.7x | 8 / 22,750 | 2.6x | ~1,091 | 2 | 87% | 8.4% | 2.12% | 1.34 | KEEP |
-| st_gloves_feeltexture_v1 | 3,279 | 1,980 | 2 / 2.0x | 1 / 2,200 | 0.7x | ~3,279 | 0 | 94% | 4.1% | 2.14% | 1.27 | KILL (recommend) |
+| st_gloves_feeltexture_v1 | 3,279 | 1,980 | 2 / 2.0x | 1 / 2,200 | 0.7x | ~3,279 | 0 | 94% | 4.3% | 2.14% | 1.27 | KILL (recommend) |
 | Retarget bof_clean_v2 | 11,138 | 1,029 | 20 / 6.2x | 9 / 27,870 | 2.5x | ~1,238 | 2 (#23279 voided today) | 85% | 9.9% | 3.29% | 3.46 | WATCH: fatigued, v3b replaces |
 | warm_clifford_static_status_studio_v2 | 6,779 | 1,257 | 8 / 7.3x | 5 / 36,150 | 5.3x | ~1,356 | 1 | 84% | 11.9% | 1.89% | 1.92 | KEEP, fatigue watch |
 | warm_vault_scene_stopdigging_v1 | 4,589 | 451 | 6 / 4.4x | 9 / 31,298 | 6.8x | ~510 | 0 | 89% | 9.0% | 3.31% | 2.18 | KEEP (strong, fatigued audience) |
