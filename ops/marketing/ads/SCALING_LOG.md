@@ -331,3 +331,6 @@ Image/primary text said "Rs 2,200", which is price + Rs 250 delivery. Product pr
 - Old v3 (120256589905070428) stays PAUSED. Old bof_clean_v2 (120256265936730428) still ACTIVE until v3b is approved and delivering, then pause (pause-only).
 - Ad set budgets unchanged. Active ad sets with own budgets: 900+720+1,296+740+1,500+500 = 5,656/day (Retarget and RT-W budgets sit at campaign level, not read here); under Rs 10,000 cap.
 - To check: rz_a8 and rz_a4 ad sets show ACTIVE while Razor ads were meant to be paused (the ads inside may be paused; verify in next ad report).
+
+## 2026-12-17 23:11 PKT daily ad report
+Full table: DAILY_AD_REPORT_2026-12-17.md. Calls: gloves_feel SCALE-CANDIDATE (raise after the Dec 19 lock, Founder approves); feeltexture recommend KILL; bof_clean_v2 fatigued (freq 3.46, 2 voids) replaced by v3b; warm_vault strong but freq 2.18. Razor: all paused, none near Rs 800/order; no Razor action needed. Account spend about Rs 5,430/day, under the cap.
