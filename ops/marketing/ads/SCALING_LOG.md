@@ -314,3 +314,10 @@ Account spend today Rs 2,782 (cap 10,000 OK). Active ads, last 7d spend / freq /
 - Reason: best ad MTD (Rs 10,821 spend, 26 Meta purchases, Rs 85,400). Shopify-confirmed CPA still near ~Rs 850, above the Rs 800 bar: Founder chose to raise anyway.
 - 48h LOCK on this ad set until 2026-12-19 ~14:00 PKT: no further raise/cut. Re-read Dec 19: if Shopify CPA > Rs 1,100 over the new 48h, propose revert.
 - Account spend today at read-back Rs 2,345 (cap Rs 10,000 OK). No other budgets touched.
+
+## 2026-12-17 ~PKT afternoon: Retarget v3 gloves ad launched (Founder: "yes launch it into the Retarget ad set")
+- New ad 120256589905070428 "Retarget v3 | gloves cold mornings | gloves_coldmorning_v1" in ad set 120228534676860428. Status ACTIVE, effective IN_PROCESS (in review) at read-back.
+- Creative 5046572122236485 (4x5 hash 3ccd52edef885311d12cf74204a13693 + 9x16 stories/reels hash 232fa7cb97209d191f07ae171150bebd). Files: ops/marketing/creative/retarget_dec17/.
+- Caught: first creative 2663265397506179 auto-filled link description with wrong price "Rs 1,950"; replaced with explicit "Cash on delivery available".
+- Before-value: old ad 120256265936730428 bof_clean_v2 ACTIVE (creative 2422552435166599, freq ~2.5). Left running until v3 clears review and delivers; then pause (pause-only, no activate call).
+- Ad set budget unchanged; total Meta cap Rs 10,000/day untouched.
