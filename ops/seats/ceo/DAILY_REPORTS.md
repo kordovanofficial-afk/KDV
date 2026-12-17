@@ -74,3 +74,9 @@ Open: Founder to answer why orders arrive with 2-3 lines of one product; check h
 - Why: cheaper Razor test with honest copy; gloves budget stays on what sells; size link helps jacket shoppers decide; win-back reaches past buyers at near zero cost.
 - Needs Founder yes: send of win-back email (10% first); Retarget fresh creative; gloves restock; Dec 13 over-cap note.
 - Tomorrow: publish wallet blog (Razor Rs 1,999 in table), read Razor 24h, outreach slots, win-back reminder Dec 17.
+
+## 2026-12-17 evening wrap-up (16:09Z run)
+- Orders today (Shopify, to ~21:00 PKT): 10 live + 1 voided COD (#23399), about Rs 63,350 incl. a Rs 21,200 four-wallet order (#23402). Meta spend today about Rs 4,100. Utm-attributed: gloves_feel 2 orders (spend Rs 1,046 = ~Rs 523/order), bof_clean_v2 1 order (Rs 466), gift 1 per Meta. Several orders (#23406 to #23409, Rs 2.4k-7.8k) have no utm: likely win-back email / organic (email sent today).
+- Actions: Retarget v3 gloves ad launched with wrong price (Rs 2,200 = price + delivery), caught, paused, relaunched v3b with Rs 1,950 (ad 120256591932630428, in review/just started: Rs 77, 209 impr). Old bof_clean_v2 kept until v3b proves out. No budget changes (gloves_feel locked to Dec 19). Win-back email sent to ~7,850 (full segment).
+- Holds: feeltexture lane Rs 829 / 0 orders (under kill line Rs 1,500); Warm Hats Rs 738 / 0 orders.
+- Open: Razor ad sets rz_a8/rz_a4 show ACTIVE with paused ads (a8 ad spent Rs 416 today before pause); verify.
