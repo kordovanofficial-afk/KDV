@@ -321,3 +321,6 @@ Account spend today Rs 2,782 (cap 10,000 OK). Active ads, last 7d spend / freq /
 - Caught: first creative 2663265397506179 auto-filled link description with wrong price "Rs 1,950"; replaced with explicit "Cash on delivery available".
 - Before-value: old ad 120256265936730428 bof_clean_v2 ACTIVE (creative 2422552435166599, freq ~2.5). Left running until v3 clears review and delivers; then pause (pause-only, no activate call).
 - Ad set budget unchanged; total Meta cap Rs 10,000/day untouched.
+
+## 2026-12-17 later: Retarget v3 PAUSED (my error)
+Image/primary text said "Rs 2,200", which is price + Rs 250 delivery. Product price is Rs 1,950; Meta's auto-filled "Rs 1,950" description was RIGHT and my "fix" was wrong. Ad 120256589905070428 paused (was in review, no spend). Old ad 120256265936730428 still ACTIVE. Corrected images: ops/marketing/creative/retarget_dec17/*_v2.png. Needs: new image upload, new creative with primary text "Rs 1,950", new ad; Founder to approve first.

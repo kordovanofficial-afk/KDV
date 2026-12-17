@@ -67,3 +67,7 @@ Sources: Shopify orders Dec 1-17 (169 orders), GA4 Dec 1-16, GSC Nov 19-Dec 16, 
 - Whether to apply the CRO changes in item 1-2 under standing authority (will log before-values).
 - Verify caption prices (gloves Rs 1,950, Mocha Mate Rs 3,200) are old or an error.
 - Stuck orders #23364, #23368, #23374 and today's four.
+
+
+## CORRECTION (Dec 17, later)
+The gloves PRODUCT price is Rs 1,950. Rs 2,200 = Rs 1,950 + Rs 250 standard delivery (COD total shipping Rs 500). The 'caption price mismatch' (Rs 1,950) in this audit was wrong: the Instagram caption price is correct. Retarget v3 ad was launched with 'Rs 2,200' in the image, caught and paused; rebuilt images say Rs 1,950.
