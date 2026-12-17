@@ -324,3 +324,10 @@ Account spend today Rs 2,782 (cap 10,000 OK). Active ads, last 7d spend / freq /
 
 ## 2026-12-17 later: Retarget v3 PAUSED (my error)
 Image/primary text said "Rs 2,200", which is price + Rs 250 delivery. Product price is Rs 1,950; Meta's auto-filled "Rs 1,950" description was RIGHT and my "fix" was wrong. Ad 120256589905070428 paused (was in review, no spend). Old ad 120256265936730428 still ACTIVE. Corrected images: ops/marketing/creative/retarget_dec17/*_v2.png. Needs: new image upload, new creative with primary text "Rs 1,950", new ad; Founder to approve first.
+
+## 2026-12-17 later: Retarget v3b relaunched with correct price (Founder: "yes")
+- Images (Rs 1,950): 4x5 hash adf720111e2eb786c4311a839a42322a, 9x16 hash 1f6c5dcd0cf4aba1732aa73b15efabb3. Files: ops/marketing/creative/retarget_dec17/*_v2.png.
+- Creative 1855699795737937; ad 120256591932630428 "Retarget v3b | gloves cold mornings Rs1950 | gloves_coldmorning_v2" in ad set 120228534676860428. Status ACTIVE, in review at read-back. url utm_content=gloves_coldmorning_v2.
+- Old v3 (120256589905070428) stays PAUSED. Old bof_clean_v2 (120256265936730428) still ACTIVE until v3b is approved and delivering, then pause (pause-only).
+- Ad set budgets unchanged. Active ad sets with own budgets: 900+720+1,296+740+1,500+500 = 5,656/day (Retarget and RT-W budgets sit at campaign level, not read here); under Rs 10,000 cap.
+- To check: rz_a8 and rz_a4 ad sets show ACTIVE while Razor ads were meant to be paused (the ads inside may be paused; verify in next ad report).
