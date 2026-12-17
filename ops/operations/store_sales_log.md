@@ -138,3 +138,7 @@ One entry per nightly run (23:30 PKT). Last-read timestamp at the bottom of each
 ## 2026-12-17 08:28Z Tahir gloves + fanny pack stock count APPLIED (Founder yes, Dec 17)
 Source: Tahir WhatsApp Dec 15 ~15:12Z. Targets = his count minus units sold on orders after his message (KDV#23386, 23388, 23390, 23392, 23393, 23394, 23398, 23400; expired #23397 and voided #23399 ignored). Applied with inventoryAdjustQuantities (reason correction, changeFromQuantity guard), read back OK.
 Before -> after: Black S 1->10, M 3->8, L 2->14, XL 12->11 (2XL untouched 0) | Brown S -1->6, M 1->8, L 5->9, XL 8->6, 2XL 0->4 | Dark Red S -1->3, M 2->8, L 2->9, XL 6->5 | Fanny Brown 1->2, Black 2->5.
+
+## 2026-12-17 23:30 PKT nightly run
+- list_whatsapp_messages: no inbound message in the last 24h (latest inbound = Tahir Dec 15 ~18:45Z "new stock to be added", already handled: stock count applied Dec 17 with Founder yes). No STORE SALES today, so nothing to apply (no double count). No WAITING queued messages. Nothing sent.
+- Note: no STORE SALES from Ahsan/Tahir since Dec 14; gloves stock now depends on their reports. Today's winback email may lift orders, so stock accuracy matters.
