@@ -8,3 +8,9 @@
 - Unknown: audience size (10% sample vs full 8,356) and whether prices/links were checked. Asked Founder.
 - Check in 24h: delivered / open / click / unsubscribe from Messaging > Email; Shopify orders with utm_campaign=winback_dec26.
 - Rule: unsubscribes < 0.5% and no complaints = propose rest; otherwise stop.
+
+## 2026-12-17 evening: Founder update
+- Sent to the WHOLE segment (not a 10% sample): about 94% delivered-to, ~6% invalid/wrong addresses (about 8,356 x 0.94 = ~7,850). Open rate low in the first hours (normal).
+- The staged-test safeguard was skipped, so judge it on the full send: unsubscribes < 0.5% and no spam complaints = fine; otherwise no further sends to this segment.
+- Watch tomorrow: orders with utm_campaign=winback_dec26, site sessions from Email (GA4), COD voids (more order volume = more Tahir/ops load), unsubscribes.
+- Founder will report stats tomorrow; 24h reminder trigger trig_01SmtG7HR5UznwV2d5piPunA fires Dec 18 12:26Z.
