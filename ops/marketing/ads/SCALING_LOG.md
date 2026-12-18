@@ -339,3 +339,7 @@ Full table: DAILY_AD_REPORT_2026-12-17.md. Calls: gloves_feel SCALE-CANDIDATE (r
 Last 3d per ad (spend / Meta purchases / freq): gloves_feel 3,457 / 9 / 1.14 | gloves_gift 2,142 / 3 / 1.10 | feeltexture 2,169 / 1 / 1.19 (kill candidate, needs Founder yes) | clifford_status 2,007 / 2 / 1.39 | vault_stopdigging 719 / 1 / 1.69 | belt_standards 209 / 1 | Retarget v2 bof_clean 1,733 / 5 / 1.89 | Retarget v3b gloves_coldmorning_v2 146 / 0 (Meta) but Shopify #23413 attributed.
 Razor: all ads PAUSED, no Razor spend. Spend today so far Rs 1,521 (cap 10,000 OK).
 Decision: NO budget moves (gloves_feel raise lock ends Dec 19 ~14:00 PKT). Old Retarget v2 NOT paused yet: v3b has only Rs 146 spend, too thin to carry the ad set; revisit Dec 19 once v3b has ~Rs 500+ spend.
+
+## 2026-12-18 ~19:00 PKT Founder yes: PAUSE st_gloves_feeltexture_v1
+Ad 120256431193070428 PAUSED (pause-only, live, is_draft=false). Reason: Rs 3,279 MTD (Rs 2,169 in last 3d) for 1 order. Founder: "pause that ad if you feel its not positive". Lock: 24h after a cut. Freed budget stays in its ad set (gloves creative lane, Rs 900/day, now 0 active ads there: do NOT leave an empty budget; check/rest budget decision at Dec 19 read).
+Dec cancellations (orders placed Dec 1-18, 19 cancelled, Rs 111.6k): all COD. Reasons: CUSTOMER 7 (Rs 39k), FRAUD 6 (4 already shipped = refused/RTO Rs 15k; 2 pre-dispatch Rs 21.5k), OTHER 4, INVENTORY 2 (Rs 5.2k stock-outs). Founder: most are order-then-cancel before dispatch; some of the Rs 313k returns are prior-month orders.
