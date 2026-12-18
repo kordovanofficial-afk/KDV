@@ -1,6 +1,14 @@
 # Blog queue. CADENCE (Founder Dec 3): ONE new article every TWO days, alternating IDEATION day then PUBLISH day, driven by ops/seats/content/BLOG_PLAYBOOK.md. Topics: ops/seats/content/TOPIC_MAP.md (43 topics, priority order; the dated list below is the older plan).
 ## READY BRIEF
-(empty: next run = IDEATION day)
+**Topic (TOPIC_MAP #9, reframed): "Black Leather Jacket for Men in Pakistan (2026): How to Choose One and 7 Ways to Wear It"** (jackets blog). Brief written 2026-12-18 (ideation). PUBLISH next run.
+- GSC Nov 18-Dec 16: black-leather-jacket cluster = 166 queries, 3,647 impressions, 83 clicks. Top: "black leather jacket" 781 @8.0 | "black leather jacket pakistan" 646 @4.7 | "black leather jacket men" 423 @5.5 | "black leather jacket price in pakistan" 311 @5.3.
+- Overlap check (live Dec 18): NO article on black jackets. Collection /collections/mens-black-leather-jackets exists (do not cannibalise: article = the buying + styling guide, ends with soft link to the collection). Price article (Dec 7) and style article (Dec 17) cover bands/biker-bomber; link to both, do not repeat.
+- Answer-first intro: which black jacket by build (biker, bomber, suede hybrid) and what to look for in finish (matte vs glossy), lining, zips; then a "which black jacket for which man" table using live catalogue: Iconic (biker), Legender Black, Wayne, Rockafella, Stryker, Reacher, Durham Waxed (biker); Ace (bomber); Apex (black plain suede hybrid bomber). Pull live prices + sizes on publish day (P1).
+- 7 looks (real outfits, no invented stats): tee + jeans, white shirt + chinos, hoodie under, formal trousers, winter layering, shaadi-season kurta caution (only if honest), boots/sneakers.
+- Original value: our own live catalogue/prices; sizing link to the size-guide article; spotting-fake link to the original-vs-fake article; sheepskin vs cowhide link.
+- Honest "who this is NOT for": people who want a cheap PU jacket, want it ready today (jackets are made to order: paid 100% online, about 3 weeks to your door, with the reason: each is cut and finished to your size), or very hot-weather use.
+- Rules: top-grain only (never full-grain); no Karachi/coins/workshop/policy words (Urban Rider not featured); warranty only as sourced; no invented stats/reviews; no COD on MTO; FAQ 5-6 Qs (e.g. does black leather fade, how to keep black from greying, best black jacket style for first jacket); BlogPosting+FAQPage+Breadcrumb JSON-LD; SEO title/meta via global metafields.
+- Watch: GSC clicks at 14 days on "black leather jacket pakistan" and "black leather jacket price in pakistan".
 ## Queue (demand from GSC Nov 2-29)
 1. Dec 2: Leather Wallet Price in Pakistan (2026): What You Pay and What You Get (wallets blog) [queries: 'wallet for men' 6,172 impr, 'leather wallet price in pakistan']
 2. Dec 9: Best Leather Gloves for Men in Pakistan (2026) (news blog) [gloves queries CTR 11-30%]

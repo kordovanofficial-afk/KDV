@@ -84,3 +84,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 2026-12-17 (blog publish): Biker vs Bomber vs Cafe Racer live (article 600428052720). Read-back OK. Watch: GSC clicks at 14 days (Dec 31) on 'biker jacket pakistan' / 'bomber jacket pakistan'.
 
 2026-12-18 (SEO row 18): Owner = Founder. Wrote downloads/GSC_Indexing_Links_Export_2026-12-18.md and logged in TEAM_HANDOVER. Watch: indexed pages + referring domains baseline when files arrive.
+
+2026-12-18 (blog ideation): topic = Black Leather Jacket for Men in Pakistan: choose + 7 looks (TOPIC_MAP #9; black cluster 3,647 impr/83 clicks; no existing article). Brief in BLOG_QUEUE READY BRIEF. Next run = PUBLISH day. Watch: "black leather jacket pakistan" (646 @4.7) at 14 days.
