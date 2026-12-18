@@ -343,3 +343,6 @@ Decision: NO budget moves (gloves_feel raise lock ends Dec 19 ~14:00 PKT). Old R
 ## 2026-12-18 ~19:00 PKT Founder yes: PAUSE st_gloves_feeltexture_v1
 Ad 120256431193070428 PAUSED (pause-only, live, is_draft=false). Reason: Rs 3,279 MTD (Rs 2,169 in last 3d) for 1 order. Founder: "pause that ad if you feel its not positive". Lock: 24h after a cut. Freed budget stays in its ad set (gloves creative lane, Rs 900/day, now 0 active ads there: do NOT leave an empty budget; check/rest budget decision at Dec 19 read).
 Dec cancellations (orders placed Dec 1-18, 19 cancelled, Rs 111.6k): all COD. Reasons: CUSTOMER 7 (Rs 39k), FRAUD 6 (4 already shipped = refused/RTO Rs 15k; 2 pre-dispatch Rs 21.5k), OTHER 4, INVENTORY 2 (Rs 5.2k stock-outs). Founder: most are order-then-cancel before dispatch; some of the Rs 313k returns are prior-month orders.
+
+## 2026-12-18 ~21:20 PKT: PAUSED old Retarget v2 bof_clean_v2 (120256265936730428)
+Pause-only, live. Why: Meta fatigue 0.40 (limit 0.25), freq 3.46 MTD, only Rs 10.94 spend today, while replacement v3b (gloves_coldmorning_v2, Rs 1,950) delivered Rs 458 and 2 purchases today (orders #23413/#23415 carry its utm). Ad set keeps v3b active; its budget now sits on one ad. Lock: 24h after this cut. Revert = re-activate v2 if Retarget orders collapse.
