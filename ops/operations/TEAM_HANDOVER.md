@@ -133,3 +133,4 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Next check-in Dec 17.
 - 2026-12-17: Tahir open-orders list ready in downloads/Tahir_open_orders_2026-12-17.md. Kapso WhatsApp reply failed (conversation ended, 24h window closed). Founder to forward or Tahir to message first.
 - 2026-12-17: wallet split-frame retarget ad: photo brief for Ahsan in downloads/Ahsan_Split_Frame_Photo_Brief_2026-12-17.md. No real cracked-wallet or worn-Vault photo exists in repo, so the ad is not built yet (both halves must be real). Builds the day photos arrive, then CQRO+Alex check, Founder approves, new ad in Retarget set, old bof_clean_v2 paused after.
+- 2026-12-18 SEO row 18: GSC Page-indexing + Links export (Founder, 5 min) -> downloads/GSC_Indexing_Links_Export_2026-12-18.md

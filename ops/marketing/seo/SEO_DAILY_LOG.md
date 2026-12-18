@@ -82,3 +82,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 2026-12-17 (SEO row 17, CWV baseline): PSI API 429 (shared quota). Lab baseline via headless Chromium mobile: LCP 0.86-1.12 s, CLS 0-0.003 on home, jackets, wallets, Alison PDP (good); page weight 2.4-3.8 MB is the risk. File: tech/cwv_baseline.md. Watch: re-run Dec 20 with PSI (INP + top-10 blog) and compare.
 
 2026-12-17 (blog publish): Biker vs Bomber vs Cafe Racer live (article 600428052720). Read-back OK. Watch: GSC clicks at 14 days (Dec 31) on 'biker jacket pakistan' / 'bomber jacket pakistan'.
+
+2026-12-18 (SEO row 18): Owner = Founder. Wrote downloads/GSC_Indexing_Links_Export_2026-12-18.md and logged in TEAM_HANDOVER. Watch: indexed pages + referring domains baseline when files arrive.
