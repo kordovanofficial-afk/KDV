@@ -346,3 +346,6 @@ Dec cancellations (orders placed Dec 1-18, 19 cancelled, Rs 111.6k): all COD. Re
 
 ## 2026-12-18 ~21:20 PKT: PAUSED old Retarget v2 bof_clean_v2 (120256265936730428)
 Pause-only, live. Why: Meta fatigue 0.40 (limit 0.25), freq 3.46 MTD, only Rs 10.94 spend today, while replacement v3b (gloves_coldmorning_v2, Rs 1,950) delivered Rs 458 and 2 purchases today (orders #23413/#23415 carry its utm). Ad set keeps v3b active; its budget now sits on one ad. Lock: 24h after this cut. Revert = re-activate v2 if Retarget orders collapse.
+
+## 2026-12-18 23:11 PKT daily ad report (read-only, no changes)
+Full table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-18.md. Feel = scale-candidate (644/order, 20 orders), raise scheduled Dec 19 14:10 PKT. Gift/clifford keep, vault fatigued, v3b promising but under sample. No Razor ad under Rs 800/order; next test = real-hand Razor video (Founder input). Delivered spend Dec 17-18 Rs 8,173, under cap.
