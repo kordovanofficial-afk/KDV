@@ -17,3 +17,8 @@
 
 ## 2026-12-18 17:27 PKT 24h read (reminder trigger)
 Shopify orders since Dec 17 10:00 PKT with utm_campaign=winback_dec26: 0 (none of the 14 non-cancelled orders carries it). GA4 Dec 17-18: Email channel 52 sessions, 0 transactions (the send lands in Email/Unassigned; 52 sessions on ~7,850 recipients = early, low). Messaging > Email stats (delivered/open/click/unsub) NOT yet received: asked Founder. Unsub <0.5% rule cannot be judged until he sends the numbers. No decision to re-mail the segment.
+
+## 2026-12-18 Founder stats (Shopify Email report screenshot, ~24-30h after send)
+Sent 7,596 | delivery 94% | bounce 6.6% | open 13% (939 opens) | click rate 0.5% (53 unique clicks) | unsubscribe 0.3% | spam 0% | sessions 55 | orders 0 | sales Rs 0. Smart delivery skipped 5 of 7,626.
+Rule check: unsub 0.3% < 0.5% PASS, spam 0% PASS. Deliverability caution: bounce 6.6% is high (old list); do not re-mail the segment; Shopify suppresses bounced addresses.
+Read: low open on a cold 180d+ list is normal; 0 orders after ~1 day, buyers often come 2-4 days later. Re-read orders tagged winback_dec26 + GA4 Email on Dec 21. If still 0 orders by Dec 21: no repeat to this segment; next test = smaller warm segment (180d-365d, opened/clicked before) with a new subject, not the full cold list.
