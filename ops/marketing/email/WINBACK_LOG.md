@@ -14,3 +14,6 @@
 - The staged-test safeguard was skipped, so judge it on the full send: unsubscribes < 0.5% and no spam complaints = fine; otherwise no further sends to this segment.
 - Watch tomorrow: orders with utm_campaign=winback_dec26, site sessions from Email (GA4), COD voids (more order volume = more Tahir/ops load), unsubscribes.
 - Founder will report stats tomorrow; 24h reminder trigger trig_01SmtG7HR5UznwV2d5piPunA fires Dec 18 12:26Z.
+
+## 2026-12-18 17:27 PKT 24h read (reminder trigger)
+Shopify orders since Dec 17 10:00 PKT with utm_campaign=winback_dec26: 0 (none of the 14 non-cancelled orders carries it). GA4 Dec 17-18: Email channel 52 sessions, 0 transactions (the send lands in Email/Unassigned; 52 sessions on ~7,850 recipients = early, low). Messaging > Email stats (delivered/open/click/unsub) NOT yet received: asked Founder. Unsub <0.5% rule cannot be judged until he sends the numbers. No decision to re-mail the segment.
