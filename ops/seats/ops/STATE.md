@@ -6,3 +6,7 @@
 - Open with team (HANDOVER Dec 3): Tahir = sourcing file, hat restock 114, unfulfilled orders. Ahsan = 5 photos, daily STORE SALES message.
 - 7 live products with no images (shoot list `downloads/Kordovan_Photo_Shoot_List_Nov8.xlsx`). Gift sets DISCONTINUED (draft).
 - Mocha Mate: restock ordered; do NOT throttle ads for low stock unless Founder says so.
+
+## 2026-12-18 FINDING: WhatsApp CONFIRM replies not being recorded since ~Dec 1 (Founder asked if automation works)
+Existing automation (tools/postex-worker + tools/wa-bridge on store phone) sends "Reply CONFIRM to lock your order or CANCEL" and tags orders "WA SENT"; a customer CONFIRM should add "WA CONFIRMED". Shopify check Dec 18: every order since Dec 1 has WA SENT (outbound tags OK), but the LAST order with WA CONFIRMED is KDV#23233 (Nov 30 22:43Z). Zero of ~180 Dec orders confirmed. Likely the inbound path (bridge -> worker) broke around Dec 1 (or replies not parsed). Cannot be verified from this container (bridge runs on Oracle VM / store phone). Also: dispatch is not gated on WA CONFIRMED (orders ship without it), so even a working reply path only helps if Tahir holds COD orders >= Rs 8,000 until confirmed (see COD_CONFIRMATION_RULE_DRAFT_2026-12-11.md).
+Founder/Ahsan check: bridge /status page (bookmark from setup) says connected?; on VM `pm2 list` and `pm2 logs wa-bridge --lines 30`; store phone WhatsApp > Linked devices. My manual-message draft was withdrawn (duplicated the automation).
