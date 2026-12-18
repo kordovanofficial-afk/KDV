@@ -334,3 +334,8 @@ Image/primary text said "Rs 2,200", which is price + Rs 250 delivery. Product pr
 
 ## 2026-12-17 23:11 PKT daily ad report
 Full table: DAILY_AD_REPORT_2026-12-17.md. Calls: gloves_feel SCALE-CANDIDATE (raise after the Dec 19 lock, Founder approves); feeltexture recommend KILL; bof_clean_v2 fatigued (freq 3.46, 2 voids) replaced by v3b; warm_vault strong but freq 2.18. Razor: all paused, none near Rs 800/order; no Razor action needed. Account spend about Rs 5,430/day, under the cap.
+
+## 2026-12-18 13:21 PKT monitor (read-only, no changes)
+Last 3d per ad (spend / Meta purchases / freq): gloves_feel 3,457 / 9 / 1.14 | gloves_gift 2,142 / 3 / 1.10 | feeltexture 2,169 / 1 / 1.19 (kill candidate, needs Founder yes) | clifford_status 2,007 / 2 / 1.39 | vault_stopdigging 719 / 1 / 1.69 | belt_standards 209 / 1 | Retarget v2 bof_clean 1,733 / 5 / 1.89 | Retarget v3b gloves_coldmorning_v2 146 / 0 (Meta) but Shopify #23413 attributed.
+Razor: all ads PAUSED, no Razor spend. Spend today so far Rs 1,521 (cap 10,000 OK).
+Decision: NO budget moves (gloves_feel raise lock ends Dec 19 ~14:00 PKT). Old Retarget v2 NOT paused yet: v3b has only Rs 146 spend, too thin to carry the ad set; revisit Dec 19 once v3b has ~Rs 500+ spend.
