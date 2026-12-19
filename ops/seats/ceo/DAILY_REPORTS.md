@@ -83,3 +83,10 @@ Open: Founder to answer why orders arrive with 2-3 lines of one product; check h
 
 ## 2026-12-18
 Orders ~4 live Dec 18 PKT at 21:00 (Rs ~11.3k placed; #23402 Rs 21.2k cancelled by Tahir, hence negative net). Meta spend today so far ~Rs 2,900. Winners: gloves_coldmorning_v2 (Retarget) 2 orders on Rs 458; gloves_gift 1 order. Actions: paused st_gloves_feeltexture_v1 (Founder yes), paused old Retarget bof_clean_v2 (fatigue; v3b proven). Findings: Dec 1-18 net Rs 629k (+4% vs Nov 1-18), orders/day 10.3; Dec cancellations 19 orders Rs 112k all COD; WhatsApp CONFIRM replies not recorded since Nov 30 (bridge inbound dead; Founder to test/relink). Win-back: unsub 0.3% pass, 0 orders so far. Tomorrow: gloves_feel raise check after 14:00 PKT lock, ad-set budget for the emptied gloves lane, Vault refresh draft, outreach Draft C slots.
+
+## 2026-12-19 (21:10 PKT wrap-up)
+- Sales (PKT day): 4 orders, Rs 13,750 (#23417 2,200 / #23418 5,300 / #23419 2,450 / #23420 3,800). Meta spend ~Rs 2,503 (read ~21:10, day not over).
+- Ads today: feel 1,031 spent, 2 Meta purchases, 1 Shopify order (#23419); v3b 502; gift 399; clifford 311; vault 240; belt 21 (all 0 purchases). Shopify CPA today ~Rs 626 on 4 orders (blended, well under ceiling).
+- Actions: gloves feel raised Rs 1,296 -> 1,555 at 14:10 (lock to ~Dec 21 14:10). Dec 19 blog published (black leather jacket guide). Outreach: Draft C to AGP, Genix, Nayatel; no new Draft A (no verifiable fact). No other changes.
+- Needs Founder: WhatsApp reply test + Ahsan bridge check; COD hold rule; Vault angle A/B/C; GSC export + request indexing for new blog; yes/no on links from older articles.
+- Tomorrow: Wateen Draft C; blog ideation day; hold budgets inside lock; ads monitor 13:17.
