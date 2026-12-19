@@ -92,3 +92,5 @@ Dec 14 (drift-send 13:09Z, ran ~14:05Z): Inbox: no human replies, no new bounce 
 - 2026-12-19 12:09 PKT slot: inbox checked first, clean (no new bounce; only known Zong decline and sereneair bounce). Sent Draft C to info@genixpharma.com. Remaining Draft C: Nayatel (sales@nayatel.com, due Dec 19), Wateen (info@wateen.com, Dec 20). Then NEW: customer.care@hbl.com.
 
 - 2026-12-19 15:09 PKT slot: inbox checked first, clean (no new bounce). Sent Draft C to sales@nayatel.com. Remaining: Draft C Wateen (info@wateen.com, Dec 20); then NEW customer.care@hbl.com.
+
+- 2026-12-19 18:09 PKT drift-send: inbox clean (no new bounce). No Draft C due (Wateen due Dec 20). NEW Draft A NOT sent: no verified first-line fact obtainable. hbl.com returned empty to curl and headless Chromium; bankalfalah.com returned no text; packages.com.pk and psopk.com returned nothing usable; nbp.com.pk content is stale (2017 notices); bankalhabib.com has only generic service text; remaining Serena addresses are Kenya-based (skip). Next slot retries (Wateen Draft C first, Dec 20).
