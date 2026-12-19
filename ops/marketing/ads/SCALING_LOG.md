@@ -349,3 +349,6 @@ Pause-only, live. Why: Meta fatigue 0.40 (limit 0.25), freq 3.46 MTD, only Rs 10
 
 ## 2026-12-18 23:11 PKT daily ad report (read-only, no changes)
 Full table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-18.md. Feel = scale-candidate (644/order, 20 orders), raise scheduled Dec 19 14:10 PKT. Gift/clifford keep, vault fatigued, v3b promising but under sample. No Razor ad under Rs 800/order; next test = real-hand Razor video (Founder input). Delivered spend Dec 17-18 Rs 8,173, under cap.
+
+## 2026-12-19 13:21 PKT monitor (read-only, no changes)
+Today so far (Meta): feel Rs 410 / 2 purchases (Rs 4,650); v3b 252 / 0; gift 200 / 0; clifford 179 / 0; vault 115 / 0; belt 13. Total ~Rs 1,168 (cap OK). Shopify today (PKT) 3 orders: #23417 Rs 2,200 (link_in_bio), #23418 Rs 5,300 (no utm), #23419 Rs 2,450 (st_gloves_feel_v1). No kill rule hit; no changes. Feel raise (+20%) still scheduled for 14:10 PKT after the 48h lock; gloves-lane ad set (Rs 900/day) still has no active ad. Orders/day pace still ~10 vs 25 target.
