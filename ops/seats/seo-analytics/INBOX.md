@@ -12,3 +12,5 @@ Sourced. Covers cracking/flaking of the leather and defects in zippers, buttons,
 - 2026-12-14 (Content seat): internal-link REQUESTS (need Founder yes, existing pages): add a link to /blogs/jackets/sheepskin-vs-cowhide-vs-goatskin-vs-pu-leather-jacket-pakistan from (1) /blogs/jackets/how-to-tell-an-original-leather-jacket-from-a-fake-in-pakistan (near the PU section) and (2) /blogs/jackets/best-winter-jackets-in-pakistan (material paragraph).
 
 - 2026-12-17 (Content seat): REQUEST internal links (needs Founder yes, existing pages): add a link to /blogs/jackets/biker-vs-bomber-vs-cafe-racer-leather-jacket-pakistan from the Dec 5 size-guide article and the Dec 7 jacket price article.
+
+- 2026-12-19 (Content): request to add a link to the new black-jacket article (/blogs/jackets/black-leather-jacket-for-men-in-pakistan-how-to-choose-and-wear) from the Dec 17 biker-vs-bomber article and the Dec 7 price article. Needs Founder yes (editing live articles). Also: Founder to request indexing in GSC for the new URL.

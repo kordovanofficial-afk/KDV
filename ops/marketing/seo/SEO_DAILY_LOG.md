@@ -88,3 +88,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 2026-12-18 (blog ideation): topic = Black Leather Jacket for Men in Pakistan: choose + 7 looks (TOPIC_MAP #9; black cluster 3,647 impr/83 clicks; no existing article). Brief in BLOG_QUEUE READY BRIEF. Next run = PUBLISH day. Watch: "black leather jacket pakistan" (646 @4.7) at 14 days.
 
 2026-12-19 (SEO row 19): sitemap 0 errors/0 warnings; robots OK; 5 key URLs inspected, all indexed (jackets collection + gloves blog last crawled Dec 12, others Dec 18). Report ops/marketing/seo/tech/index_check_dec.md. Sitemap 'indexed 0' is a Shopify API artefact, real count awaits the Founder's Indexing export. Watch: indexed pages vs 256 submitted.
+
+2026-12-19 (blog PUBLISH): Black Leather Jacket for Men in Pakistan, /blogs/jackets/black-leather-jacket-for-men-in-pakistan-how-to-choose-and-wear (article 600461148400). Read back OK. Watch: GSC clicks at 14 days (Jan 2) on 'black leather jacket pakistan'. Next run = IDEATION day.
