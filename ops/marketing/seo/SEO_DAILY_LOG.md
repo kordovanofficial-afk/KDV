@@ -86,3 +86,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 2026-12-18 (SEO row 18): Owner = Founder. Wrote downloads/GSC_Indexing_Links_Export_2026-12-18.md and logged in TEAM_HANDOVER. Watch: indexed pages + referring domains baseline when files arrive.
 
 2026-12-18 (blog ideation): topic = Black Leather Jacket for Men in Pakistan: choose + 7 looks (TOPIC_MAP #9; black cluster 3,647 impr/83 clicks; no existing article). Brief in BLOG_QUEUE READY BRIEF. Next run = PUBLISH day. Watch: "black leather jacket pakistan" (646 @4.7) at 14 days.
+
+2026-12-19 (SEO row 19): sitemap 0 errors/0 warnings; robots OK; 5 key URLs inspected, all indexed (jackets collection + gloves blog last crawled Dec 12, others Dec 18). Report ops/marketing/seo/tech/index_check_dec.md. Sitemap 'indexed 0' is a Shopify API artefact, real count awaits the Founder's Indexing export. Watch: indexed pages vs 256 submitted.
