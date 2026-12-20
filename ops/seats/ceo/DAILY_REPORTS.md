@@ -90,3 +90,10 @@ Orders ~4 live Dec 18 PKT at 21:00 (Rs ~11.3k placed; #23402 Rs 21.2k cancelled 
 - Actions: gloves feel raised Rs 1,296 -> 1,555 at 14:10 (lock to ~Dec 21 14:10). Dec 19 blog published (black leather jacket guide). Outreach: Draft C to AGP, Genix, Nayatel; no new Draft A (no verifiable fact). No other changes.
 - Needs Founder: WhatsApp reply test + Ahsan bridge check; COD hold rule; Vault angle A/B/C; GSC export + request indexing for new blog; yes/no on links from older articles.
 - Tomorrow: Wateen Draft C; blog ideation day; hold budgets inside lock; ads monitor 13:17.
+
+## 2026-12-20 (Sun) wrap-up
+Orders today (Shopify, as of ~21:10 PKT): 5, gross Rs 36,050. By ad: st_gloves_feel_v1 1 (1,950), gloves_coldmorning_v2 1 (1,950), warm_vault_scene_stopdigging_v1 1 (3,200), no tag 2 (28,950).
+Meta: NOT READ. Meta Ads connector lost its sign-in this evening and was refused; no spend, CPA or budget change possible. No ad changes made today after the Vault Angle A launch (Rs 500/day, pending review at last read).
+Done today: Vault Angle A launched; 3-month growth + stop-Meta scenarios; SEO read; Top 10 jacket brands post refreshed + refresh rule P10 (BLOG_PLAYBOOK); outreach: no send (no suitable verified address).
+Needs Founder: re-sign in to the Facebook Ads connector (claude.ai connector settings).
+Tomorrow: re-read Vault ad (review status, spend), gloves feel lock ends ~14:10 PKT, win-back re-read 12:00, SEO row 21, team check-in 11:59.
