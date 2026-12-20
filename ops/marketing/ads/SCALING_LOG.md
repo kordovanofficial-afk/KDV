@@ -368,3 +368,6 @@ Today so far Rs ~1,809: feel 688 (0 purchases yet, freq 1.0), gift 363 (0), clif
 - Advantage+ creative enhancements OFF. self_ai_disclosure not set (advertiser's call; catalogue photo, not AI-generated).
 - Read at Rs 1,000-1,500 spend: graduate if >=3 orders and cost/order <= Rs 800; CTR < 1.3% -> swap in real photo. Old warm_vault_stopdigging stays on. Lock: 48h after raise rule applies to any budget change.
 - Daily cap: active ad-set budgets + 500 remain well under Rs 10,000/day.
+
+## 2026-12-20 23:11 PKT daily read
+No budget changes. Account spend today Rs 4,431 (cap OK). Live ads: gloves_feel (Shopify 26 orders, ~Rs 606/order, freq 1.50: scale-candidate, hold until lock ends Dec 21 ~14:10), vault_stopdigging (10 orders, ~Rs 540/order, freq 2.3: do not raise), gloves_gift (~Rs 960/order, 31% returns: watch), clifford status v2 (~Rs 1,360/order, freq 1.94: fatigue), vault_pockettest (Rs 290 spent, 1 order, too early). Full table: DAILY_AD_REPORT_2026-12-20.md.
