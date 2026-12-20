@@ -30,3 +30,11 @@ P9 SUSPENDED (Founder Dec 12: 'dont make any new reels for the blogs, just publi
 ## Quality bar (what "good" means here)
 Experience: real product facts, honest limits. Expertise: leather types, care, sizing explained correctly. Authority: cite only facts we can prove; no invented stats. Trust: no exaggeration, terms stated with reasons.
 Measure at 14 and 45 days: GSC impressions/clicks/position for the URL and its target queries; log results in BLOG_QUEUE.md. Topics whose articles do not index or rank by day 45 are rewritten (Founder yes), and the pattern is learned.
+
+## P10 REFRESH RULE (Founder yes, Dec 20 2026)
+Rhythm: money pages (collections, top products) monthly | top-5-by-clicks posts every 4-6 weeks | price-index and "best/top in Pakistan" lists every 6-8 weeks | evergreen guides every 6 months | new posts checked at 14, 30, then 90 days.
+Immediate triggers (flag in the daily SEO row): position slip >= 1.5 for 2-3 weeks; clicks down > 20-25% vs previous period with no seasonal reason; impressions up but CTR down (fix title/description); a fact changed (price, product, warranty, delivery term: sweep EVERY surface); a competitor outranks us with fresher/fuller content; seasonal timing (winter jackets/gloves before October, gift guides before wedding season/Eid).
+A real refresh (30-60 min): fix outdated facts, add what top results cover that we lack (sections, FAQs, real photos), rewrite title/description if CTR is low, add internal links to newer posts/collections, check links.
+Don'ts: do not bump the date without real changes; do not rewrite everything; do not touch a stable or rising post.
+Process: before-value file in ops/seats/seo-analytics/before/<date>/, CQRO rule gate, read-back, log, 14-day re-read. Editing an OLD article still needs the Founder's yes each time (P7).
+Daily SEO task: once a week, compare GSC last 28d vs prior 28d per blog URL; any URL meeting a trigger goes on the refresh list in ops/marketing/seo/SEO_DAILY_LOG.md and is shown to the Founder.

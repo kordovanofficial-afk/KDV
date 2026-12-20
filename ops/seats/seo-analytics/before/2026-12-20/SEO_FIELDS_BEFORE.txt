@@ -1,0 +1,4 @@
+article gid://shopify/Article/590763229424 (live updatedAt 2026-12-07T16:19:35Z)
+title_tag: Top 10 Leather Jacket Brands in Pakistan (2026) + Price Guide
+description_tag: 10 leather jacket brands in Pakistan compared honestly, plus what a real leather jacket costs (Rs 20,000–40,000) and 4 tests to spot rexine before you pay.
+body: BEFORE.html in this folder (same as 2026-12-09/top10-jacket-brands.body.html, matched against live read Dec 20)
