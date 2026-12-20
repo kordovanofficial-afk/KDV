@@ -92,3 +92,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 2026-12-19 (blog PUBLISH): Black Leather Jacket for Men in Pakistan, /blogs/jackets/black-leather-jacket-for-men-in-pakistan-how-to-choose-and-wear (article 600461148400). Read back OK. Watch: GSC clicks at 14 days (Jan 2) on 'black leather jacket pakistan'. Next run = IDEATION day.
 
 2026-12-20 (SEO row 20): Merchant Center health read, Shopify side only (no GMC API tool): 0 missing images in first 100 active, 6 products with negative stock, Mocha Mate price mismatch (3,200 vs 3,450) still open. Report ops/marketing/seo/tech/gmc_dec.md. Needs Founder GMC Diagnostics screenshot. Watch: free-listing clicks.
+
+2026-12-20 (blog ideation): topic = Women's Leather Jackets in Pakistan (TOPIC_MAP #6; ~3,500 impr / ~25 clicks, no existing article; we sell 2 women's jackets, stated honestly). Brief in BLOG_QUEUE READY BRIEF. Next run = PUBLISH day. Watch: 'female leather jackets in pakistan' (894 @4.4) at 14 days.

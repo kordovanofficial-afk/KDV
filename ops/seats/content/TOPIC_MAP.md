@@ -9,7 +9,7 @@ Order = priority. Status: [ ] open, [x] published.
 3 [~ briefed Dec 13] Sheepskin vs cowhide vs goatskin vs PU jackets: which is right for Pakistani winters
 4 [ ] Biker vs bomber vs racer vs trucker: which leather jacket suits you (biker jacket pakistan 325 @3.9)
 5 [ ] Leather jacket size guide: measure your chest and pick your size (we run a chest-size test)
-6 [ ] Women's leather jackets in Pakistan: styles, fits, prices (female leather jackets 606 @4.0; jackets for ladies 462)
+6 [~ briefed Dec 20] Women's leather jackets in Pakistan: styles, fits, prices (female leather jackets 606 @4.0; jackets for ladies 462)
 7 [ ] How to care for, clean and store a leather jacket (unmeasured)
 8 [ ] Suede jacket guide and care (suede leather jacket 184 @8.4)
 9 [ ] How to style a black leather jacket: 7 looks (black leather jacket 859 @8.2)
