@@ -1,4 +1,6 @@
 # Vault Angle A "The pocket test": ready-to-launch package (DRAFT, awaiting Founder yes; picked by Founder Dec 20)
+
+> LAUNCHED Dec 20: ad set 120256629137640428, ad 120256629137840428, creative 1527444222672360 (see SCALING_LOG).
 Status: creative built, rule + CQRO inline check passed, NOT launched. Founder binding rule: nothing goes live without his go.
 
 ## Creative (4:5, text inside frame; catalogue photo of the real product, Midnight Navy open view)

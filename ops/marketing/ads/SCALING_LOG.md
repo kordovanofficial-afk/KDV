@@ -361,3 +361,10 @@ Read-only. feel 703/order (20 orders MTD, 4.6x Shopify ROAS) scale-candidate but
 
 ## 2026-12-20 13:21 PKT ads monitor (read-only)
 Today so far Rs ~1,809: feel 688 (0 purchases yet, freq 1.0), gift 363 (0), clifford 326 (0), v3b 327 (1 Meta purchase), vault 87 (1 Meta purchase), belt 17. Shopify orders since midnight PKT: #23422 Rs 2,450 (gloves_coldmorning_v2) and #23423 Rs 3,450 (warm_vault_stopdigging), both placed ~01:00-01:40 PKT. No kill rule hit; no budget or status changes (feel locked until ~Dec 21 14:10). Total well under Rs 10,000 cap. Orders/day stay ~4-5 vs 25 target; blocker = budget is not the limit (delivered ~Rs 2.5-4k of a Rs 5.9k+ ad-set allocation), so the limit is audience size and fresh winning creative, not spend.
+
+## Dec 20 ~15:00 PKT: LAUNCH st_vault_pockettest_v1 (Founder yes: "Launch it with the catalogue photo")
+- New ad set `KDV | TOF Test | st_vault_pockettest_v1` id 120256629137640428 in campaign KDV | TOF | Prospecting (120256055924930428), Rs 500/day (read back Rs 500), OFFSITE_CONVERSIONS/PURCHASE pixel 1865080707652548, 9 cities, same exclusions as feel ad set incl. COD Refusers 120253660257910428.
+- Ad `st_vault_pockettest_v1` id 120256629137840428, creative 1527444222672360, image hash 4a4683c97230b4b72076ef1dad884ef7 (vault_angleA_open_4x5.jpg). Status ACTIVE, effective IN_PROCESS (Meta review) at read-back.
+- Advantage+ creative enhancements OFF. self_ai_disclosure not set (advertiser's call; catalogue photo, not AI-generated).
+- Read at Rs 1,000-1,500 spend: graduate if >=3 orders and cost/order <= Rs 800; CTR < 1.3% -> swap in real photo. Old warm_vault_stopdigging stays on. Lock: 48h after raise rule applies to any budget change.
+- Daily cap: active ad-set budgets + 500 remain well under Rs 10,000/day.
