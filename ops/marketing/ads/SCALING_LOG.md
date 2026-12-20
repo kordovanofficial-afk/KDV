@@ -358,3 +358,6 @@ Check: Shopify cost per order MTD ~Rs 644 (20 orders); last 3 days (Dec 17-19) ~
 
 ## 2026-12-19 23:11 PKT daily report
 Read-only. feel 703/order (20 orders MTD, 4.6x Shopify ROAS) scale-candidate but locked after Dec 19 raise; vault 579/order but freq 2.27; v3b 613 on 2 orders; gift 1,220; clifford 1,488. No Razor ad qualifies; none active. No budget or status changes. Full table: DAILY_AD_REPORT_2026-12-19.md.
+
+## 2026-12-20 13:21 PKT ads monitor (read-only)
+Today so far Rs ~1,809: feel 688 (0 purchases yet, freq 1.0), gift 363 (0), clifford 326 (0), v3b 327 (1 Meta purchase), vault 87 (1 Meta purchase), belt 17. Shopify orders since midnight PKT: #23422 Rs 2,450 (gloves_coldmorning_v2) and #23423 Rs 3,450 (warm_vault_stopdigging), both placed ~01:00-01:40 PKT. No kill rule hit; no budget or status changes (feel locked until ~Dec 21 14:10). Total well under Rs 10,000 cap. Orders/day stay ~4-5 vs 25 target; blocker = budget is not the limit (delivered ~Rs 2.5-4k of a Rs 5.9k+ ad-set allocation), so the limit is audience size and fresh winning creative, not spend.
