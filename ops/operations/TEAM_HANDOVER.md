@@ -136,3 +136,11 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - 2026-12-18 SEO row 18: GSC Page-indexing + Links export (Founder, 5 min) -> downloads/GSC_Indexing_Links_Export_2026-12-18.md
 
 - 2026-12-19 check-in: WhatsApp bridge CONNECTED (uptime 183h, 124 sent / 0 failed, last sent 06:24Z) but "Last reply in" and "Last message seen" are still EMPTY: inbound handler dead since Nov 30. Waiting on Founder test + Ahsan (pm2 env wa-bridge | grep WORKER_INBOUND; pm2 logs wa-bridge; else relink at /qr). HQ db assignments: nothing new/in_progress (all done or old). No new human files today; open items unchanged (see Dec 17-18 lines: Tahir open orders + stock counts, Ahsan split-frame photos, Founder GSC exports, Vault angle pick, COD hold rule decision).
+
+## Dec 21 check-in
+- Bridge watch: connected, queue 0, 164 sent / 0 failed since restart, uptime 231h. Inbound handler (last reply in) still dead since Nov 30: Founder reply test + Ahsan `pm2 logs wa-bridge` / relink at /qr still open.
+- HQ: no new/in-progress assignments, no answered Boardroom items.
+- Done today: jackets brands post refreshed (Dec 20), P10 refresh rule, women's jackets article published (article 600481726704), weekly SEO read.
+- Waiting on Founder: Google Maps lead scrape yes/no (Lahore test, ~$1.60 free credit); wallet brands post refresh yes; COD >= Rs 8,000 hold rule; Razor next test; GSC indexing for new blog URLs; link requests in seo-analytics INBOX.
+- Still open for team: Tahir open-orders file, Ahsan split-frame photo brief, store-sales reports (none since Dec 14), call KDV#23425 and #23337.
+- Next check-in Dec 23.
