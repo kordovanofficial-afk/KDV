@@ -371,3 +371,8 @@ Today so far Rs ~1,809: feel 688 (0 purchases yet, freq 1.0), gift 363 (0), clif
 
 ## 2026-12-20 23:11 PKT daily read
 No budget changes. Account spend today Rs 4,431 (cap OK). Live ads: gloves_feel (Shopify 26 orders, ~Rs 606/order, freq 1.50: scale-candidate, hold until lock ends Dec 21 ~14:10), vault_stopdigging (10 orders, ~Rs 540/order, freq 2.3: do not raise), gloves_gift (~Rs 960/order, 31% returns: watch), clifford status v2 (~Rs 1,360/order, freq 1.94: fatigue), vault_pockettest (Rs 290 spent, 1 order, too early). Full table: DAILY_AD_REPORT_2026-12-20.md.
+
+## Mon 2026-12-21 13:25 PKT ads monitor (Tier 2)
+Live ads (today so far, spend/orders): vault_pockettest Rs 270 (CTR 1.55%, 0 orders today); gloves_feel_v1 Rs 607 (CTR 1.80%, freq 1.07, 1 Meta purchase Rs 2,200); gloves_gift_v1 Rs 240 (CTR 2.30%); gloves_coldmorning_v2 (Retarget v3b) Rs 244; clifford_static_status_studio_v2 Rs 257 (1 ATC); vault_scene_stopdigging Rs 38; belt_scene_standards Rs 3. Ad-set budgets with a daily budget: Vault 500, gift 720, feel 1,555, Hats WARM 740, Gloves TEST lane 900 (+ Retarget and RT-W campaign-level); all Razor ads remain paused (rz ad sets 1,500 + 500 have no active ad). Total stays under the Rs 10,000 cap.
+No kill rule hit, nothing paused, no budget moved. gloves_feel ad set lock ends ~14:10 PKT today; MTD it is the best lane (~Rs 606/order), so a +20% (1,555 -> ~1,865) is a recommendation for the Founder (total increase = L3), only if frequency stays <= 1.5 (today 1.07).
+Simulation re-run (Monday): at today's baseline (A, no CRO) 5,000/day gives ~7.4 orders/day; 25/day needs ~Rs 20,000-40,000/day budget depending on CRO scenario (D, +100% CVR: ~Rs 17-22k). Blocker to 25 orders/day = CVR and the Rs 10,000 cap, not creative supply.
