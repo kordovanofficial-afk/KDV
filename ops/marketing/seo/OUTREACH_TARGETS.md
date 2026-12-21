@@ -103,3 +103,6 @@ Dec 14 (drift-send 13:09Z, ran ~14:05Z): Inbox: no human replies, no new bounce 
 
 ## Dec 21 18:09 PKT slot (drift-send)
 Inbox (corporate@) checked: no new replies, no new bounces (only the known Zong decline Dec 16 and the old sereneair bounce = 1 of 16 sends, 6%). Verified unsent list is still exhausted (see 09:09 slot), so NO send. Waiting on Founder: new leads, or approval for generic info@ addresses without a custom first line. Draft C to Adamjee due Dec 25.
+
+## Dec 21 Lahore Google Maps scrape (Founder yes, Apify compass/crawler-google-places, run aXqhFDDDgMLCd46xH)
+200 Lahore places (pharma, hotels, real estate developers, software, bank head offices), website-only, contacts enrichment ON, no paid lead add-on, run capped at $3. 58 candidates kept in OUTREACH_LEADS_LAHORE_2026-12-21.csv: company-domain generic addresses only (info@/sales@/contact@/hello@). Dropped: gmail/hotmail addresses, banks (complaint/staff/regulator addresses only), government, individuals, HR/careers, reservations-only, mismatched domains, UK firms, already contacted (PC Hotels). Nothing sent. Each row still needs a real first-line fact from the company's own site before a send, and the Founder selects which to use (his rule: go through him before selecting).
