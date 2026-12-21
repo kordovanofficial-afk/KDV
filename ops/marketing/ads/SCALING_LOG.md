@@ -379,3 +379,6 @@ Simulation re-run (Monday): at today's baseline (A, no CRO) 5,000/day gives ~7.4
 
 ## Mon 2026-12-21 evening: Founder yes, RAISE gloves feel +20%
 Ad set st_gloves_feel_v1 (120256397789580428) daily budget Rs 1,555 -> Rs 1,866 (+20%). Staged as draft, published, live read-back: Rs 1,866 ACTIVE, no staged changes left. Reason: best lane MTD (~Rs 606/order, freq 1.07, CTR 1.8%). Raise lock: 48h, next change not before Dec 23 ~20:00 PKT; revert/cut rule: if cost per Shopify order passes Rs 800 or frequency > 1.8 after 3 days. Other ad set budgets unchanged (Vault 500, gift 720, Hats WARM 740, Gloves TEST lane 900; Razor ad sets 1,500 + 500 have no active ads). Sum of ad-set budgets with an active ad ~Rs 4,726 plus Retarget/RT-W, under the Rs 10,000 cap.
+
+## Mon Dec 21 23:11 PKT daily ad report
+No changes. Full table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-21.md. gloves_feel Rs 612/Shopify order (28 orders MTD), warm_vault_stopdigging Rs 558 (10, 0 returns), gift Rs 1,023 WATCH. Razor all paused. Cap not breached.
