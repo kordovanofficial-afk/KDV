@@ -22,3 +22,10 @@ Shopify orders since Dec 17 10:00 PKT with utm_campaign=winback_dec26: 0 (none o
 Sent 7,596 | delivery 94% | bounce 6.6% | open 13% (939 opens) | click rate 0.5% (53 unique clicks) | unsubscribe 0.3% | spam 0% | sessions 55 | orders 0 | sales Rs 0. Smart delivery skipped 5 of 7,626.
 Rule check: unsub 0.3% < 0.5% PASS, spam 0% PASS. Deliverability caution: bounce 6.6% is high (old list); do not re-mail the segment; Shopify suppresses bounced addresses.
 Read: low open on a cold 180d+ list is normal; 0 orders after ~1 day, buyers often come 2-4 days later. Re-read orders tagged winback_dec26 + GA4 Email on Dec 21. If still 0 orders by Dec 21: no repeat to this segment; next test = smaller warm segment (180d-365d, opened/clicked before) with a new subject, not the full cold list.
+
+## Re-read Dec 21 2026 (Founder yes Dec 18; window Dec 17-21)
+- Shopify orders by utm_source/medium Dec 17-21: facebook/meta paid_social 15, ig 1, facebook paid 1, no UTM 16. NONE from email or utm_campaign=winback_dec26 = 0 orders, Rs 0.
+- GA4 Email channel: campaign winback_dec26 = 39 sessions, 0 add-to-carts, 0 transactions; Shopify Email "Still carrying the same wallet?" = 26 sessions, 0 ATC, 0 transactions. Total ~65 email sessions, 0 carts. ("Pick up where you left off" 25 sessions is the cart-recovery flow, 0 ATC.)
+- COD voids from win-back: none (no orders to void).
+- Rule applied: still 0 orders = NO repeat to the cold segment.
+- Proposal (Founder decides, nothing sent): smaller warm test, customers who bought 180-365 days ago, new subject that names a reason to open (not "Still carrying the same wallet?"), one send, read after 5 days. No discount or offer unless the Founder approves one. Next re-read 5 days after any send.
