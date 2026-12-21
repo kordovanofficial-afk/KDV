@@ -97,3 +97,10 @@ Meta: NOT READ. Meta Ads connector lost its sign-in this evening and was refused
 Done today: Vault Angle A launched; 3-month growth + stop-Meta scenarios; SEO read; Top 10 jacket brands post refreshed + refresh rule P10 (BLOG_PLAYBOOK); outreach: no send (no suitable verified address).
 Needs Founder: re-sign in to the Facebook Ads connector (claude.ai connector settings).
 Tomorrow: re-read Vault ad (review status, spend), gloves feel lock ends ~14:10 PKT, win-back re-read 12:00, SEO row 21, team check-in 11:59.
+
+## Mon Dec 21 2026 (wrap-up, ~21:10 PKT)
+- Today: Shopify 6 orders, gross Rs 25,150, returns -4,450 (net 20,700). Meta spend Rs 3,081 so far (Meta shows 2 purchases, Rs 4,650).
+- Ads: st_gloves_feel_v1 Rs 1,085, CTR 1.86%, freq 1.08, 2 Shopify orders (UTM) = about Rs 540/order, best ad. gloves_gift Rs 501 CTR 2.78% 0 orders; vault_pockettest Rs 473 CTR 1.94% 0; coldmorning Rs 456, 2 ATC; clifford_static Rs 404, 2 ATC; vault_stopdigging Rs 151.
+- Actions: gloves feel ad set budget 1,555 -> 1,866 (+20%, Founder yes, live read-back OK; lock to ~20:00 PKT Dec 23; revert if Rs/order > 800 or freq > 1.8). Women's jackets article published. Lahore scrape done (57 leads, pharma+software queued). No other changes.
+- Needs Founder yes: warm win-back test, wallet brands post refresh, COD hold rule, Razor next test, old-article link edits, extra Lahore segments.
+- Tomorrow: morning brief, SEO row, outreach send (Star Laboratories), ads read, gloves lock holds.
