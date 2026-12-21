@@ -99,3 +99,5 @@ Read-back done: 33 bag/hat products all at regular price with compare-at null (e
 Refresh rule added to BLOG_PLAYBOOK.md P10.
 
 2026-12-21 (SEO row 21, Monday weekly read): report ops/marketing/seo/reports/weekly_2026-12-21.md. Flags >20% down: jacket brands post (-23%, refreshed Dec 20), wallet brands post (-49%, refresh candidate), black jackets collection (-27%), kdv-wallets/smart-wallets (-33%). Gloves collection +49%. Number to watch: wallet brands post clicks (33/wk) and jacket brands post at Jan 3.
+
+- 2026-12-21 BLOG ENGINE (publish day): women's leather jackets article live (article 600481726704). Watch GSC at 14 days (Jan 4). Founder: request indexing in Search Console.
