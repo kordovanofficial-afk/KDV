@@ -63,12 +63,12 @@ Tracking: `ops/seats/seo-analytics/RANK_TRACKER.md` updated every Monday from `g
 ## 5. Task list (check off in STATE.md; dates are targets)
 - [x] Dec 10: create RANK_TRACKER.md with baseline above
 - [x] Dec 10-12: PDP-to-collection breadcrumb/link + anchor-text audit of all guides (done Dec 10: no change needed, see SEO_DAILY_LOG)
-- [ ] Dec 11: read price-title CTR test; roll winner to siblings
+- [x] Dec 11: read price-title CTR test; roll winner to siblings (done in SEO_DAILY_LOG row 11)
 - [x] Dec 12-15: link-target research (5 confirmed, honest), pitch drafted for team: downloads/Jackets_Link_Targets_Dec14.md
 - [ ] Dec 15: pitch to ProPakistani-style listicles for inclusion/update
 - [ ] Dec 16: GBP post + product list refresh; request real reviews (team) after next 5 deliveries
 - [ ] Dec 18: Price Index 2026 article + chart (link magnet)
-- [ ] Dec 20: PageSpeed + schema validation pass on jacket collection/top PDPs
+- [x] Dec 21: schema validation pass on jacket collection/top PDPs (schema valid; see log). PageSpeed lab test still not run (no free API access from here)
 - [ ] Jan 8: 30-day review vs goals; adjust
 - [ ] Jan 15-Feb 8: second wave of outreach; refresh top-10 + price articles; Ramadan jackets angle
 - [ ] Feb 8 and Mar 9: 60/90-day reviews
