@@ -144,3 +144,4 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Waiting on Founder: Google Maps lead scrape yes/no (Lahore test, ~$1.60 free credit); wallet brands post refresh yes; COD >= Rs 8,000 hold rule; Razor next test; GSC indexing for new blog URLs; link requests in seo-analytics INBOX.
 - Still open for team: Tahir open-orders file, Ahsan split-frame photo brief, store-sales reports (none since Dec 14), call KDV#23425 and #23337.
 - Next check-in Dec 23.
+- 2026-12-22 | Ahsan | downloads/Ahsan_NoPhoto_Products_2026-12-22.md | Photograph + measure 5 no-photo live products (City Backpack, A4 Folder, Voyager, Lanyard, Master's), send on WhatsApp (SEO row 22)
