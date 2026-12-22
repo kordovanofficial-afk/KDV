@@ -104,3 +104,10 @@ Tomorrow: re-read Vault ad (review status, spend), gloves feel lock ends ~14:10 
 - Actions: gloves feel ad set budget 1,555 -> 1,866 (+20%, Founder yes, live read-back OK; lock to ~20:00 PKT Dec 23; revert if Rs/order > 800 or freq > 1.8). Women's jackets article published. Lahore scrape done (57 leads, pharma+software queued). No other changes.
 - Needs Founder yes: warm win-back test, wallet brands post refresh, COD hold rule, Razor next test, old-article link edits, extra Lahore segments.
 - Tomorrow: morning brief, SEO row, outreach send (Star Laboratories), ads read, gloves lock holds.
+
+## Tue Dec 22 2026 (wrap-up, ~21:10 PKT)
+- Today: Shopify 7 orders, gross Rs 30,650 (returns booked today on older orders Rs 24,600). Meta spend Rs 3,371 (~Rs 480 per Shopify order, ceiling ~1,400-2,200).
+- Ads: st_gloves_feel_v1 Rs 1,536, CTR 2.14%, freq 1.06, 2 Shopify orders (3 Meta); vault_pockettest Rs 454, 1 order (Rs 3,200); gloves_gift Rs 416, 0; coldmorning Rs 378, 0; clifford_static Rs 310, CTR 1.81% (recovered), 0; stopdigging Rs 263, CTR 3.1%, 0; belt Rs 14. No kill rule hit.
+- Actions: no ad changes (gloves feel budget locked to ~Dec 23 20:00 PKT). SEO row 22 brief for Ahsan (5 no-photo products). Blog ideation: imported vs local jackets brief ready, publishes next run. Outreach: Star Laboratories bounced (forwards to a dead gmail), bounce rate ~12%, outreach PAUSED.
+- Needs Founder: resume outreach (International Pharma Labs next, own-domain check first)? Plus the standing list: warm win-back test, wallet brands refresh, COD hold rule, Razor next test, old-article link edits, Lahore segments.
+- Tomorrow: morning brief, SEO row 23, blog PUBLISH day (imported vs local), team check-in, gloves feel lock read at 20:00 PKT.
