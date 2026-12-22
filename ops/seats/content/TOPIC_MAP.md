@@ -14,7 +14,7 @@ Order = priority. Status: [ ] open, [x] published.
 8 [ ] Suede jacket guide and care (suede leather jacket 184 @8.4)
 9 [ ] How to style a black leather jacket: 7 looks (black leather jacket 859 @8.2)
 10 [ ] Winter 2026/27 jacket guide by region: Lahore, Islamabad, Murree, north vs plains (NEVER mention Karachi)
-11 [ ] Imported vs local leather jackets: what you actually pay for (imported jackets in pakistan 359 @5.9)
+11 [~ briefed Dec 22] Imported vs local leather jackets: what you actually pay for (imported jackets in pakistan 359 @5.9)
 ## B. Wallets (17,218 impr; wallet for men: 6,016 impr, 26 clicks = the biggest CTR gap)
 12 [x] Leather wallet price in Pakistan (Dec 2)
 13 [ ] Smart wallet vs normal wallet: which should you buy (smart wallet for men 1,264 @8.9)

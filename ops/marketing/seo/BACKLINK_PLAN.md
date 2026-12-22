@@ -31,3 +31,5 @@ Ideation task adds each new article's link angle here. Monday scorecard counts n
 
 - 2026-12-16 (ideation): "Biker vs Bomber vs Cafe Racer" (jackets) - link-earning angle: one-glance style decision table + live price bands per style (17 biker / 6 bomber / 4 cafe racer men's styles, all top-grain sheep leather, made to order). Pitch targets (Founder-approved outreach only): Pakistani men's fashion/style bloggers and wedding/winter-wardrobe roundup pages.
 - Women's jackets guide (briefed Dec 20): link-earning = home measuring checklist for women's jacket fit + styles-by-proportion table; pitch to fashion/lifestyle bloggers (human/Founder approval, task never sends).
+
+- 2026-12-22 queue: "7 questions to ask any seller who says imported" checklist (from the Imported vs Local jackets article, publishing Dec 24). Pitch to jackets link targets after publish; Founder/team sends, never the task.
