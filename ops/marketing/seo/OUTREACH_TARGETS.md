@@ -109,3 +109,6 @@ Inbox (corporate@) checked: no new replies, no new bounces (only the known Zong 
 
 ## Dec 21 Founder yes: start with pharma and software (Lahore batch)
 NEXT SEND ORDER for drift-send slots (one per 3 hours, Draft A, own-site first line, nothing else changes): rows tagged VERIFIED-LAHORE-BATCH in OUTREACH_LEADS_2026-12-11.csv, order 1 Star Laboratories, 2 International Pharma Labs, 3 Arbisoft, 4 Rasco Pharma, 5 Experts Cloud, 6 Vet Line International, 7 Sigi Technologies. Ignore older unusable rows (investor relations, HR, individuals, global PR). Other candidates (Highnoon, Agriprom, NB Sons, CacheLogic, Techtics, Zeikh, Webfalcons, Sigma Square, muSharp and others in OUTREACH_LEADS_LAHORE_2026-12-21.csv) need a fact checked first. Skipped: Scaylar and Beyond (US-based), ADB World and Soliton (site blocked), Harmann/Remington (blocked).
+
+## Dec 22 ~13:20 PKT slot
+Inbox (corporate@) checked first: no new replies or bounces (only known Zong decline Dec 16, sereneair bounce = 1 of 17 sends ~6%). SENT Draft A to Star Laboratories sales@starlabs.com.pk (first line: WHO-GMP certified Lahore manufacturer since 1960, over 30 countries; includeSignature true; mailId 1797925442011138400). Draft C due Dec 27 if no reply. Next in order: International Pharma Labs. Note: the 09:09 PKT slot was lost to a worker restart, not sent.
