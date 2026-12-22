@@ -115,3 +115,6 @@ Inbox (corporate@) checked first: no new replies or bounces (only known Zong dec
 
 ## Dec 22 ~15:10 PKT slot: STOPPED (bounce rule)
 Inbox check found a NEW bounce on the Star Laboratories send (thread 1797925442011138400): sales@starlabs.com.pk auto-forwards to starpharmaorg@gmail.com, which failed permanently. Address dropped, no Draft C. Bounces now 2 of 17 sends (~12%), above the 10% stop line, so NO email sent this slot. Waiting for the Founder before sending anything else. Lesson: the verified own-site address can still forward to a dead mailbox; prefer addresses on the company's own domain that show a named human contact.
+
+## Dec 22 ~18:10 PKT slot: SKIPPED
+Outreach stays paused: bounce rate is 2 of 17 sends (~12%), above the 10% stop line, and the Founder has not yet answered whether to resume. No inbox check or send this slot.
