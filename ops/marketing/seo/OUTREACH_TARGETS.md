@@ -112,3 +112,6 @@ NEXT SEND ORDER for drift-send slots (one per 3 hours, Draft A, own-site first l
 
 ## Dec 22 ~13:20 PKT slot
 Inbox (corporate@) checked first: no new replies or bounces (only known Zong decline Dec 16, sereneair bounce = 1 of 17 sends ~6%). SENT Draft A to Star Laboratories sales@starlabs.com.pk (first line: WHO-GMP certified Lahore manufacturer since 1960, over 30 countries; includeSignature true; mailId 1797925442011138400). Draft C due Dec 27 if no reply. Next in order: International Pharma Labs. Note: the 09:09 PKT slot was lost to a worker restart, not sent.
+
+## Dec 22 ~15:10 PKT slot: STOPPED (bounce rule)
+Inbox check found a NEW bounce on the Star Laboratories send (thread 1797925442011138400): sales@starlabs.com.pk auto-forwards to starpharmaorg@gmail.com, which failed permanently. Address dropped, no Draft C. Bounces now 2 of 17 sends (~12%), above the 10% stop line, so NO email sent this slot. Waiting for the Founder before sending anything else. Lesson: the verified own-site address can still forward to a dead mailbox; prefer addresses on the company's own domain that show a named human contact.
