@@ -385,3 +385,6 @@ No changes. Full table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-21.md. gloves_
 
 ## Tue Dec 22 13:25 PKT ads monitor
 No changes. Early read (spend so far Rs ~1,580 across 7 active ads): gloves_feel Rs 702, CTR 2.40%, freq 1.04, 1 Meta + 1 Shopify order; vault_pockettest Rs 275 CTR 1.90% 1 ATC; stopdigging Rs 114 CTR 3.33%; clifford_static Rs 166 CTR 1.24% (watch); gift Rs 162; coldmorning Rs 156; belt Rs 2. Shopify today: 2 orders (1 gloves_feel, 1 untagged Rs 18,500). No kill rule hit. Gloves_feel ad set locked until ~20:00 PKT Dec 23. Razor: no active ads. Cap not at risk. Orders/day vs 25 target: too early today; Dec 21 closed at 9 orders (Shopify). Next step: hold; read gloves_feel at the lock end (revert if Rs/order > 800 or freq > 1.8).
+
+## Tue Dec 22 23:11 PKT daily ad report
+No changes. Table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-22.md. gloves_feel Rs 615/Shopify order (31 MTD), stopdigging Rs 588 (10, 0 returns), vault_pockettest Rs 722 (2 orders, one short of gate), gift Rs 1,075 WATCH. Razor all paused. Cap not breached.
