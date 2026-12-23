@@ -394,3 +394,6 @@ No changes. Table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-22.md. gloves_feel 
 - Last 3d per ad (Meta): gloves_feel Rs 5,152, 9 purchases (~Rs 572 each), freq 1.18, CTR 2.0% -> inside revert rule (Rs 800 / freq 1.8); lock ends ~20:00 PKT today, read then. gloves_coldmorning (retarget) Rs 1,934, 3 purchases, freq 1.68. vault_pockettest Rs 1,490, 2 purchases. stopdigging Rs 671, 1. gloves_gift Rs 2,093, 0 purchases (WATCH, 1 Shopify order Dec 16-23). clifford_static Rs 1,643, 0 (WATCH). belt 61, 0.
 - Shopify orders by utm_content Dec 16-23: gloves_feel 14, coldmorning 4, pockettest 2, stopdigging 2, gloves_gift 1; 30 unattributed.
 - No Razor ad active; no kill rule hit; no budget moves (locks). Orders/day vs 25 target: ~9/day.
+
+## Dec 23 23:11 PKT daily ad report
+Full table: DAILY_AD_REPORT_2026-12-23.md. No changes made. gloves_feel Rs 672/Shopify order, 3.98x; pockettest 3 orders at Rs 653 (scale-candidate, needs Founder yes); gift WATCH (Rs 1,142/order, 38% returns); stopdigging/clifford freq > 2 (fatigue watch). Razor all paused. Cap OK.
