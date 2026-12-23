@@ -111,3 +111,10 @@ Tomorrow: re-read Vault ad (review status, spend), gloves feel lock ends ~14:10 
 - Actions: no ad changes (gloves feel budget locked to ~Dec 23 20:00 PKT). SEO row 22 brief for Ahsan (5 no-photo products). Blog ideation: imported vs local jackets brief ready, publishes next run. Outreach: Star Laboratories bounced (forwards to a dead gmail), bounce rate ~12%, outreach PAUSED.
 - Needs Founder: resume outreach (International Pharma Labs next, own-domain check first)? Plus the standing list: warm win-back test, wallet brands refresh, COD hold rule, Razor next test, old-article link edits, Lahore segments.
 - Tomorrow: morning brief, SEO row 23, blog PUBLISH day (imported vs local), team check-in, gloves feel lock read at 20:00 PKT.
+
+## Dec 23 wrap-up (21:09 PKT)
+- Orders: Shopify 1 order today (Rs 3,200 gross) so far; returns booked today Rs 27,700 (cancellations on older orders). Dec 22 final: 9 orders, Rs 34,550 gross, Rs 24,600 returns, Meta spend Rs 4,286 (6 purchases).
+- Meta today ~Rs 3,296, 0 purchases yet. Per ad today: gloves_feel 1,269 (freq 1.09), gift 536, coldmorning 457, clifford 445, pockettest 409, stopdigging 173, belt 7. No Razor ad serving spend (Razor ad sets still show ACTIVE but the ads are paused).
+- Actions: none on ads. gloves_feel lock ended 20:00; budget Rs 1,866 unchanged (freq 1.09, 3-day cost ~Rs 572/purchase, inside revert limits). Blog published (imported vs local jackets, Founder yes). Outreach slots skipped (paused, bounce ~12%).
+- Needs Founder yes: resume outreach; wallet brands refresh; COD >= Rs 8,000 hold rule; Razor next test; 2 internal-link edits to old articles; GSC indexing for new blog URLs.
+- Tomorrow: ideation blog day; Draft C to Adamjee Dec 25 only if outreach resumes; team check-in (missed today) first thing.
