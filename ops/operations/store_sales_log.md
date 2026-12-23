@@ -156,3 +156,6 @@ No inbound WhatsApp messages in last 24h (Kapso list, phone_number_id 1352393681
 
 ## Tue Dec 22 23:30 PKT nightly run
 No inbound WhatsApp messages in last 24h (Kapso list, phone_number_id 1352393681300763). No store sales to apply, no replies, no queued sends triggered. No changes.
+
+## 2026-12-23 23:30 PKT nightly run
+No inbound WhatsApp messages in the last 24h. Nothing applied, nothing sent.
