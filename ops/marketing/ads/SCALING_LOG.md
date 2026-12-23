@@ -388,3 +388,9 @@ No changes. Early read (spend so far Rs ~1,580 across 7 active ads): gloves_feel
 
 ## Tue Dec 22 23:11 PKT daily ad report
 No changes. Table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-22.md. gloves_feel Rs 615/Shopify order (31 MTD), stopdigging Rs 588 (10, 0 returns), vault_pockettest Rs 722 (2 orders, one short of gate), gift Rs 1,075 WATCH. Razor all paused. Cap not breached.
+
+## Dec 23 13:25 PKT monitor (report only, no changes)
+- Meta spend: Dec 22 Rs 4,286 (6 Meta purchases, Rs 15,700); Dec 23 so far Rs 1,361. Cap Rs 10,000 not breached.
+- Last 3d per ad (Meta): gloves_feel Rs 5,152, 9 purchases (~Rs 572 each), freq 1.18, CTR 2.0% -> inside revert rule (Rs 800 / freq 1.8); lock ends ~20:00 PKT today, read then. gloves_coldmorning (retarget) Rs 1,934, 3 purchases, freq 1.68. vault_pockettest Rs 1,490, 2 purchases. stopdigging Rs 671, 1. gloves_gift Rs 2,093, 0 purchases (WATCH, 1 Shopify order Dec 16-23). clifford_static Rs 1,643, 0 (WATCH). belt 61, 0.
+- Shopify orders by utm_content Dec 16-23: gloves_feel 14, coldmorning 4, pockettest 2, stopdigging 2, gloves_gift 1; 30 unattributed.
+- No Razor ad active; no kill rule hit; no budget moves (locks). Orders/day vs 25 target: ~9/day.
