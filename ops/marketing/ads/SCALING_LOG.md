@@ -397,3 +397,7 @@ No changes. Table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-22.md. gloves_feel 
 
 ## Dec 23 23:11 PKT daily ad report
 Full table: DAILY_AD_REPORT_2026-12-23.md. No changes made. gloves_feel Rs 672/Shopify order, 3.98x; pockettest 3 orders at Rs 653 (scale-candidate, needs Founder yes); gift WATCH (Rs 1,142/order, 38% returns); stopdigging/clifford freq > 2 (fatigue watch). Razor all paused. Cap OK.
+
+## Dec 24 13:25 PKT monitor (Sonnet, read-only)
+Last 3d, active ads only (Razor ads all paused): gloves_feel Rs 5,228, 7 purch (Rs 16,650), freq 1.19 | vault_pockettest Rs 1,651, 2 purch (Rs 7,150), freq 1.24 | coldmorning (retarget) Rs 1,725, 2 purch (Rs 4,650), freq 1.67 | clifford_static Rs 1,427, 1 purch (Rs 9,250) | gloves_gift Rs 1,979, 0 purch, CTR 2.39% (watch) | stopdigging Rs 752, 0 purch, freq 1.55 | belt Rs 46, 0.
+Today so far (13:25): gloves_feel 632, gift 185, vault 211, warm hats 296, retarget 176. Budgets unchanged (gloves_feel 1,866, gift 720, vault 500, warm 740). No kill rule hit (nothing above Rs 800/order with no sale); no changes. Vault +20% still waits for ~48h more clean data and Founder yes. Cap OK (Rs 10,000/day).
