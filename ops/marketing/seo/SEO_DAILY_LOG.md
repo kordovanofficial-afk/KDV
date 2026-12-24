@@ -109,3 +109,4 @@ Refresh rule added to BLOG_PLAYBOOK.md P10.
 - 2026-12-23 (SEO row 23): BLOCKED, waiting on Ahsan photos + dimensions for the 5 no-photo products (brief sent Dec 22, nothing received). Rule: no photos, no upload; no invented dimensions. Will do the upload + alt text + dimensions (before-values first) the day the photos land. Number to watch: Shopping eligibility / PDP CVR.
 - 2026-12-23 blog: published imported-vs-local jackets article (Founder yes Dec 23). Number to watch: GSC clicks on URL at 14 days (Jan 6).
 - 2026-12-24 SEO row 24: winter-jackets refresh drafted (not applied, needs Founder yes). Number to watch: blog CTR (2.8%) and collection clicks.
+- 2026-12-24 blog ideation: briefed topic #33 (full-grain vs top-grain vs genuine vs bonded). Publish next run. Number to watch: GSC clicks on "full grain leather jacket pakistan".

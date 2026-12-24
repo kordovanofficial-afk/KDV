@@ -40,7 +40,7 @@ Order = priority. Status: [ ] open, [x] published.
 31 [ ] How to measure your glove size / driving and bike gloves (unmeasured)
 32 [ ] Cowboy hats in Pakistan: sizes, prices, how to wear (queued Dec 23; cowboy hat 609 @4.0)
 ## E. Leather education (link magnets, evergreen)
-33 [ ] Full-grain vs top-grain vs genuine vs bonded leather explained (stay accurate: jackets are top-grain)
+33 [~ briefed Dec 24] Full-grain vs top-grain vs genuine vs bonded leather explained (stay accurate: jackets are top-grain)
 34 [ ] Vegetable tan vs chrome tan: what it means for wear and smell
 35 [ ] What is patina and how leather ages
 36 [ ] Real leather vs PU vs "vegan leather": the honest differences

@@ -1,6 +1,13 @@
 # Blog queue. CADENCE (Founder Dec 3): ONE new article every TWO days, alternating IDEATION day then PUBLISH day, driven by ops/seats/content/BLOG_PLAYBOOK.md. Topics: ops/seats/content/TOPIC_MAP.md (43 topics, priority order; the dated list below is the older plan).
 ## READY BRIEF
-(empty: next run is an IDEATION day)
+BRIEFED Dec 24 (ideation; publish next run). Topic map #33.
+- TITLE: Full-Grain vs Top-Grain vs Genuine vs Bonded Leather: What the Labels Really Mean (Pakistan 2026)
+- BLOG: news (education/evergreen; jackets blog is fine too, pick at publish for internal-link fit). Primary queries (GSC Nov 24-Dec 21): "full grain leather jacket pakistan" 76 impr @6.2 (8 clicks), "full grain leather jacket" 53 @6.7 (6 clicks), "top grain leather jacket" 21 @4.1 (3), "full grain leather wallet" 36 @1.6 (12 clicks), "top grain leather wallet" 7 @3.6, "full grain cow leather jacket" 6.
+- WHY: real demand for full-grain terms we cannot own for jackets (ours are TOP-GRAIN sheep). An honest explainer wins trust and the click without claiming full-grain on jackets. No existing article on this (Shopify search Dec 24: none).
+- OUTLINE (H2s): short answer (grades from best to worst in 60 words) | the four labels in plain words + comparison table (full-grain, top-grain, corrected-grain/genuine, bonded; what part of the hide, feel, ageing, typical use) | why "genuine leather" is the label to be careful with | how to tell at the shop (edge, grain, smell, wrinkle test; link fake-jacket + fake-wallet guides) | what ours are, honestly: jackets = top-grain sheep leather (say why: soft, even, workable for fitted jackets); wallets: re-read live custom.material per product before naming any as full-grain | who should care about full-grain and who need not | FAQ 6 | ONE soft CTA.
+- P1 RE-CHECK AT PUBLISH: pull custom.material for wallets/belts/bags; only name a wallet "full-grain" if its live material field says so. Jackets NEVER "full-grain".
+- Links: how-to-tell-original-from-fake-jacket, original-vs-fake-leather-wallet, sheepskin-vs-cowhide, leather-jacket-price, collections mens-leather-jackets and wallets.
+- CQRO risks: no claim that full-grain is always better (top-grain is a legitimate grade); no competitor names/prices; no invented stats.
 
 ## Queue (demand from GSC Nov 2-29)
 1. Dec 2: Leather Wallet Price in Pakistan (2026): What You Pay and What You Get (wallets blog) [queries: 'wallet for men' 6,172 impr, 'leather wallet price in pakistan']
