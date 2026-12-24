@@ -110,3 +110,4 @@ Refresh rule added to BLOG_PLAYBOOK.md P10.
 - 2026-12-23 blog: published imported-vs-local jackets article (Founder yes Dec 23). Number to watch: GSC clicks on URL at 14 days (Jan 6).
 - 2026-12-24 SEO row 24: winter-jackets refresh drafted (not applied, needs Founder yes). Number to watch: blog CTR (2.8%) and collection clicks.
 - 2026-12-24 blog ideation: briefed topic #33 (full-grain vs top-grain vs genuine vs bonded). Publish next run. Number to watch: GSC clicks on "full grain leather jacket pakistan".
+- 2026-12-24 Jackets #1: Price Index 2026 brief written (ops/marketing/seo/PRICE_INDEX_2026_BRIEF.md, live data Dec 23). Next: publish via blog engine; Dec 28 rank read.

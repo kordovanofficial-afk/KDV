@@ -11,3 +11,6 @@ Next 3 actions: (1) PDP-to-collection links + anchor audit, (2) read Dec 11 pric
 
 ## Dec 21 update (Jackets #1)
 Core-11 avg pos 5.92 (baseline 5.8). Next 3 actions: (1) Dec 28 rank read + 14-day check on brands-post refresh (Jan 3); (2) Price Index 2026 article (link magnet) as a blog brief; (3) BreadcrumbList on men's collection page (Store CRO, theme) when next theme push is justified.
+
+## Dec 24 (Jackets #1)
+Done: Price Index 2026 brief (plan Dec 18 item). Next 3: (1) Dec 28 rank read + brands-post 14-day check Jan 3; (2) publish Price Index via blog engine; (3) pitch pack Dec 15 still with team (downloads/Jackets_Link_Targets_Dec14.md).

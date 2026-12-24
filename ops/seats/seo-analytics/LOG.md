@@ -5,3 +5,5 @@
 - 2026-12-14 JACKETS #1: rank read flat (5.79). Link-target pack (5 confirmed targets + pitch) in downloads/Jackets_Link_Targets_Dec14.md for team. Next 3: (1) Dec 15 team sends pitches; (2) Dec 18 Price Index 2026 article (link magnet); (3) Dec 20 PageSpeed + schema pass.
 
 - 2026-12-21 JACKETS #1 run (Mon): GSC read Nov 21-Dec 18, core-11 avg pos 5.92 vs 5.8 baseline (flat; no query lost >1 vs Dec 15; 'best leather jackets in pakistan' 8.6 is the one to watch). Action: live schema check. Men's collection: CollectionPage + FAQPage present, title Rs 22,000-35,000, 1 H1, canonical OK; NO BreadcrumbList on the collection (minor; Store CRO theme item, not changed). Iconic PDP and Alison PDP: Product + BreadcrumbList valid, price 22,000 / 26,000 InStock, brand Kordovan, no aggregateRating (correct: no sourced reviews). Nothing broken. Next: Price Index 2026 article brief (link magnet) via BLOG ENGINE ideation, GBP post + real-review request are team items.
+
+- 2026-12-24: Jackets #1 run: Price Index brief done; no site changes.

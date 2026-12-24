@@ -67,7 +67,7 @@ Tracking: `ops/seats/seo-analytics/RANK_TRACKER.md` updated every Monday from `g
 - [x] Dec 12-15: link-target research (5 confirmed, honest), pitch drafted for team: downloads/Jackets_Link_Targets_Dec14.md
 - [ ] Dec 15: pitch to ProPakistani-style listicles for inclusion/update
 - [ ] Dec 16: GBP post + product list refresh; request real reviews (team) after next 5 deliveries
-- [ ] Dec 18: Price Index 2026 article + chart (link magnet)
+- [x] Dec 18: Price Index 2026 article + chart (link magnet) (brief done Dec 24; publish pending)
 - [x] Dec 21: schema validation pass on jacket collection/top PDPs (schema valid; see log). PageSpeed lab test still not run (no free API access from here)
 - [ ] Jan 8: 30-day review vs goals; adjust
 - [ ] Jan 15-Feb 8: second wave of outreach; refresh top-10 + price articles; Ramadan jackets angle
