@@ -401,3 +401,8 @@ Full table: DAILY_AD_REPORT_2026-12-23.md. No changes made. gloves_feel Rs 672/S
 ## Dec 24 13:25 PKT monitor (Sonnet, read-only)
 Last 3d, active ads only (Razor ads all paused): gloves_feel Rs 5,228, 7 purch (Rs 16,650), freq 1.19 | vault_pockettest Rs 1,651, 2 purch (Rs 7,150), freq 1.24 | coldmorning (retarget) Rs 1,725, 2 purch (Rs 4,650), freq 1.67 | clifford_static Rs 1,427, 1 purch (Rs 9,250) | gloves_gift Rs 1,979, 0 purch, CTR 2.39% (watch) | stopdigging Rs 752, 0 purch, freq 1.55 | belt Rs 46, 0.
 Today so far (13:25): gloves_feel 632, gift 185, vault 211, warm hats 296, retarget 176. Budgets unchanged (gloves_feel 1,866, gift 720, vault 500, warm 740). No kill rule hit (nothing above Rs 800/order with no sale); no changes. Vault +20% still waits for ~48h more clean data and Founder yes. Cap OK (Rs 10,000/day).
+
+## Dec 24 evening: Founder-requested cost-cap test, DRAFT built (NOT live)
+Source: lifetime best cold ad = Bastion Pre (Rs 506/purchase, 184 purch). Original is a Jan 2026 pre-order ad (scarcity + "prices go up" + "full-grain"), so NOT duplicated as-is. Founder chose option 1: same video, new copy.
+Draft (staged, unpublished): campaign 120256683901230428 "KDV | TEST | Bastion cost cap Rs550 (Dec 24)", CBO Rs 1,000/day, COST_CAP, bid Rs 550; ad set 120256683902450428 (9 cities, LLA 1%+3% value, 5 exclusions incl. COD Refusers); ad 120256683903570428 (video 1194419929487501, new copy: distressed bifold, ID window, Rs 2,500, free delivery over Rs 5,500; no scarcity, no full-grain, material per Shopify = Distressed Cow Leather).
+OPEN before go-live: (1) Founder must watch the video for burned-in "pre-book / first batch" text; (2) Founder yes to publish. Cap check: active ad-set budgets ~5,900 + 1,000 = ~6,900 < 10,000.
