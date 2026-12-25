@@ -145,3 +145,10 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Still open for team: Tahir open-orders file, Ahsan split-frame photo brief, store-sales reports (none since Dec 14), call KDV#23425 and #23337.
 - Next check-in Dec 23.
 - 2026-12-22 | Ahsan | downloads/Ahsan_NoPhoto_Products_2026-12-22.md | Photograph + measure 5 no-photo live products (City Backpack, A4 Folder, Voyager, Lanyard, Master's), send on WhatsApp (SEO row 22)
+
+## Dec 25 check-in (light run)
+- Plan: nothing new due today (Dec 25 jacket-CTR re-read: GSC page query returned no rows, retry Dec 26). Next plan item Dec 28 scorecard.
+- Bridge watch: status URL not found in repo files this run; last known (Dec 21) inbound handler still dead. Still open for Ahsan (`pm2 logs wa-bridge`/relink).
+- Blog: full-grain explainer built and rule-gated (ops/marketing/seo/blog_2026-12-25/), NOT yet live: the publish approval was closed before it ran. Waiting for the Founder's go.
+- Still open for team: Tahir store-sales reports and open-orders file; Ahsan no-photo products and split-frame photo brief; calls to KDV#23445/#23425/#23337; unpaid orders KDV#23448-#23453.
+- Next check-in Dec 27.
