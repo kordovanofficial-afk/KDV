@@ -413,3 +413,6 @@ See DAILY_AD_REPORT_2026-12-24.md. No changes. gloves_feel 706/order KEEP; glove
 
 ## Dec 25 13:25 PKT monitor
 Last window (Dec 22-25 Meta): gloves_feel Rs 6,180 / 8 purch (Rs 18,850); gloves_gift Rs 2,283 / 0; coldmorning Rs 1,981 / 3; clifford Rs 1,669 / 4 (Rs 32,000); vault_pockettest Rs 1,621 / 2; stopdigging Rs 793 / 2; Bastion cost-cap Rs 542 / 0 (CTR 3.13%, locked 48h, first read Dec 26 evening); belt Rs 44. No kill rule hit. No changes. Cap OK (~Rs 6,900/day budgets).
+
+## Dec 25 FOUNDER: Bastion cost-cap test approved to keep running
+Monitor every 24h (scheduled 19:41 PKT). Success = cost per purchase at or under Rs 550. Pause only on the rule: Rs 1,500 spent with no sale. No raises without Founder.

@@ -154,3 +154,6 @@ Outreach stays paused (bounce rate ~12% > 10%) until the Founder says resume. No
 
 ## Dec 25 ~18:10 PKT slot: SKIPPED
 Outreach stays paused (bounce rate ~12% > 10%) until the Founder says resume. No send.
+
+## Dec 25 FOUNDER: OUTREACH RESUMED
+Founder said to resume outreach to reach more people (overrides the ~12% bounce pause; bounces stay logged, new bounce = tell him). Next slot sends to International Pharma Labs after verifying an own-domain address.
