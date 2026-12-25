@@ -416,3 +416,6 @@ Last window (Dec 22-25 Meta): gloves_feel Rs 6,180 / 8 purch (Rs 18,850); gloves
 
 ## Dec 25 FOUNDER: Bastion cost-cap test approved to keep running
 Monitor every 24h (scheduled 19:41 PKT). Success = cost per purchase at or under Rs 550. Pause only on the rule: Rs 1,500 spent with no sale. No raises without Founder.
+
+## Dec 25 23:11 PKT daily ad report
+See DAILY_AD_REPORT_2026-12-25.md. No changes. Bastion cost-cap: Rs 1,211 spend, 1 purchase (Rs 2,750), 7 ATC, 6 checkouts, CTR 2.96%; cost per purchase Rs 1,211 vs target 550 (sample of 1), keep, daily check 19:41 PKT. gloves_feel 703/order KEEP; stopdigging 657 and coldmorning 639 efficient but freq >2.3.
