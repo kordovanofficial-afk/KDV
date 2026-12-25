@@ -410,3 +410,6 @@ Dec 24 evening: Founder said "Yes go ahead" -> published. Live read-back: campai
 
 ## Dec 24 23:11 PKT daily ad report
 See DAILY_AD_REPORT_2026-12-24.md. No changes. gloves_feel 706/order KEEP; gloves_gift 1,205/order, 1.18x net, WATCH/kill candidate; vault_pockettest 807/order scale-candidate (Founder yes). 35% of unattributed orders returned. Cap OK.
+
+## Dec 25 13:25 PKT monitor
+Last window (Dec 22-25 Meta): gloves_feel Rs 6,180 / 8 purch (Rs 18,850); gloves_gift Rs 2,283 / 0; coldmorning Rs 1,981 / 3; clifford Rs 1,669 / 4 (Rs 32,000); vault_pockettest Rs 1,621 / 2; stopdigging Rs 793 / 2; Bastion cost-cap Rs 542 / 0 (CTR 3.13%, locked 48h, first read Dec 26 evening); belt Rs 44. No kill rule hit. No changes. Cap OK (~Rs 6,900/day budgets).
