@@ -162,3 +162,6 @@ No inbound WhatsApp messages in the last 24h. Nothing applied, nothing sent.
 
 ## Dec 24 23:30 PKT nightly run
 No inbound WhatsApp messages in the last 24h. Nothing to apply or answer. Logged and stopped.
+
+## Dec 25 23:30 PKT nightly run
+Inbound: Ahsan STORE SALES 25-Dec: Flat Cap Newsboy Unisex Brown x1. Worker already replied "Done" (17:03Z), so NOT re-applied. FLAG: stock now -1 for that variant (Brown), a count is needed (Ahsan/Tahir). No other inbound. No queued messages due.
