@@ -165,3 +165,6 @@ No inbound WhatsApp messages in the last 24h. Nothing to apply or answer. Logged
 
 ## Dec 25 23:30 PKT nightly run
 Inbound: Ahsan STORE SALES 25-Dec: Flat Cap Newsboy Unisex Brown x1. Worker already replied "Done" (17:03Z), so NOT re-applied. FLAG: stock now -1 for that variant (Brown), a count is needed (Ahsan/Tahir). No other inbound. No queued messages due.
+
+## Dec 26 23:30 PKT nightly run
+No inbound or outbound WhatsApp messages in the last 24h (Kapso list empty). Nothing applied, no replies, no queued sends. Still open: Brown Flat Cap Newsboy shows -1 on the website, physical count needed; WhatsApp bridge relink (Ahsan) still pending.
