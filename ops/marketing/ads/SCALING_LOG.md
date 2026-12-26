@@ -419,3 +419,6 @@ Monitor every 24h (scheduled 19:41 PKT). Success = cost per purchase at or under
 
 ## Dec 25 23:11 PKT daily ad report
 See DAILY_AD_REPORT_2026-12-25.md. No changes. Bastion cost-cap: Rs 1,211 spend, 1 purchase (Rs 2,750), 7 ATC, 6 checkouts, CTR 2.96%; cost per purchase Rs 1,211 vs target 550 (sample of 1), keep, daily check 19:41 PKT. gloves_feel 703/order KEEP; stopdigging 657 and coldmorning 639 efficient but freq >2.3.
+
+## Dec 26 13:25 PKT monitor
+Dec 23-26 Meta: gloves_feel Rs 6,106 / 4 purch; gloves_gift Rs 2,553 / 0 (recommend replace, Founder call); coldmorning Rs 2,266 / 4 (freq 1.60); clifford Rs 1,663 / 4 (Rs 32,000); Bastion cost-cap Rs 1,647 / 1 (Rs 2,750), CTR 2.80%, cost per purchase Rs 1,647 vs 550 target, has a sale so pause rule not hit, daily 19:41 check; vault_pockettest Rs 1,479 / 1; stopdigging Rs 823 / 3 (Rs 9,058, CTR 3.9%); belt Rs 47. No kill rule hit, no changes, cap OK.
