@@ -425,3 +425,6 @@ Dec 23-26 Meta: gloves_feel Rs 6,106 / 4 purch; gloves_gift Rs 2,553 / 0 (recomm
 
 ## Dec 26 19:41 PKT Bastion cost-cap daily check
 Lifetime spend Rs 2,009, 1 purchase (Rs 2,750), 12 ATC, 9 checkouts, 153 link clicks, CTR 2.76%, CPM Rs 273, status ACTIVE. Cost per purchase Rs 2,009 vs Rs 550 target (sample of 1). Rule not triggered (has a sale; spend under ~Rs 3,000). No change, no raise, cap untouched. Next check Dec 27 19:41 PKT; decision point at ~Rs 3,000 spend (about Dec 28). Delivery-cost line drafted for the PDP (not deployed, Founder go pending).
+
+## Dec 26 23:11 PKT daily ad report
+Full table in DAILY_AD_REPORT_2026-12-26.md. Spend today ~Rs 4,311 (cap OK). No changes. gloves_feel 755/order KEEP; stopdigging 681 KEEP; coldmorning 519 KEEP; clifford 1,091 KEEP (freq 2.05); gloves_gift 1,234, net 1.05x KILL candidate (Founder yes to replace); Bastion Rs 1,085 per purchase (2 purchases, Rs 2,170), judge at ~Rs 3,000. Razor all paused.
