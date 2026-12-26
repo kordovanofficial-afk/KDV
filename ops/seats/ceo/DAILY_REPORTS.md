@@ -124,3 +124,10 @@ Shopify today: 9 orders, Rs 53,100 gross, returns Rs 46,550 (cancels/returns of 
 
 ## Dec 25 21:09 PKT wrap-up
 Shopify today: 6 orders, Rs 12,499 gross, 0 returns so far. Meta today: Rs 4,867 spend, 5 purchases (Rs 12,049). gloves_feel Rs 1,590 / 2; Bastion cost-cap Rs 1,089 / 0 (CTR 3.06%, locked, rule: pause at Rs 1,500 with no sale, read Dec 26 evening); gift Rs 683 / 0; coldmorning Rs 625 / 1; clifford Rs 391 / 1; vault_pockettest Rs 281 / 0; stopdigging Rs 196 / 1. Meta CPA ~Rs 973 per Meta purchase (about Rs 810 per Shopify order). No changes made. Cap OK. Blog: full-grain explainer built, awaiting a fresh go to publish. Outreach paused.
+
+## Dec 26 21:09 PKT wrap-up
+Shopify (to ~21:00): 4 orders, gross Rs 29,350, returns booked Rs 12,450 (clifford order Rs 21,000 shows -10,500; coldmorning -1,950). Meta spend Rs 4,311 (cap Rs 10,000 intact; daily budgets ~Rs 6,900). All 4 orders carry ad UTMs: Shopify CPA about Rs 1,078 vs ceiling 1,400-2,200.
+Ads today (spend): gloves_feel 1,553 (0 orders today), Bastion 849 (1 order Rs 2,500), gloves_gift 599 (0), coldmorning 502 (2), vault_pockettest 323 (0), clifford 265 (1), stopdigging 204 (0), belt 16 (0).
+Actions: none on ads (no kill/scale trigger). Store: Bastion Clarity read + delivery-cost line drafted (NOT deployed, awaiting Founder go). Outreach: 2 emails sent (International Pharma Labs, Arbisoft); inbox clean. Bastion daily check: keep, Rs 2,009 spent / 1 purchase.
+Needs Founder yes: deploy delivery-cost line; publish full-grain explainer (approval prompt kept closing); winter-jackets refresh; replace gloves_gift (1.18x net).
+Tomorrow: Bastion 19:41 check, Draft C to Adamjee check, Price Index blog after full-grain, jacket CTR re-read.
