@@ -157,3 +157,6 @@ Outreach stays paused (bounce rate ~12% > 10%) until the Founder says resume. No
 
 ## Dec 25 FOUNDER: OUTREACH RESUMED
 Founder said to resume outreach to reach more people (overrides the ~12% bounce pause; bounces stay logged, new bounce = tell him). Next slot sends to International Pharma Labs after verifying an own-domain address.
+
+- 2026-12-26 12:10 PKT (07:09Z slot, sent after approval retry ~10:20Z): Draft A SENT to International Pharma Labs sales@ipharmalabs.com (fact: ISO 9001 + cGMP certified vet/poultry manufacturer, est. 2005; own MX mail.ipharmalabs.com). Inbox clean (only Instagram mails + known Star Labs bounce). Bounces 2 of 18 sends (~11
+- 2026-12-26 ~15:20 PKT (07:09Z slot, sent after approval retry): Draft A SENT to International Pharma Labs sales@ipharmalabs.com (fact: ISO 9001 + cGMP certified vet/poultry manufacturer, est. 2005; own MX mail.ipharmalabs.com). Inbox clean (Instagram mails + known Star Labs bounce only). Bounces 2 of 18 sends (~11%), Founder resumed Dec 25. Draft C due Dec 31 if no reply. Next in order: Arbisoft contact@arbisoft.com. Draft C to Adamjee still to verify.
