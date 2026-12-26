@@ -112,3 +112,4 @@ Refresh rule added to BLOG_PLAYBOOK.md P10.
 - 2026-12-24 blog ideation: briefed topic #33 (full-grain vs top-grain vs genuine vs bonded). Publish next run. Number to watch: GSC clicks on "full grain leather jacket pakistan".
 - 2026-12-24 Jackets #1: Price Index 2026 brief written (ops/marketing/seo/PRICE_INDEX_2026_BRIEF.md, live data Dec 23). Next: publish via blog engine; Dec 28 rank read.
 - 2026-12-25 SEO row 25: slack day (Quaid Day). Catch-up: row 23 (Ahsan photos) still blocked; row 24 winter-jackets refresh awaiting Founder yes. Number to watch: jacket CTR read due today (Dec 11 test).
+- 2026-12-26 SEO row 26: winter-jackets refresh needs the Founder yes (old-article edit); no yes received, NOT applied. Draft ready: ops/seats/seo-analytics/before/2026-12-24/best-winter-jackets_REFRESH_DRAFT.md. Number to watch: blog CTR on best-winter-jackets (2.8% baseline).
