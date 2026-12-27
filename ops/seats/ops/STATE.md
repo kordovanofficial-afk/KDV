@@ -15,3 +15,9 @@ Dec 18 19:00 PKT bridge /status (Founder screenshot): WhatsApp connected, queue 
 ## 2026-12-27 COD HOLD RULE (Founder yes)
 COD orders of Rs 8,000+ are held (no dispatch) until the customer confirms on WhatsApp/call. No answer in 24h = cancel as "unconfirmed". Basis: Dec cancels, 9 orders Rs 146,850 = 56% of cancelled value. Data: downloads/cancelled_orders_dec_2026.csv.
 Also: tag returned parcels "RTO" not "Fraud"; stock count hats/Mocha Mate/Rigor Lite. Re-read Jan 15 (cancel rate on Rs 8,000+ orders).
+
+## 2026-12-27 Direct line to Tahir and Ahsan (Founder ask)
+- Channel: WhatsApp Business via Kapso, number +1 202-474-5597 (phone_number_id 1352393681300763). Both already have chat history with it (Tahir = contact "Bronco" +92 300 2042352; Ahsan +92 304 2528729).
+- Limit: free-form text only inside 24h of THEIR last message (Tahir last Dec 15, Ahsan last Dec 25: both closed). Outside the window only an approved template works.
+- Template submitted Dec 27: team_update_kordovan (UTILITY, 1 variable), id 30056450280616217, status PENDING Meta review. Once APPROVED, send_whatsapp_message with the template reaches either of them any time. Utility template sends carry a small Meta per-message fee; Founder to confirm he accepts it.
+- Every message sent to them is logged in ops/operations/TEAM_HANDOVER.md (not hidden from the Founder).
