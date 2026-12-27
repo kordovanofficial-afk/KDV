@@ -262,6 +262,10 @@
           assign mto = true
         endif
       -%}
+      {%- comment -%} Dec 26: delivery cost shown right under the buy buttons, so there is no surprise at checkout. Rates live in the shipping profile (online 250 / COD 500 under 5,500; online free / COD 250 from 5,500). Not shown on made-to-order pieces. {%- endcomment -%}
+      {%- unless mto -%}
+        <p class="kv-pdp__delivery-cost" style="margin:10px 0 0;font-size:13.5px;line-height:1.5;color:#5c534a;text-align:center"><b>Delivery:</b> Rs 250 when you pay online, Rs 500 cash on delivery. Free when you pay online on orders over PKR 5,500.</p>
+      {%- endunless -%}
       <div class="kv-pdp__trust3">
         <div><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 8 8 8 8s8-3 8-8V6z"/><path d="m9 12 2 2 4-4"/></svg><span>100% genuine<br>leather</span></div>
         <div><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>Free delivery<br>over PKR 5,500</span></div>
