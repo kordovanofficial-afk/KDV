@@ -152,3 +152,4 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Blog: full-grain explainer built and rule-gated (ops/marketing/seo/blog_2026-12-25/), NOT yet live: the publish approval was closed before it ran. Waiting for the Founder's go.
 - Still open for team: Tahir store-sales reports and open-orders file; Ahsan no-photo products and split-frame photo brief; calls to KDV#23445/#23425/#23337; unpaid orders KDV#23448-#23453.
 - Next check-in Dec 27.
+- 2026-12-27 | Claude | downloads/cancelled_orders_dec_2026.csv | 44 orders cancelled in Dec (Rs 264,227): 25 before dispatch, 19 shipped then lost. Analysis in chat; Founder decisions pending (COD hold rule for orders of Rs 8,000+, stock accuracy, real online payment).
