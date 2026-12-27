@@ -438,3 +438,21 @@ Full table in DAILY_AD_REPORT_2026-12-26.md. Spend today ~Rs 4,311 (cap OK). No 
 ## 2026-12-27 19:41 PKT Bastion daily check (14:41Z)
 - Lifetime spend Rs 3,008.64, 2 purchases, Rs 1,504 per purchase (target Rs 550); last 24h Rs 954.53 / 1 purchase. CTR 2.87%, CPM Rs 278, ATC 14, IC 10. Budget Rs 1,000/day, cost-cap campaign 120256683901230428.
 - RULE FIRED (cost per purchase above Rs 550 after ~Rs 3,000 spend): PAUSED ad 120256683903570428 (21:09 PKT). Read back is_draft=false, PAUSED. Budget not raised. Cap Rs 10,000 not exceeded. Founder to be told. Bastion PDP delivery-cost line is live since Dec 27: re-read the PDP funnel Jan 2 before any retest.
+
+## 2026-12-27 ~22:00 PKT BASTION v2 RELAUNCH (Founder: "figure out why it did not perform... change parameters, personas, targeting... push a campaign with the same ad")
+DIAGNOSIS of v1 (campaign 120256683901230428, Rs 3,009, 3 purchases by Meta late attribution = Rs 1,003; Shopify shows 2 orders = Rs 1,504):
+1. Wrong benchmark: Rs 550 came from the Jan 2026 Bastion Pre ad (scarcity + pre-order + "prices go up"). v1 copy dropped that urgency but kept the same video, and kept the Rs 550 target. Wallet ceiling ~Rs 1,400-2,200, so v1 was near break-even, not a disaster; it missed only the Rs 550 goal.
+2. Delivery went to cheap, low-intent placements: Reels (FB+IG) = 68% of spend (Rs 2,046), CPC Rs 12.8. Only 15 ATC / 11 IC / 3 purchases from 243 clicks (ATC 6%, IC->purchase ~27%).
+3. Audience: LLA 1%+3% of all-delivered buyers (broad, 18-65, all genders). 45+ = Rs 545 spend, 0 purchases; women ~1.5%; 25-44 men carried the purchases.
+4. Checkout surprise: delivery cost (Rs 250 online / Rs 500 COD) only appeared at checkout during v1; PDP line went live Dec 27 (after v1 ran).
+5. Video: 45.8s, p25 retention only ~10% of impressions, p50 5%. Video may be fatigued for followers (original ran Jan 2026). UNVERIFIED: burned-in "pre-book / first batch" text in video (Founder never confirmed).
+V2 CHANGES (same creative 1727126355607798, immutable; utm_content stays st_bastion_costcap550_v1 so Shopify cannot split warm vs cold, read in Meta by ad):
+- No cost cap (Highest volume), optimise Purchase, pixel 1865080707652548.
+- Campaign 120256714766240428 "KDV | TEST | Bastion v2 persona+placement (Dec 27)", ABO.
+- COLD ad set 120256714766540428 Rs 500/day: men 25+, age suggestion 25-44, Advantage+ Audience ON with LLA 1% Repeat Buyers + LLA 1% Lifetime Buyers as signals, placements FB feed/story/profile + IG feed/story/profile (NO Reels); ad 120256714767130428 st_bastion_v2_cold_v1.
+- WARM ad set 120256714766480428 Rs 500/day: IG engagers 365D + IG followers + FB followers, men 25-54, Advantage+ OFF (custom-audience-only), all placements; ad 120256714767180428 st_bastion_v2_warm_v1.
+- All 9 cities, no radius; exclusions: COD Refusers, Purchasers 180D, Lifetime Fulfilled, Kodo customers, All Delivered buyers seed.
+- Budget gotcha: this account's currency_offset is 100, so Rs 500 must be sent as 50000 (first send of 500 = Rs 5 -> "budget too low"). Read back: both ad sets Rs 500.00.
+- Cap: Rs 1,000/day new replaces Rs 1,000 paused Bastion v1; total stays ~Rs 6,900 < Rs 10,000.
+STATUS: published, IN_PROCESS (Meta review). LOCK: no edits 48h (to Dec 29 ~22:00 PKT).
+JUDGE (by AD, Meta-reported + Shopify): kill an ad at Rs 1,500 spend with 0 purchases; keep if cost per purchase <= Rs 1,400; compare warm vs cold, scale the winner +20% only after 2+ purchases and Founder rule. Daily check = existing 19:41 PKT trigger (update target from Rs 550 to Rs 1,400 ceiling is Founder's call, flagged).
