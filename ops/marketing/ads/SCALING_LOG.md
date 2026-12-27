@@ -428,3 +428,9 @@ Lifetime spend Rs 2,009, 1 purchase (Rs 2,750), 12 ATC, 9 checkouts, 153 link cl
 
 ## Dec 26 23:11 PKT daily ad report
 Full table in DAILY_AD_REPORT_2026-12-26.md. Spend today ~Rs 4,311 (cap OK). No changes. gloves_feel 755/order KEEP; stopdigging 681 KEEP; coldmorning 519 KEEP; clifford 1,091 KEEP (freq 2.05); gloves_gift 1,234, net 1.05x KILL candidate (Founder yes to replace); Bastion Rs 1,085 per purchase (2 purchases, Rs 2,170), judge at ~Rs 3,000. Razor all paused.
+
+## 2026-12-27 ~13:30 PKT ads monitor (08:21Z)
+- Last 3d per ad (Meta): coldmorning_v2 Rs 1,920 / 7 purch (Rs 274, BOF retarget, Meta-reported); stopdigging Rs 653 / 3; clifford_static Rs 1,291 / 4; gloves_feel Rs 5,370 / 4 (Rs 1,343, freq 1.12); Bastion costcap Rs 2,202 / 2 purch (Rs 1,101 vs target 550; ATC 14, IC 10); vault_pockettest Rs 1,223 / 0; gloves_gift Rs 2,191 / 1 (Rs 2,191). Shopify since Dec 24 by utm: coldmorning 7 orders, gloves_feel 4, clifford 4, Bastion 2, gloves_gift 1 (refunded), untagged 5.
+- ACTION: PAUSED ad st_gloves_gift_v1 (120256398364220428). Reason: Kill rule (CPA ~Rs 2,191, ~43% of its MTD orders returned, net ROAS ~1.05x) AND Founder "yes to everything" Dec 27 covering its replacement. It was the ONLY ad in its ad set (120256398363500428, Rs 720/day), so nothing else in the set was touched; the empty set will not spend. Read back: PAUSED, live (is_draft=false). Total daily budget now lower by the Rs 720 freed (no reallocation: ad set locks, no raise without Founder). Cap Rs 10,000 not exceeded.
+- Bastion: not at decision point (Rs 2,202 < ~Rs 3,000). Next check 19:41 PKT.
+- Waiting on Founder: new gloves angle to replace gloves_gift (needs creative direction); Razor next test.
