@@ -153,3 +153,11 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Still open for team: Tahir store-sales reports and open-orders file; Ahsan no-photo products and split-frame photo brief; calls to KDV#23445/#23425/#23337; unpaid orders KDV#23448-#23453.
 - Next check-in Dec 27.
 - 2026-12-27 | Claude | downloads/cancelled_orders_dec_2026.csv | 44 orders cancelled in Dec (Rs 264,227): 25 before dispatch, 19 shipped then lost. Analysis in chat; Founder decisions pending (COD hold rule for orders of Rs 8,000+, stock accuracy, real online payment).
+- 2026-12-27 | Mr. Tahir | downloads/Tahir_COD_Hold_Rule_2026-12-27.txt | COD hold for Rs 8,000+, RTO tagging, stock count (hats, Mocha Mate, Rigor Lite), resume store-sales reports
+
+## Dec 27 check-in
+- Plan: nothing new due; Dec 28 scorecard next. Delivery-cost line LIVE on PDPs (Founder yes); COD hold rule adopted (ops STATE). Bridge status URL still not in repo; last known inbound handler dead (Ahsan relink open).
+- Blog: full-grain explainer still NOT live: publish approval prompt keeps closing (3rd time). Retry when someone is present to approve.
+- Waiting on Founder: top-10 jackets order-box edit; winter-jackets refresh; wallet brands post refresh; Razor next test; gloves_gift replacement; GSC indexing for new blog URLs.
+- Still open for team: Tahir open-orders + store-sales; Ahsan no-photo products + split-frame photo brief; calls KDV#23445/#23425/#23337; unpaid KDV#23448-#23453.
+- Next check-in Dec 29.
