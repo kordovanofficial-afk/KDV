@@ -456,3 +456,6 @@ V2 CHANGES (same creative 1727126355607798, immutable; utm_content stays st_bast
 - Cap: Rs 1,000/day new replaces Rs 1,000 paused Bastion v1; total stays ~Rs 6,900 < Rs 10,000.
 STATUS: published, IN_PROCESS (Meta review). LOCK: no edits 48h (to Dec 29 ~22:00 PKT).
 JUDGE (by AD, Meta-reported + Shopify): kill an ad at Rs 1,500 spend with 0 purchases; keep if cost per purchase <= Rs 1,400; compare warm vs cold, scale the winner +20% only after 2+ purchases and Founder rule. Daily check = existing 19:41 PKT trigger (update target from Rs 550 to Rs 1,400 ceiling is Founder's call, flagged).
+
+## 2026-12-27 23:11 PKT daily ad report
+Full table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-27.md. Account spend today Rs 5,429 (< Rs 10,000). No Razor ad active, nothing paused/changed in this run. Best Shopify cost: coldmorning_v2 retarget ~Rs 713/order (freq 2.54); gloves_feel ~Rs 1,100 (2.4x); Bastion v1 revised to 3 Shopify orders ~Rs 1,040 (2.64x). Bastion v2 live, locked until Dec 29 22:00 PKT. No actions taken.
