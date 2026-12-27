@@ -114,3 +114,4 @@ Refresh rule added to BLOG_PLAYBOOK.md P10.
 - 2026-12-25 SEO row 25: slack day (Quaid Day). Catch-up: row 23 (Ahsan photos) still blocked; row 24 winter-jackets refresh awaiting Founder yes. Number to watch: jacket CTR read due today (Dec 11 test).
 - 2026-12-26 SEO row 26: winter-jackets refresh needs the Founder yes (old-article edit); no yes received, NOT applied. Draft ready: ops/seats/seo-analytics/before/2026-12-24/best-winter-jackets_REFRESH_DRAFT.md. Number to watch: blog CTR on best-winter-jackets (2.8% baseline).
 - 2026-12-27 SEO row 27: top-10 jackets article already has style links + MTO payment note; only a 'how to order' box was missing. Drafted, CQRO pass, awaiting Founder yes (not applied). Number to watch: article -> product clicks.
+- 2026-12-27 Blog PUBLISH: full-grain explainer live (article 600688460016). Next blog day = ideation. Number to watch: GSC 'full grain leather jacket pakistan'.
