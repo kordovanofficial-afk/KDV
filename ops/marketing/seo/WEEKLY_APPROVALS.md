@@ -23,3 +23,4 @@ Note: row 12 wallets was applied Dec 12 with 'RFID' removed from the meta (only 
 - 2026-12-15 FOUNDER YES (chat): publish the jacket SEO batch (Spy + Alison PDP titles + collection link line) on Wed Dec 16 (SEO row 16). Files: downloads/Founder_SEO_Jackets_YesNo_Dec15.md; before-values ops/seats/seo-analytics/before/2026-12-13/jacket_pdp_seo.json. Covers this one deploy only.
 
 - 2026-12-24 (SEO row 24): refresh of best-winter-jackets-in-pakistan prepared (new intro, live price table, warranty wording fix). Draft: ops/seats/seo-analytics/before/2026-12-24/best-winter-jackets_REFRESH_DRAFT.md. L2: needs Founder yes before applying.
+- 2026-12-27 Top-10 jackets article order-box draft prepared: ops/seats/seo-analytics/before/2026-12-27/top10_jackets_ORDER_BOX_DRAFT.md. L2 old-article edit: needs Founder yes.
