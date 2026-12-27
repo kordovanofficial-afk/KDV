@@ -131,3 +131,9 @@ Ads today (spend): gloves_feel 1,553 (0 orders today), Bastion 849 (1 order Rs 2
 Actions: none on ads (no kill/scale trigger). Store: Bastion Clarity read + delivery-cost line drafted (NOT deployed, awaiting Founder go). Outreach: 2 emails sent (International Pharma Labs, Arbisoft); inbox clean. Bastion daily check: keep, Rs 2,009 spent / 1 purchase.
 Needs Founder yes: deploy delivery-cost line; publish full-grain explainer (approval prompt kept closing); winter-jackets refresh; replace gloves_gift (1.18x net).
 Tomorrow: Bastion 19:41 check, Draft C to Adamjee check, Price Index blog after full-grain, jacket CTR re-read.
+
+## 2026-12-27 21:09 wrap-up
+- Orders so far 3 (Rs 8,900); Meta spend Rs 4,820 (2 purchases, Rs 6,200 reported).
+- Actions: delivery-cost line LIVE on PDPs; COD hold rule (Rs 8,000+) adopted; full-grain article published; top-10 jackets order box applied; gloves_gift ad paused (kill rule); Bastion ad paused (Rs 1,504 per purchase vs Rs 550 target after Rs 3,008); outreach sent to Experts Cloud; no-cost messaging rule recorded.
+- Needs Founder: replacement gloves angle direction; Razor next test; winter-jackets and wallet-brands refreshes still to apply (yes already given).
+- Tomorrow: Dec 28 scorecard; apply winter-jackets refresh; next outreach (Vet Line); re-read Bastion PDP funnel Jan 2.

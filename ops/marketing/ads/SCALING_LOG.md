@@ -434,3 +434,7 @@ Full table in DAILY_AD_REPORT_2026-12-26.md. Spend today ~Rs 4,311 (cap OK). No 
 - ACTION: PAUSED ad st_gloves_gift_v1 (120256398364220428). Reason: Kill rule (CPA ~Rs 2,191, ~43% of its MTD orders returned, net ROAS ~1.05x) AND Founder "yes to everything" Dec 27 covering its replacement. It was the ONLY ad in its ad set (120256398363500428, Rs 720/day), so nothing else in the set was touched; the empty set will not spend. Read back: PAUSED, live (is_draft=false). Total daily budget now lower by the Rs 720 freed (no reallocation: ad set locks, no raise without Founder). Cap Rs 10,000 not exceeded.
 - Bastion: not at decision point (Rs 2,202 < ~Rs 3,000). Next check 19:41 PKT.
 - Waiting on Founder: new gloves angle to replace gloves_gift (needs creative direction); Razor next test.
+
+## 2026-12-27 19:41 PKT Bastion daily check (14:41Z)
+- Lifetime spend Rs 3,008.64, 2 purchases, Rs 1,504 per purchase (target Rs 550); last 24h Rs 954.53 / 1 purchase. CTR 2.87%, CPM Rs 278, ATC 14, IC 10. Budget Rs 1,000/day, cost-cap campaign 120256683901230428.
+- RULE FIRED (cost per purchase above Rs 550 after ~Rs 3,000 spend): PAUSED ad 120256683903570428 (21:09 PKT). Read back is_draft=false, PAUSED. Budget not raised. Cap Rs 10,000 not exceeded. Founder to be told. Bastion PDP delivery-cost line is live since Dec 27: re-read the PDP funnel Jan 2 before any retest.
