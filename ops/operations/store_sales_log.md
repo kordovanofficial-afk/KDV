@@ -171,3 +171,7 @@ No inbound or outbound WhatsApp messages in the last 24h (Kapso list empty). Not
 
 ## Dec 27 23:30 PKT nightly run
 No inbound or outbound WhatsApp messages in the last 24h (Kapso list empty). Nothing applied, no replies, no queued sends. Still open: Brown Flat Cap Newsboy -1 (physical count needed); WhatsApp bridge relink (Ahsan).
+
+## Nightly WA run Dec 28 23:35 PKT
+Kapso inbox (phone_number_id 1352393681300763): newest message is Dec 25 (Worker "Done" reply to Ahsan); no inbound or outbound on Dec 26-28. Nothing to apply, nothing to reply, no queued WhatsApp sends released (no one messaged in the last 24h).
+Note: Tahir's brown-gloves count (S3 M7 L6 XL4 2XL4) reached the Founder directly (his own chat, not this number) and was applied by hand at ~21:00 PKT, read back OK. Team is not messaging the business number, bridge still looks unlinked.
