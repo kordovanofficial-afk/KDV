@@ -469,3 +469,10 @@ Needs Founder: nothing new (gloves_gift replacement and Razor next test still wa
 
 ## 2026-12-28 ~14:15 PKT st_gloves_feel_v1 PAUSED (stock rule: its landing page is sold out)
 Request relayed by the Founder from another chat: point the main gloves ad at the black gloves until brown restocks. Checked first: brown gloves stock 0 in every size (S-2XL); black 34 pairs (S 9, M 4, L 12, XL 9, 2XL 0). The ad's image (creative 1550951733747182, "Cold hands know.") shows black gloves labelled "SYNTHETIC" next to tan "SHEEP LEATHER"; sending it to the black page would contradict its own picture and wording. Creatives are immutable, so a re-point needs a NEW ad with a black-hero image. NOT done; instead the ad was PAUSED (stock rule; read back is_draft=false PAUSED, id 120256397791580428). Before: ACTIVE, ad set 120256397789580428 Rs 1,866/day, 7d Rs 12,246 / 12 purchases; ad set budget left as is (no ad delivering). Revert: set the ad ACTIVE once brown is restocked. Next: new black-gloves creative (Alex lens + CQRO), new ad in the same ad set, then the old stays paused.
+
+## Dec 28 ~15:00 PKT: st_gloves_black_v1 launched (replaces paused st_gloves_feel_v1)
+- Founder approved ("build it"). Brown gloves sold out (0), black 34 pairs (S9 M4 L12 XL9 2XL0).
+- New ad `st_gloves_black_v1` id 120256721329030428, creative 1539795164677212, image hash efddb61e45d8d82dbf732cae65f1686d, in SAME ad set 120256397789580428 (Rs 1,866/day, unchanged). Read back: status ACTIVE, effective IN_PROCESS (in Meta review). Old ad 120256397791580428 stays PAUSED.
+- Creative: real catalogue photo of black sheep-leather gloves, "Cold hands know.", no "synthetic" label, no price/offer. Link: /products/durable-mens-leather-gloves-black-kordovan, utm_content=st_gloves_black_v1. Files: ops/marketing/ads/gloves_black_2026-12-28/.
+- Checks: Alex lens + CQRO rules inline (no policy words, no Karachi, no stock/review claims, COD line kept). No budget change; total daily Meta spend unchanged (~Rs 5.9k, under Rs 10,000 cap).
+- Rules: lock 48h from launch; kill at spend >= Rs 2,500 with 0 orders; PAUSE if black M/L/XL stock <= 3. Revert = pause new ad. Read by ad on Dec 30.
