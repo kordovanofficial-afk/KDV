@@ -490,3 +490,6 @@ Next self-run steps: Dec 29 read Bastion v2; Dec 30 read black gloves + hats col
 Founder relayed Tahir's WhatsApp count (7:00 PM): brown men's gloves S3 / M7 / L6 / XL4 / 2XL4 = 24 (was 0 everywhere). Set in Shopify (location Malir Cantt) via inventorySetQuantities, read back OK (S3 M7 L6 XL4 2XL4). Inventory policy stays DENY.
 Ad st_gloves_feel_v1 (120256397791580428, brown, best cost ~Rs 617/purch) set ACTIVE again in ad set 120256397789580428 (Rs 1,866/day unchanged) beside the black ad. Rule: PAUSE brown ad when total brown stock <=3.
 Bastion cost-cap check: ad 120256683903570428 already PAUSED (Rs 3,123 spent, 3 purchases, Rs 1,041 each, above Rs 550 target); no action, stays paused.
+
+## Dec 28 23:15 PKT: daily ad report
+Full table in DAILY_AD_REPORT_2026-12-28.md. Account spend today Rs 4,666 (cap 10,000, ok). No kills, no raises, no budget changes. Brown ad back ON (see 21:00 entry). Bastion costcap stays paused. Hats cold test just started (Rs 2).
