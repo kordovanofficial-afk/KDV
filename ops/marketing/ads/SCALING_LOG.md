@@ -476,3 +476,12 @@ Request relayed by the Founder from another chat: point the main gloves ad at th
 - Creative: real catalogue photo of black sheep-leather gloves, "Cold hands know.", no "synthetic" label, no price/offer. Link: /products/durable-mens-leather-gloves-black-kordovan, utm_content=st_gloves_black_v1. Files: ops/marketing/ads/gloves_black_2026-12-28/.
 - Checks: Alex lens + CQRO rules inline (no policy words, no Karachi, no stock/review claims, COD line kept). No budget change; total daily Meta spend unchanged (~Rs 5.9k, under Rs 10,000 cap).
 - Rules: lock 48h from launch; kill at spend >= Rs 2,500 with 0 orders; PAUSE if black M/L/XL stock <= 3. Revert = pause new ad. Read by ad on Dec 30.
+
+## Dec 28 ~20:30 PKT: self-run growth plan, step 1 (Hats cold test)
+Founder: "do everything ourselves, no reliance on customers/staff; test personas cold/warm."
+Evidence: hats warm = best Shopify cost (Clifford 19 purch/Rs 12.6k = Rs 663, avg order ~Rs 7.2k; status static 13 purch/Rs 11.9k). Prior cold LLA comparison ad was Rs 1,445/purchase, so cold must be proven separately.
+Launched: ad set 120256724283760428 "KDV | TOF Test | Hats cold LLA men 25-44 (Dec 28)" in prospecting campaign 120256055924930428, Rs 800/day, Advantage+ Audience ON (suggested men 25-44), seeds = LLA 1% delivered buyers value + LLA 1% purchasers + LLA 1% bag/hat viewers; excludes COD Refusers, all visitors 180D, purchasers 180D, buyers seed; 9 cities; FB feed+story, IG feed+story (no Reels).
+Ad 120256724283860428 tof_hats_clifford_status_cold_v1 reuses existing creative 1195053353050871 (unchanged, price Rs 10,500, Pakistan-wide COD wording as already live). Note: creative UTM says warm_; identify cold by ad set name.
+Stock: Clifford rustic brown 6, faded black 14. Rule: PAUSE if the hat in the ad hits stock <=3. Kill: spend >= Rs 2,000 with 0 purchases. Keep if Shopify cost <= Rs 1,500 at 14 days (ceiling set by AOV ~7k). Lock 48h (to Dec 30 ~20:30). Total Meta daily spend est. Rs 6-7k, cap Rs 10,000.
+Not done / reasons: no new interest IDs (no real IDs available, A+A lookalike signals used instead); gloves scale limited by black stock (33, M ~4); Vault only 9 left so no scaling.
+Next self-run steps: Dec 29 read Bastion v2; Dec 30 read black gloves + hats cold; build Western-hat (35 in stock, Rs 4,800) creative for next cold persona test once hats cold reads.
