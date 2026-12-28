@@ -459,3 +459,10 @@ JUDGE (by AD, Meta-reported + Shopify): kill an ad at Rs 1,500 spend with 0 purc
 
 ## 2026-12-27 23:11 PKT daily ad report
 Full table: ops/marketing/ads/DAILY_AD_REPORT_2026-12-27.md. Account spend today Rs 5,429 (< Rs 10,000). No Razor ad active, nothing paused/changed in this run. Best Shopify cost: coldmorning_v2 retarget ~Rs 713/order (freq 2.54); gloves_feel ~Rs 1,100 (2.4x); Bastion v1 revised to 3 Shopify orders ~Rs 1,040 (2.64x). Bastion v2 live, locked until Dec 29 22:00 PKT. No actions taken.
+
+## 2026-12-28 13:21 PKT ads monitor (08:21Z) - NO CHANGES (Tier 2 checked, no kill rule hit)
+7d (Dec 22-28) Meta spend / purchases: gloves_feel 12,246 / 12 (freq 1.23); coldmorning retarget 4,079 / 7 (freq 1.98); gloves_gift (paused) 3,884 / 1; Bastion v1 (paused) 3,123 / 3; vault_pockettest 3,086 / 3; clifford status 3,056 / 5; vault stopdigging 1,559 / 4; belt standards 104 / 0.
+Bastion v2 (live Dec 27 ~22:00 PKT, locked to Dec 29 22:00): warm Rs 416, cold Rs 175, 0 purchases, 0 ATC so far (below the Rs 1,500 read gate). No action.
+Shopify today (to 13:03 PKT): 2 orders (KDV#23482 gloves_feel, #23483 untagged) vs 25/day target; yesterday 6 live. Blocker unchanged: cold CPA ~Rs 1,000-1,100 and ~6k/day spend ceiling (simulation re-run skipped: credits).
+Budgets read back (delivering ad sets): v2 cold 500 + v2 warm 500 + vault 500 + gloves_feel 1,866 + hats 740 + gloves lane 900 = 5,006 plus CBO retargets; actual spend yesterday Rs 5,770, cap Rs 10,000 not at risk. Dead-weight: gloves_gift set Rs 720/day has no active ad (spends 0); Razor sets (2,000/day of budget) have only paused ads.
+Needs Founder: nothing new (gloves_gift replacement and Razor next test still waiting).
