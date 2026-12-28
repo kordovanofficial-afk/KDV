@@ -485,3 +485,8 @@ Ad 120256724283860428 tof_hats_clifford_status_cold_v1 reuses existing creative 
 Stock: Clifford rustic brown 6, faded black 14. Rule: PAUSE if the hat in the ad hits stock <=3. Kill: spend >= Rs 2,000 with 0 purchases. Keep if Shopify cost <= Rs 1,500 at 14 days (ceiling set by AOV ~7k). Lock 48h (to Dec 30 ~20:30). Total Meta daily spend est. Rs 6-7k, cap Rs 10,000.
 Not done / reasons: no new interest IDs (no real IDs available, A+A lookalike signals used instead); gloves scale limited by black stock (33, M ~4); Vault only 9 left so no scaling.
 Next self-run steps: Dec 29 read Bastion v2; Dec 30 read black gloves + hats cold; build Western-hat (35 in stock, Rs 4,800) creative for next cold persona test once hats cold reads.
+
+## Dec 28 ~21:00 PKT: brown gloves restocked in Shopify, brown ad back ON
+Founder relayed Tahir's WhatsApp count (7:00 PM): brown men's gloves S3 / M7 / L6 / XL4 / 2XL4 = 24 (was 0 everywhere). Set in Shopify (location Malir Cantt) via inventorySetQuantities, read back OK (S3 M7 L6 XL4 2XL4). Inventory policy stays DENY.
+Ad st_gloves_feel_v1 (120256397791580428, brown, best cost ~Rs 617/purch) set ACTIVE again in ad set 120256397789580428 (Rs 1,866/day unchanged) beside the black ad. Rule: PAUSE brown ad when total brown stock <=3.
+Bastion cost-cap check: ad 120256683903570428 already PAUSED (Rs 3,123 spent, 3 purchases, Rs 1,041 each, above Rs 550 target); no action, stays paused.
