@@ -137,3 +137,10 @@ Tomorrow: Bastion 19:41 check, Draft C to Adamjee check, Price Index blog after 
 - Actions: delivery-cost line LIVE on PDPs; COD hold rule (Rs 8,000+) adopted; full-grain article published; top-10 jackets order box applied; gloves_gift ad paused (kill rule); Bastion ad paused (Rs 1,504 per purchase vs Rs 550 target after Rs 3,008); outreach sent to Experts Cloud; no-cost messaging rule recorded.
 - Needs Founder: replacement gloves angle direction; Razor next test; winter-jackets and wallet-brands refreshes still to apply (yes already given).
 - Tomorrow: Dec 28 scorecard; apply winter-jackets refresh; next outreach (Vet Line); re-read Bastion PDP funnel Jan 2.
+
+## Mon Dec 28 wrap-up (21:10 PKT)
+Orders so far today ~7 (Rs 28.2k, Shopify, non-cancelled; date filter partly mis-parsed, treat as approx). Meta spend today ~Rs 3.7k at read time (cap 10,000). Shopify-real CPA ~Rs 530 so far, inside ceiling (small sample).
+Top ads today: st_gloves_feel_v1 (brown) Rs 1,078 / 1 purchase; Clifford status static Rs 404 / 1. No purchase yet: coldmorning retarget (Rs 548, 2 ATC), Bastion v2 warm Rs 458, Vault pockettest Rs 395, Bastion v2 cold Rs 362, black gloves Rs 264 (1 ATC). Not yet read: hats cold test (launched this evening).
+Actions: (1) hats cold LLA test launched Rs 800/day (sells Clifford, best-cost product); (2) brown gloves restocked in Shopify 0 to 24 per Tahir's count and brown ad switched back on; (3) Bastion cost-cap ad stays paused (Rs 1,041/purchase vs 550 target). No budgets raised; Bastion v2, black gloves and hats cold are inside their locks.
+Why: more tests on the product that sells cheapest, and the top gloves ad is selling again instead of sitting idle.
+Needs Founder yes: nothing today. Tomorrow: read Bastion v2 after 22:00 PKT lock, outreach follow-ups, Price Index blog Dec 30, daily ad report.
