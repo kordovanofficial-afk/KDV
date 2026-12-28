@@ -161,3 +161,4 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Waiting on Founder: top-10 jackets order-box edit; winter-jackets refresh; wallet brands post refresh; Razor next test; gloves_gift replacement; GSC indexing for new blog URLs.
 - Still open for team: Tahir open-orders + store-sales; Ahsan no-photo products + split-frame photo brief; calls KDV#23445/#23425/#23337; unpaid KDV#23448-#23453.
 - Next check-in Dec 29.
+- 2026-12-28 | Mr. Tahir/Ahsan (team) | downloads/Jackets_GBP_Post_and_Review_Ask_Dec28.md | Post the Google Business Profile jackets post, refresh the product list, and send the honest review request (no incentive) to real customers after delivery; also still open: send the Dec 14 link pitch (downloads/Jackets_Link_Targets_Dec14.md) | open
