@@ -144,3 +144,9 @@ Top ads today: st_gloves_feel_v1 (brown) Rs 1,078 / 1 purchase; Clifford status 
 Actions: (1) hats cold LLA test launched Rs 800/day (sells Clifford, best-cost product); (2) brown gloves restocked in Shopify 0 to 24 per Tahir's count and brown ad switched back on; (3) Bastion cost-cap ad stays paused (Rs 1,041/purchase vs 550 target). No budgets raised; Bastion v2, black gloves and hats cold are inside their locks.
 Why: more tests on the product that sells cheapest, and the top gloves ad is selling again instead of sitting idle.
 Needs Founder yes: nothing today. Tomorrow: read Bastion v2 after 22:00 PKT lock, outreach follow-ups, Price Index blog Dec 30, daily ad report.
+
+## Tue Dec 29 wrap-up (21:10 PKT)
+Numbers: 10 Shopify orders (PKT day), Rs 27,900, none cancelled so far; Meta spend Rs 4,560 (cap Rs 10,000), 4 Meta purchases; all-source cost per Shopify order about Rs 456 (inside the Rs 930 gloves ceiling; real ROAS about 6x on spend, organic included).
+Ads: brown gloves Rs 1,671 / 2 purchases / 9 add-to-carts (top); coldmorning retarget Rs 535 / 2 purchases; hats cold Rs 526, 0 purchases (under Rs 2,000 kill line, locked to Dec 30); Vault pocket test Rs 476, 0; Bastion v2 warm Rs 365 / cold Rs 322, 0 purchases (locked until ~22:00 PKT, read then); black gloves Rs 122 (locked Dec 30).
+Actions: none on ads (no kills, no raises: locks and totals respected). Published blog "Leather Goods Price Index Pakistan (Dec 2026)" (article 600756125936); sent Draft A to GMP Pharmaceuticals, AAK Scientific and Agriprom Pakistan (bounces 2 of 25, 8%). Bastion cost-cap ad stays paused.
+Open: Bastion v2 read tonight; black gloves size M at 2 pairs (tell Mr. Tahir); jacket size-guide link check and team check-in still to run; Founder: forward the COD-hold file, relink WhatsApp bridge, indexing request for the new blog URL.
