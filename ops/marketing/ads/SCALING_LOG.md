@@ -497,3 +497,6 @@ Full table in DAILY_AD_REPORT_2026-12-28.md. Account spend today Rs 4,666 (cap 1
 ## Dec 29 ~13:20 PKT: ads monitor (read only, no changes)
 Spend today so far ~Rs 2,437 (cap Rs 10,000); 2 Meta purchases (brown gloves, coldmorning retarget). Shopify: 2 orders since midnight (#23492, #23493, Rs 2,450 each); Dec 28 had 8 orders, 2 cancelled before dispatch. All ad frequencies ~1.0-1.1 (healthy). CTR: stopdigging 3.4%, bastion warm 2.6%, coldmorning 2.3%, gloves feel 2.1%, hats cold 1.4% (Rs 267 spent, no purchase yet, under Rs 2,000 kill line).
 Stock: black gloves 31 total (M 2, 2XL 0; rule pauses on total <=3, not hit; M variant near sold out, tell Tahir); brown gloves 31 total (S 2). Locks: Bastion v2 until ~22:00 PKT tonight; black gloves and hats cold until Dec 30. No kills, no budget moves, no new ads.
+
+## Dec 29 ~19:45 PKT: Bastion cost-cap daily check
+Ad 120256683903570428 (st_bastion_costcap550_v1) stays PAUSED (already stopped by the rule): lifetime spend Rs 3,123, 3 purchases, Rs 1,041 each vs Rs 550 target. No spend in the last 24h. No changes; no budget raise. Bastion demand is now covered by Bastion v2 warm/cold (read tonight after ~22:00 PKT).
