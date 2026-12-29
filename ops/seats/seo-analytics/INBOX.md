@@ -18,3 +18,4 @@ Sourced. Covers cracking/flaking of the leather and defects in zippers, buttons,
 - 2026-12-21 (Content): link REQUESTS (need Founder yes, P7): add a link to /blogs/jackets/womens-leather-jackets-in-pakistan-styles-fit-prices from biker-vs-bomber-vs-cafe-racer (women's section) and leather-jacket-price-in-pakistan.
 
 - 2026-12-23 (Content): link requests for the new imported-vs-local article (editing old articles needs Founder yes): add one internal link to /blogs/jackets/imported-vs-local-leather-jackets-in-pakistan-what-you-pay-for from (1) leather-jacket-price-in-pakistan, (2) how-to-tell-an-original-leather-jacket-from-a-fake-in-pakistan.
+- 2026-12-29 (content seat): internal-link requests for the new Price Index article (needs Founder yes to edit old pages): add a link to /blogs/news/leather-goods-price-index-pakistan-2026 from /blogs/wallets/leather-wallet-price-in-pakistan and /blogs/jackets/leather-jacket-price-in-pakistan.
