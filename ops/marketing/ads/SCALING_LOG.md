@@ -500,3 +500,6 @@ Stock: black gloves 31 total (M 2, 2XL 0; rule pauses on total <=3, not hit; M v
 
 ## Dec 29 ~19:45 PKT: Bastion cost-cap daily check
 Ad 120256683903570428 (st_bastion_costcap550_v1) stays PAUSED (already stopped by the rule): lifetime spend Rs 3,123, 3 purchases, Rs 1,041 each vs Rs 550 target. No spend in the last 24h. No changes; no budget raise. Bastion demand is now covered by Bastion v2 warm/cold (read tonight after ~22:00 PKT).
+
+## Dec 29 23:11 PKT: daily ad report (read only, no changes)
+Full table in DAILY_AD_REPORT_2026-12-29.md. Top: gloves feel (Rs 32.2k MTD, 52 Meta purchases, 21 Shopify orders in last 11 days). Fatigue flags: coldmorning retarget freq 2.7, Clifford warm 2.1. Bastion v2 warm Rs 1,108 / cold Rs 871 with 0 purchases, under Rs 1,500 kill line. Hats Rs 665, black gloves Rs 468, locked to Dec 30. Cap not breached.
