@@ -1,0 +1,18 @@
+SILENT VIDEO: add a trending audio inside Instagram (pick one with a clear beat; the cuts are 0.3s so any upbeat or cinematic track works). If the audio is not original, use Instagram's own library so it is licensed for business accounts.
+
+CAPTION OPTION 1
+Here's to a sharper, bolder 2027.
+Handcrafted in Pakistan. Genuine leather, built to last.
+Happy New Year from KORDOVAN.
+
+CAPTION OPTION 2
+New year. Same craft.
+Wishing you a 2027 worth dressing up for.
+
+HASHTAGS
+#KORDOVAN #HappyNewYear2027 #LeatherPakistan #HandcraftedInPakistan #LeatherLifestyle #MadeInPakistan
+
+NOTES
+- Nothing here makes an offer, price or discount claim.
+- Photos are real catalogue products: Shadow Rider jacket, Mocha Mate wallet, brown gloves, Desert Voyager jacket, Razor wallet, cowboy hat, Saffire belt, textured backpack, Nightfall jacket.
+- Build script: tools/reel/newyear_box.py (needs the product photos downloaded as p1..p9.img).
