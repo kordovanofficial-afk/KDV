@@ -506,3 +506,6 @@ Full table in DAILY_AD_REPORT_2026-12-29.md. Top: gloves feel (Rs 32.2k MTD, 52 
 
 ## Dec 30 ~13:25 PKT: ads monitor (read only, no changes)
 Today so far Rs ~2,030 spend, 0 purchases yet. Bastion v2 warm lifetime Rs 1,322 / 1 purchase (Rs 1,322 per purchase, inside the Rs 1,400 keep rule); Bastion v2 cold Rs 1,173 / 0 (kill line Rs 1,500, not hit); hats cold Rs 976 / 0 (kill line Rs 2,000; locked to ~20:30 PKT); black gloves Rs 491 / 0 (locked). Stock: brown gloves 17 total (was 31 on Dec 29, 14 pairs sold in a day: about 3 days left at this pace, ask Mr. Tahir for a restock count), black gloves 29; hats Clifford Rustic Brown 6, Faded Black 14, Crushable 35 (pause rule at 3 not hit). No kills, no budget moves.
+
+## Dec 30 ~19:45 PKT: Bastion cost-cap daily check
+Ad 120256683903570428 still PAUSED, unchanged: lifetime Rs 3,123, 3 purchases, Rs 1,041 each vs Rs 550 target; no spend in last 24h. No changes, no budget touched. Bastion v2 warm/cold carry the Bastion test.
