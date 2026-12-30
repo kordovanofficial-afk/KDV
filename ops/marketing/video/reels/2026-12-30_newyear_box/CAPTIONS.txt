@@ -16,3 +16,7 @@ NOTES
 - Nothing here makes an offer, price or discount claim.
 - Photos are real catalogue products: Shadow Rider jacket, Mocha Mate wallet, brown gloves, Desert Voyager jacket, Razor wallet, cowboy hat, Saffire belt, textured backpack, Nightfall jacket.
 - Build script: tools/reel/newyear_box.py (needs the product photos downloaded as p1..p9.img).
+
+--- MACRO VERSION (kordovan_newyear_macro_*.mp4) ---
+Shots are real close-ups from our product pages: embossed logo and stitching (Mocha Mate), knit cuff (Desert Voyager), diamond quilting (Nightfall), logo tab (Razor), zip and snaps (Shadow Rider). Silent: add a slow, cinematic or deep-beat trending audio in Instagram.
+Caption: Quiet craft. Loud confidence. Here's to 2027. | KORDOVAN, handcrafted in Pakistan.
