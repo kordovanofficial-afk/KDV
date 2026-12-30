@@ -35,3 +35,4 @@ Ideation task adds each new article's link angle here. Monday scorecard counts n
 - 2026-12-22 queue: "7 questions to ask any seller who says imported" checklist (from the Imported vs Local jackets article, publishing Dec 24). Pitch to jackets link targets after publish; Founder/team sends, never the task.
 
 - 2026-12-28 queue: "Leather Goods Price Index Pakistan (Dec 2026)" (briefed Dec 28, publishes Dec 30): dated per-category price bands from a real catalogue, refreshed quarterly. Link-earning = quotable "Rs X to Y" bands for journalists, shopping/gifting bloggers and finance/lifestyle roundups. Pitch after publish; Founder approval required, nothing is sent by the blog task.
+- 2026-12-30 queued angle (smart wallet vs normal wallet article): pitch the thickness/carry comparison table with real local prices to "best wallets in Pakistan" roundups and personal-finance/lifestyle bloggers. Outreach by Founder approval only.

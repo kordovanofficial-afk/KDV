@@ -17,7 +17,7 @@ Order = priority. Status: [ ] open, [x] published.
 11 [~ briefed Dec 22] Imported vs local leather jackets: what you actually pay for (imported jackets in pakistan 359 @5.9)
 ## B. Wallets (17,218 impr; wallet for men: 6,016 impr, 26 clicks = the biggest CTR gap)
 12 [x] Leather wallet price in Pakistan (Dec 2)
-13 [ ] Smart wallet vs normal wallet: which should you buy (smart wallet for men 1,264 @8.9)
+13 [~ briefed Dec 30] Smart wallet vs normal wallet: which should you buy (smart wallet for men 1,264 @8.9)
 14 [ ] Best wallet brands in Pakistan (wallet brands in pakistan 156 @9.8, men wallet brands 122 @17.3)
 15 [ ] Bifold vs trifold vs slim vs card holder: choosing by how you carry
 16 [ ] How many card slots do you need (queued Dec 16)
