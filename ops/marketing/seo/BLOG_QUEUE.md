@@ -11,7 +11,7 @@ FACTS TO RE-CHECK LIVE (P1): prices, stock, custom.material (KODO = Crazy Horse;
 INTERNAL LINKS: /collections/smart-wallets, /collections/mens-leather-wallets, /products/the-razor-rfid-smart-leather-wallet-kordovan, /products/rfid-protected-kodo-smart-wallet, /blogs/wallets/bifold-slim-card-holder-or-money-clip-how-to-choose-a-mens-wallet, /blogs/wallets/leather-wallet-price-in-pakistan, /blogs/wallets/original-vs-fake-leather-wallet-in-pakistan-7-checks.
 IMAGES: Shopify CDN: KODO https://cdn.shopify.com/s/files/1/0267/9164/1277/files/RFIDProtectedKODOSmartWalletBlack1.png?v=1784533454 ; Razor https://cdn.shopify.com/s/files/1/0267/9164/1277/files/KODO2Blackbrown1.png?v=1784814963 ; Mocha Mate https://cdn.shopify.com/s/files/1/0267/9164/1277/files/Mochamate1.png?v=1784735835 . Alt text must avoid the word RFID claims; plain product names.
 LINK-EARNING ANGLE: a one-page "wallet thickness and carry" comparison table with real local prices that fintech/lifestyle bloggers and "best wallets Pakistan" roundups can cite.
-CQRO RISKS: no RFID/skimming/security claims (product names contain RFID; do not repeat as a benefit), no banned coin wording, no Karachi, no "our workshop", no invented stats/reviews, competitor prices as bands only, stock claims only if live.
+CQRO RISKS: no RFID/skimming/security claims (product names contain RFID; do not repeat as a benefit), no Karachi, no "our workshop", no invented stats/reviews, competitor prices as bands only, stock claims only if live.
 
 ## Queue (demand from GSC Nov 2-29)
 1. Dec 2: Leather Wallet Price in Pakistan (2026): What You Pay and What You Get (wallets blog) [queries: 'wallet for men' 6,172 impr, 'leather wallet price in pakistan']
