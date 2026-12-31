@@ -520,3 +520,7 @@ st_bastion_v2_cold_v1 (120256714767130428) hit the Rs 1,500 / 0 purchase kill ru
 - Black gloves: Rs 598 / 0, still locked/WATCH. Brown gloves stock 14 (was 17), black 27. Brown is the constraint: ask Mr. Tahir for the restock count.
 - Today so far Rs 2,251 Meta spend (cap Rs 10,000). No budget moves, no raises.
 - Trigger renewal: scaling monitor is a daily recurring task with no end date, so January needs no renewal.
+
+## Dec 31 21:10 PKT: Bastion cost-cap check + wrap-up
+- Bastion cost-cap ad 120256683903570428: still PAUSED, lifetime Rs 3,123 / 3 purchases (Rs 1,041 each vs Rs 550 target). No change.
+- Dec 31 Meta spend so far ~Rs 3,570 (cap Rs 10,000). Hats cold and Bastion v2 cold stay paused. Brown gloves stock 12 (was 14 at 13:35); black 26. Restock count from Mr. Tahir needed before the ad starves.

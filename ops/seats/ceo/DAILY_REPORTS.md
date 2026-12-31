@@ -156,3 +156,10 @@ Numbers: 5 Shopify orders so far (PKT day), Rs 49,500 (one Rs 35,500 order), non
 Ads: no kills, raises or new ads. Hats cold Rs 976 lifetime and black gloves Rs 491 reach their 48h read tonight/tomorrow; Bastion v2 warm Rs 1,322 / 1 purchase, cold Rs 1,173 / 0 (kill line Rs 1,500). Brown gloves stock 17 (ask Mr. Tahir for a count).
 Content: SEO row 30 read back (gloves collection already has the guide, no change). Ideation done for tomorrow's article (smart wallet vs normal wallet). Outreach: NB Sons emailed (bounces 2 of 26); the 07:09, 10:09 and 13:09 UTC slots were lost to worker restarts. Built the New Year macro close-up reel for the Founder to post (silent, add trending audio).
 Open: forward COD-hold file; GSC indexing for the Price Index article; WhatsApp bridge relink; dispatch unfulfilled #23495, #23496, #23503, #23506, #23507; jacket size-guide check and team check-in still to run.
+
+## 2026-12-31 wrap-up (21:10 PKT)
+- Orders Dec 31 (PKT): 5 (#23511-#23515), Rs 39,550, none cancelled (includes one Rs 23,950 order). Meta spend ~Rs 3,570 so far. Blended ad cost per order ~Rs 714.
+- Actions: paused hats cold (Rs 1,979, 0 sales) and confirmed Bastion v2 cold paused; read-only jackets #1 run (core avg pos ~5.9, flat); published smart-wallet vs normal-wallet article; Draft A sent to Ethical Labs and Novamax; December profit one-pager built for Umar (PDF sent to Founder); MAISON VEYRANE NDA email investigated and judged phishing-style (ignored).
+- Risk: brown gloves stock 12. Needs a restock count from Mr. Tahir.
+- Needs Founder: January priority (order value vs cheaper gloves cost).
+- Tomorrow: Jan 1 morning brief, blog IDEATION day, Draft C follow-ups (Arbisoft, Rasco, Experts Cloud), Harmann Draft A (send retry).
