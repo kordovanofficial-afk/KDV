@@ -509,3 +509,6 @@ Today so far Rs ~2,030 spend, 0 purchases yet. Bastion v2 warm lifetime Rs 1,322
 
 ## Dec 30 ~19:45 PKT: Bastion cost-cap daily check
 Ad 120256683903570428 still PAUSED, unchanged: lifetime Rs 3,123, 3 purchases, Rs 1,041 each vs Rs 550 target; no spend in last 24h. No changes, no budget touched. Bastion v2 warm/cold carry the Bastion test.
+
+## Dec 31 ~09:50 PKT: daily ad report catch-up
+st_bastion_v2_cold_v1 (120256714767130428) hit the Rs 1,500 / 0 purchase kill rule (Rs 1,506 at the Dec 30 23:11 read, 0 purchases). Pause attempted twice on Dec 30 (approvals closed by restarts), done Dec 31 ~09:50 PKT; effective_status read IN_PROCESS, lifetime spend Rs 1,701, 0 purchases. Re-verify next run. Bastion v2 warm Rs 1,650 / 1 purchase (over the Rs 1,400 keep line): WATCH, kill at Rs 3,000 with no second purchase. Total daily spend stays well under Rs 10,000. Full table: DAILY_AD_REPORT_2026-12-30.md.
