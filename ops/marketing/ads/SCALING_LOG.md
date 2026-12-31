@@ -524,3 +524,6 @@ st_bastion_v2_cold_v1 (120256714767130428) hit the Rs 1,500 / 0 purchase kill ru
 ## Dec 31 21:10 PKT: Bastion cost-cap check + wrap-up
 - Bastion cost-cap ad 120256683903570428: still PAUSED, lifetime Rs 3,123 / 3 purchases (Rs 1,041 each vs Rs 550 target). No change.
 - Dec 31 Meta spend so far ~Rs 3,570 (cap Rs 10,000). Hats cold and Bastion v2 cold stay paused. Brown gloves stock 12 (was 14 at 13:35); black 26. Restock count from Mr. Tahir needed before the ad starves.
+
+## Dec 31 23:11 PKT daily ad report
+Table: DAILY_AD_REPORT_2026-12-31.md. Account today Rs 4,228 (cap OK). No changes. Shopify UTM match not rerun.
