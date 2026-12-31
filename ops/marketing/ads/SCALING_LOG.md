@@ -512,3 +512,11 @@ Ad 120256683903570428 still PAUSED, unchanged: lifetime Rs 3,123, 3 purchases, R
 
 ## Dec 31 ~09:50 PKT: daily ad report catch-up
 st_bastion_v2_cold_v1 (120256714767130428) hit the Rs 1,500 / 0 purchase kill rule (Rs 1,506 at the Dec 30 23:11 read, 0 purchases). Pause attempted twice on Dec 30 (approvals closed by restarts), done Dec 31 ~09:50 PKT; effective_status read IN_PROCESS, lifetime spend Rs 1,701, 0 purchases. Re-verify next run. Bastion v2 warm Rs 1,650 / 1 purchase (over the Rs 1,400 keep line): WATCH, kill at Rs 3,000 with no second purchase. Total daily spend stays well under Rs 10,000. Full table: DAILY_AD_REPORT_2026-12-30.md.
+
+## Dec 31 ~13:35 PKT: ads monitor
+- Bastion v2 cold (120256714767130428) now PAUSED (read back): lifetime Rs 1,724, 0 purchases. Rule: Rs 1,500 with no sale.
+- Hats cold (120256724283860428) PAUSED by me: Rs 1,979 spent, 0 purchases, 1,000+ link clicks not converting (kill line Rs 2,000, lock expired Dec 30 20:30); it would have crossed the line within the hour. Hats stock fine (Rustic Brown 6, Faded Black 14); revisit hats with a different angle, not this ad.
+- Bastion v2 warm: Rs 1,967 / 1 purchase, WATCH (kill at Rs 3,000 with no second purchase).
+- Black gloves: Rs 598 / 0, still locked/WATCH. Brown gloves stock 14 (was 17), black 27. Brown is the constraint: ask Mr. Tahir for the restock count.
+- Today so far Rs 2,251 Meta spend (cap Rs 10,000). No budget moves, no raises.
+- Trigger renewal: scaling monitor is a daily recurring task with no end date, so January needs no renewal.
