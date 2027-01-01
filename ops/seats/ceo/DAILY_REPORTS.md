@@ -163,3 +163,11 @@ Open: forward COD-hold file; GSC indexing for the Price Index article; WhatsApp 
 - Risk: brown gloves stock 12. Needs a restock count from Mr. Tahir.
 - Needs Founder: January priority (order value vs cheaper gloves cost).
 - Tomorrow: Jan 1 morning brief, blog IDEATION day, Draft C follow-ups (Arbisoft, Rasco, Experts Cloud), Harmann Draft A (send retry).
+
+## 2027-01-01 wrap-up (21:10 PKT)
+- Orders Jan 1 (PKT): 10 placed (#23516-#23525), 1 cancelled (#23519, Rs 2,200), 9 kept = Rs 31,800. Meta spend ~Rs 2,900 (cap Rs 10,000 OK). Ad cost per kept order ~Rs 322. 7 of the 9 kept orders are Rs 2,200-2,450 gloves.
+- Actions: ads monitor (no change; Bastion v2 warm Rs 2,454 / 1 purchase, kill at Rs 3,000 with no 2nd sale), Bastion cost-cap ad stays paused, SEO row 32 internal-link audit (links/internal_map_dec.md), blog ideation (cowboy hats brief, publish Jan 3), team check-in (Tahir restock + open-items file sent to Founder).
+- Risk: brown gloves 8 pairs (was 31 on Dec 29); black 24. Need Tahir's restock count.
+- Not done: Harmann Draft A (send approvals closed by restarts) and the Jan 1 Draft C follow-ups (Arbisoft, Rasco, Experts Cloud): retry next slot.
+- Needs Founder: January priority (order value vs cheaper gloves cost); forward Tahir file; pushes of the corrected profit PDF to the repo.
+- Tomorrow: Jan 2 morning brief, SEO row 33, delivery-cost read-back, Draft C Vet Line/Sigi.
