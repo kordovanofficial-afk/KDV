@@ -162,3 +162,5 @@ Still open: Mr. Tahir (sent on WhatsApp Nov 24 night): Eva clutch / Diva colour 
 - Still open for team: Tahir open-orders + store-sales; Ahsan no-photo products + split-frame photo brief; calls KDV#23445/#23425/#23337; unpaid KDV#23448-#23453.
 - Next check-in Dec 29.
 - 2026-12-28 | Mr. Tahir/Ahsan (team) | downloads/Jackets_GBP_Post_and_Review_Ask_Dec28.md | Post the Google Business Profile jackets post, refresh the product list, and send the honest review request (no incentive) to real customers after delivery; also still open: send the Dec 14 link pitch (downloads/Jackets_Link_Targets_Dec14.md) | open
+- 2027-01-01 | Mr. Tahir (team) | downloads/Tahir_Gloves_Restock_and_Open_Items_2026-01-01.txt | Brown gloves count + restock date (only 11 pairs left, best seller), black gloves M count, dispatch of 13 unfulfilled orders, 3 very old open orders (#22830, #22839, #23038), pending calls, Brown Flat Cap count. Founder forwards.
+- Bridge watch Jan 1: Kapso WhatsApp number healthy (GREEN, CONNECTED, webhook verified) but no messages since Dec 25. Customer-bridge status URL still not in repo; relink/`pm2 logs wa-bridge` with Ahsan still open.
