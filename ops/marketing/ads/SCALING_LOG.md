@@ -527,3 +527,9 @@ st_bastion_v2_cold_v1 (120256714767130428) hit the Rs 1,500 / 0 purchase kill ru
 
 ## Dec 31 23:11 PKT daily ad report
 Table: DAILY_AD_REPORT_2026-12-31.md. Account today Rs 4,228 (cap OK). No changes. Shopify UTM match not rerun.
+
+## Jan 1 13:25 PKT: ads monitor (read only, no changes)
+- Account today Rs 1,668 / 4 Meta purchases (cap Rs 10,000 OK). No Kill rule hit.
+- st_gloves_feel_v1 lifetime Rs 36,300 / 59 purchases (keep). Bastion v2 warm Rs 2,454 / 1 purchase: kill at Rs 3,000 with no second sale (about Rs 550 away). Black gloves Rs 667 / 0 (too small to judge).
+- STOCK: brown gloves now 7 pairs (11 this morning, 31 on Dec 29); black 25. Brown is selling about 4 a day: ~2 days of stock. Tahir restock message sent to Founder this morning. If brown reaches 3, pause the main gloves ad per stock rule and point spend to black.
+- January renewal: this monitor is a recurring daily task with no end date; no renewal needed.
