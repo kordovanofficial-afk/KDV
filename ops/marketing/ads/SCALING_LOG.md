@@ -535,3 +535,5 @@ Table: DAILY_AD_REPORT_2026-12-31.md. Account today Rs 4,228 (cap OK). No change
 - January renewal: this monitor is a recurring daily task with no end date; no renewal needed.
 
 - Jan 1 19:45 PKT Bastion cost-cap check: ad 120256683903570428 still PAUSED, lifetime Rs 3,123 / 3 purchases (Rs 1,041 each vs Rs 550 target), no spend in last 24h. No change.
+
+- Jan 1 23:11 PKT daily ad report: no changes. Account today Rs 3,557 / 7 purchases. See DAILY_AD_REPORT_2027-01-01.md.
