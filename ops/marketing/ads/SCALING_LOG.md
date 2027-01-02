@@ -544,3 +544,5 @@ Table: DAILY_AD_REPORT_2026-12-31.md. Account today Rs 4,228 (cap OK). No change
 - Stock: brown gloves 6 (unchanged since this morning), black 23. Brown ad pauses at 3 pairs per stock rule.
 
 - Jan 2 19:45 PKT Bastion cost-cap check: ad 120256683903570428 still PAUSED, lifetime Rs 3,123 / 3 purchases (Rs 1,041 each vs Rs 550 target), no new spend. No change.
+
+- Jan 2 23:11 PKT daily ad report: no changes. Account today Rs 3,322 / 5 purchases. See DAILY_AD_REPORT_2027-01-02.md.
