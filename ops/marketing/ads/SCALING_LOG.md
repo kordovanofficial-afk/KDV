@@ -537,3 +537,8 @@ Table: DAILY_AD_REPORT_2026-12-31.md. Account today Rs 4,228 (cap OK). No change
 - Jan 1 19:45 PKT Bastion cost-cap check: ad 120256683903570428 still PAUSED, lifetime Rs 3,123 / 3 purchases (Rs 1,041 each vs Rs 550 target), no spend in last 24h. No change.
 
 - Jan 1 23:11 PKT daily ad report: no changes. Account today Rs 3,557 / 7 purchases. See DAILY_AD_REPORT_2027-01-01.md.
+
+## Jan 2 13:25 PKT: ads monitor (read only, no changes)
+- Bastion v2 warm got its 2nd purchase: lifetime Rs 2,866 / 2 (Rs 1,433 each). Kill rule (Rs 3,000 with no 2nd sale) no longer applies; stays on WATCH, re-read at Rs 4,500.
+- Black gloves lifetime Rs 729 / 0 (kill line Rs 1,500 with no sale). Today so far: all ads under Rs 600 each, total about Rs 1,440 by 13:25 PKT; cap Rs 10,000 OK.
+- Stock: brown gloves 6 (unchanged since this morning), black 23. Brown ad pauses at 3 pairs per stock rule.
