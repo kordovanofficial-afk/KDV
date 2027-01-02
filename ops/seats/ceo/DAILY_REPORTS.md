@@ -171,3 +171,11 @@ Open: forward COD-hold file; GSC indexing for the Price Index article; WhatsApp 
 - Not done: Harmann Draft A (send approvals closed by restarts) and the Jan 1 Draft C follow-ups (Arbisoft, Rasco, Experts Cloud): retry next slot.
 - Needs Founder: January priority (order value vs cheaper gloves cost); forward Tahir file; pushes of the corrected profit PDF to the repo.
 - Tomorrow: Jan 2 morning brief, SEO row 33, delivery-cost read-back, Draft C Vet Line/Sigi.
+
+## 2027-01-02 wrap-up (21:10 PKT)
+- Orders Jan 2 (PKT, so far): 5 placed (#23528-#23532), 1 cancelled (#23531, Rs 5,050), 4 kept = Rs 14,550. Meta spend Rs 2,941 / 5 purchases (cap Rs 10,000 OK); about Rs 735 ad cost per kept order.
+- CORRECTION: the Jan 2 morning brief said Jan 1 had 13 kept orders / Rs 42,150. Counting by Pakistan time (day starts 19:00 UTC), Jan 1 was 12 placed (#23516-#23527), 1 cancelled, 11 kept = Rs 36,700. #23528 and #23529 belong to Jan 2.
+- Actions: ads monitor (no change; Bastion v2 warm now 2 purchases, Rs 2,866), Bastion cost-cap ad stays paused (Rs 1,041 per purchase), blog published (cowboy hats, article 600840241392), Harmann Draft A sent, SEO row 33 blocked (Clarity token missing), January plan agreed ("Both") and written up in chat.
+- Risk: brown gloves 5 pairs (pause the main gloves ad at 3); black 23. Tahir restock count still needed.
+- Needs Founder: start cart nudge + draft gloves/belt-or-wallet bundle (price/offer = his yes); forward Tahir file; re-save the Clarity token; save corrected profit PDF/plan file to the repo.
+- Tomorrow (Jan 3): morning brief, daily SEO row 34 (homepage above-the-fold mockup), ideation day for the blog, ads monitor, follow-ups Arbisoft/Rasco/Experts Cloud (overdue).
